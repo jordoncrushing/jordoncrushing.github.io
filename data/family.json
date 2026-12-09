@@ -2050,9 +2050,9 @@
       "living": false,
       "line": "leahy",
       "confidence": "confirmed",
-      "role": "Lead · Nora’s father",
+      "role": "2nd great-grandfather",
       "relation": "Nora’s father",
-      "story": "Nora Bridget Leahy’s father, confirmed. Her Social Security record, her California death record, and her 1931 marriage record name her parents as Timothy Leahy and Margaret Hanley. He married Margaret Hanley in Manhattan on 14 Nov 1904. That record names his parents as Thomas Leahy and Hanorah Luby. Those parents are likely. A baptism of a Timothy Leahy on 6 Sep 1874 at Cullen, County Tipperary, is a possible hometown only: the year is about three years earlier than his age implies, and nothing else ties it to him. Ruled out: Q2ST-C3KB is a different man, Timothy Joseph Leahy, born 17 May 1876, whose wife was Mary Bessie, not Margaret Hanley.",
+      "story": "Nora Bridget Leahy’s father, confirmed. Her Social Security record, her California death record, and her 1931 marriage record name her parents as Timothy Leahy and Margaret Hanley. He married Margaret Hanley in Manhattan on 14 Nov 1904. That record names his parents as Thomas Leahy and Hanorah Luby, and those parents are confirmed. A birth and baptism, and a civil registration, give his birth as 5 Sep 1874 at Rathtown, County Tipperary, and name his mother Honora Looby. Luby and Looby are the same name. That birthplace is likely. FamilySearch tree profile M528-LC8 only, not a record: it says he died in San Francisco in 1955 and was buried at Holy Cross, Colma. No death record has been found. Ruled out: Q2ST-C3KB is a different man, Timothy Joseph Leahy, born 17 May 1876, whose wife was Mary Bessie, not Margaret Hanley.",
       "sources": [
         "sorted-nora",
         "fs-nora-numident",
@@ -2060,16 +2060,19 @@
         "fs-joseph-marriage-1931",
         "fs-1920-leahy",
         "fs-nyc-leahy-marriage",
-        "fs-cullen-baptism"
+        "fs-cullen-baptism",
+        "fs-timothy-birth",
+        "fs-timothy-civil"
       ],
       "inTree": true,
       "birth": {
-        "date": "about 1878",
-        "place": "Ireland",
-        "note": "He was 42 in the 1920 census and had immigrated in 1897. The 1904 marriage lists him as 27, born in Ireland. No Irish county is confirmed. Cullen, County Tipperary, is a possible hometown only."
+        "date": "5 Sep 1874",
+        "place": "Rathtown, County Tipperary, Ireland",
+        "note": "Likely. Ireland births and baptisms, and the civil registration, give 5 Sep 1874 at Rathtown and name his parents Thomas Leahy and Honora Looby. Looby and Luby are spelling variants of the same name. The 1904 marriage lists him as 27, about 1877. The 1920 census lists him as 42 and says he immigrated in 1897."
       },
       "facts": [
-        "Ruled out: FamilySearch Q2ST-C3KB indexes a different Timothy Joseph Leahy, born 17 May 1876, on Mary Bessie Leahy’s 1939 naturalization. His wife there is not Margaret Hanley."
+        "Ruled out: FamilySearch Q2ST-C3KB indexes a different Timothy Joseph Leahy, born 17 May 1876, on Mary Bessie Leahy’s 1939 naturalization. His wife there is not Margaret Hanley.",
+        "FamilySearch tree profile only, not a record: profile M528-LC8 says he died in San Francisco in 1955 and was buried at Holy Cross, Colma. This page has no death record for him."
       ]
     },
     {
@@ -2080,9 +2083,9 @@
       "living": false,
       "line": "hanley",
       "confidence": "confirmed",
-      "role": "Lead · Nora’s mother",
+      "role": "2nd great-grandmother",
       "relation": "Nora’s mother",
-      "story": "Nora Bridget Leahy’s mother, confirmed by Nora’s Social Security record, death record, and 1931 marriage. She married Timothy Leahy in Manhattan on 14 Nov 1904. That record names her parents as James Hanley and Bridget Power. Those parents are likely.",
+      "story": "Nora Bridget Leahy’s mother, confirmed by Nora’s Social Security record, death record, and 1931 marriage. She married Timothy Leahy in Manhattan on 14 Nov 1904. That record names her parents as James Hanley and Bridget Power, and those parents are confirmed. No record gives her an Irish county. FamilySearch tree profile 94HL-4GZ only, not a record: it places her in the Cashel area of County Tipperary. Possible.",
       "sources": [
         "sorted-nora",
         "sorted-hanley",
@@ -2096,7 +2099,7 @@
       "birth": {
         "date": "about 1882",
         "place": "Ireland",
-        "note": "She was 38 in the 1920 census. The 1904 marriage lists her as 24, born in Ireland. No Irish county was found."
+        "note": "She was 38 in the 1920 census. The 1904 marriage lists her as 24, born in Ireland. FamilySearch tree profile 94HL-4GZ only, not a record: it says she was born 9 Nov 1877 in the Cashel area of Tipperary, and was in Kyle, Tipperary, in 1901. That place is possible. The profile’s immigration year of 1897 conflicts with her being in Ireland in 1901."
       }
     },
     {
@@ -2520,7 +2523,7 @@
         "place": "Jackson County, Illinois",
         "note": "Buried at Swanwick Bethel Cemetery. He was a farmer at Grand Cote."
       },
-      "story": "Probably J.T.’s father. That link stays likely. He is confirmed as Joel Rushing’s son: the 1878 will names John W. among Joel’s sons. Susanna (Haile) as his mother stays likely, because the will does not say so. The 1860 census of Perry County lists John W, 36, born in Tennessee, with Mary, Enoch, and Joel, age 1. The 1870 census lists John, Mary, Robert, Thomas, age 11, and Sarah. The 1880 census of Grand Cote lists John W, farmer, 56, with Mary and Sarah A. An 1883 county history says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing. Find a Grave calls him Pvt. and says he served in Company E of the 65th Illinois Infantry. That service is possible only. A different John W. Rushing, who died in 1884 at Rock Island, is not this man."
+      "story": "Probably J.T.’s father. That link stays likely. He is confirmed as Joel Rushing’s son: the 1878 will names John W. among Joel’s sons. Susanna (Haile) as his mother stays likely, because the will does not say so. The 1860 census of Perry County lists John W, 36, born in Tennessee, with Mary, Enoch, and Joel, age 1. The 1870 census lists John, Mary, Robert, Thomas, age 11, and Sarah. The 1880 census of Grand Cote lists John W, farmer, 56, with Mary and Sarah A. An 1883 county history says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing. Find a Grave calls him Pvt. and says he served in Company E of the 65th Illinois Infantry. The only Rushing in that regiment was 27, born about 1838 in Missouri. John W. was born in 1824 in Tennessee, so that service is a lead only. A different John W. Rushing, who died in 1884 at Rock Island, is not this man."
     },
     {
       "id": "mary-murphy-rushing",
@@ -2911,7 +2914,8 @@
       "living": false,
       "inTree": true,
       "facts": [
-        "Jemima, named only as a possible wife, stays a lead. WikiTree calls her Jemima Jackson. The 1997 compilation says “Unknown (Jemima Jackson?).”"
+        "Jemima, named only as a possible wife, stays a lead. WikiTree calls her Jemima Jackson. The 1997 compilation says “Unknown (Jemima Jackson?).”",
+        "A WikiTree note and a 1997 compilation say a Robert Rushing of Anson County furnished clothing for troops (DAR A131650) and received a 1773 land grant. The DAR entry and the grant image were not seen, so that service and the grant stay a lead only. He stays likely as Joseph’s father."
       ],
       "sources": [
         "wikitree-rushing",
@@ -3213,7 +3217,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandfather",
       "relation": "Timothy Leahy’s father",
-      "story": "Timothy Leahy’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the groom’s father.",
+      "story": "Timothy Leahy’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the groom’s father. FamilySearch tree profile only, not a record: a profile says he married Honora Looby on 25 Jan 1872 at Shronell, County Tipperary.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3227,14 +3231,15 @@
       "aka": [
         "Honora Luby",
         "Honora Looby",
-        "Hanorah Luby"
+        "Hanorah Luby",
+        "Hanorah Looby"
       ],
       "living": false,
       "line": "luby",
       "confidence": "confirmed",
       "role": "3rd great-grandmother",
       "relation": "Timothy Leahy’s mother",
-      "story": "Timothy Leahy’s mother, confirmed. The same 14 Nov 1904 marriage names her Hanorah Luby. A baptism at Cullen, County Tipperary, is only a possible match for Timothy, and it spells the name Honora Looby.",
+      "story": "Timothy Leahy’s mother, confirmed. The 14 Nov 1904 marriage names her Hanorah Luby. His 1874 birth and baptism, and the civil registration, name her Honora Looby. Luby and Looby are spelling variants. FamilySearch tree profile only, not a record: a profile says she married Thomas Leahy on 25 Jan 1872 at Shronell, County Tipperary.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3250,7 +3255,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandfather",
       "relation": "Margaret Hanley’s father",
-      "story": "Margaret Hanley’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the bride’s father.",
+      "story": "Margaret Hanley’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the bride’s father. FamilySearch tree profile only, not a record: a profile gives a marriage on 9 Feb 1869 at Kyle, County Tipperary, and the dates 1843–1920. Those dates are not a record.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3269,7 +3274,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandmother",
       "relation": "Margaret Hanley’s mother",
-      "story": "Margaret Hanley’s mother, confirmed. The same 14 Nov 1904 marriage names her Bridget Power.",
+      "story": "Margaret Hanley’s mother, confirmed. The same 14 Nov 1904 marriage names her Bridget Power. FamilySearch tree profile only, not a record: a profile gives a marriage on 9 Feb 1869 at Kyle, County Tipperary, and the dates 1845–1925. Those dates are not a record.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -4271,7 +4276,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Timothy’s parents as Thomas Leahy and Hanorah Luby."
+      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Timothy’s parents as Thomas Leahy and Hanorah Luby. A FamilySearch tree profile, not a record, says they married on 25 Jan 1872 at Shronell, County Tipperary."
     },
     {
       "id": "u-james-bridget",
@@ -4286,7 +4291,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Margaret’s parents as James Hanley and Bridget Power."
+      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Margaret’s parents as James Hanley and Bridget Power. A FamilySearch tree profile, not a record, says they married on 9 Feb 1869 at Kyle, County Tipperary."
     },
     {
       "id": "u-biesalski-lentens",
@@ -4360,7 +4365,7 @@
     },
     {
       "title": "Leahy and Tynan origins",
-      "text": "Timothy and Margaret married in Manhattan on 14 Nov 1904, then lived in San Francisco. Their parents are likely: Thomas Leahy and Hanorah Luby, and James Hanley and Bridget Power. Cullen, County Tipperary, is a possible hometown for Timothy only. No Irish county is confirmed. Annie Tynan’s county is still unknown."
+      "text": "Timothy’s birth on 5 Sep 1874 at Rathtown, County Tipperary, is likely. Margaret’s Cashel place, the Shronell and Kyle marriages, and a 1955 San Francisco death for Timothy are FamilySearch tree profiles only, not records. Annie Tynan’s county is still unknown."
     },
     {
       "title": "Augusta Rathjens",
@@ -6150,7 +6155,7 @@
         "leahy"
       ],
       "site": "FamilySearch",
-      "title": "Possible only: a baptism of a Timothy Leahy on 6 Sep 1874 at Cullen, County Tipperary. The year is about three years early, so this is not his confirmed hometown.",
+      "title": "Earlier index of a Timothy Leahy baptism, 6 Sep 1874, Cullen, County Tipperary. The birth and civil registration used here give 5 Sep 1874 at Rathtown.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XSTY-BJK3"
     },
     {
@@ -6290,6 +6295,26 @@
       "site": "Find a Grave",
       "title": "Nellie Elizabeth (Rushing) Mathis, 28 Jun 1912 – 6 Oct 1992, St. Louis. Memorial 27467546.",
       "url": "https://www.findagrave.com/memorial/27467546/nellie-elizabeth-mathis"
+    },
+    {
+      "id": "fs-timothy-birth",
+      "lines": [
+        "leahy",
+        "luby"
+      ],
+      "site": "FamilySearch",
+      "title": "Ireland births and baptisms: Timothy Leahy, 5 Sep 1874, Rathtown, County Tipperary. Parents Thomas Leahy and Honora Looby. Likely. Looby and Luby are spelling variants.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:F51M-LBV"
+    },
+    {
+      "id": "fs-timothy-civil",
+      "lines": [
+        "leahy",
+        "luby"
+      ],
+      "site": "FamilySearch",
+      "title": "Ireland civil registration: Timothy Leahy, 5 Sep 1874, County Tipperary. Parents Thomas Leahy and Honora Looby. Likely.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGYH-ND52"
     }
   ],
   "notables": [
@@ -6367,9 +6392,9 @@
     },
     {
       "personId": "john-w-rushing",
-      "title": "Military, possible",
-      "confidence": "possible",
-      "text": "Find a Grave calls him Pvt. and its memorial text says he served as a private in Company E of the 65th Illinois Infantry, the Scotch Regiment. A roster of Company E of the 65th (Consolidated) Illinois Infantry lists Rushing, John, private, mustered 23 Mar 1865 and mustered out 13 Jul 1865, with no residence. The index-card file lists a Rushing, John, private. No pension record was found, and the roster gives no middle initial or residence to tie that John to the Perry County farmer. A John W. Rushing who died in 1884 at Rock Island is a different man. Verdict: possible only."
+      "title": "Military, lead only",
+      "confidence": "lead",
+      "text": "Find a Grave calls him Pvt. and its memorial text says he served in Company E of the 65th Illinois Infantry. The only Rushing in that regiment was a 27-year-old born in Missouri. John W. was born in 1824 in Tennessee, so the man on the roster does not fit. The service is a lead only. His place as J.T.’s father stays likely."
     },
     {
       "personId": "john-w-rushing",
@@ -6510,7 +6535,7 @@
           "lat": 53.35,
           "lng": -6.26,
           "when": "1870s",
-          "who": "Annie Tynan, Timothy Leahy, and Margaret Hanley were born in Ireland."
+          "who": "Annie Tynan was born in Ireland. No county is confirmed for her."
         },
         {
           "place": "Manhattan, New York",
@@ -6621,6 +6646,58 @@
             "Metz, France",
             "Philadelphia, Pennsylvania",
             "Portland, Oregon"
+          ],
+          "dash": true
+        }
+      ]
+    },
+    {
+      "id": "leahy",
+      "name": "Leahy and Hanley",
+      "color": "#4a6780",
+      "summary": "Tipperary to New York, then San Francisco. The dashed line is Margaret’s possible Cashel origin, from a tree profile only.",
+      "stops": [
+        {
+          "place": "Rathtown, County Tipperary",
+          "lat": 52.46,
+          "lng": -8.35,
+          "when": "1870s",
+          "who": "Timothy Leahy was born here on 5 Sep 1874. Likely. The records name his parents Thomas Leahy and Honora Looby."
+        },
+        {
+          "place": "Cashel, County Tipperary",
+          "lat": 52.52,
+          "lng": -7.89,
+          "when": "1870s",
+          "who": "A FamilySearch tree profile, not a record, places Margaret Hanley in the Cashel area. Possible."
+        },
+        {
+          "place": "Manhattan, New York",
+          "lat": 40.78,
+          "lng": -73.97,
+          "when": "1904",
+          "who": "Timothy Leahy and Margaret Hanley married here on 14 Nov 1904. Confirmed."
+        },
+        {
+          "place": "San Francisco, California",
+          "lat": 37.75,
+          "lng": -122.44,
+          "when": "1920s",
+          "who": "They were in San Francisco by the 1920 census. A tree profile says Timothy died in 1955 and was buried at Holy Cross in Colma. That death is not a record."
+        }
+      ],
+      "paths": [
+        {
+          "places": [
+            "Rathtown, County Tipperary",
+            "Manhattan, New York",
+            "San Francisco, California"
+          ]
+        },
+        {
+          "places": [
+            "Cashel, County Tipperary",
+            "Manhattan, New York"
           ],
           "dash": true
         }

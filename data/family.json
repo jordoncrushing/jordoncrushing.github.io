@@ -846,7 +846,7 @@
       "relation": "Sharon’s great-grandfather",
       "birth": {
         "date": "August 1865",
-        "place": "California",
+        "place": "Sonoma County, California",
         "note": "He is the constable, born in 1865. He is not Sheriff Joseph E. Branscomb, who was killed in 1865."
       },
       "death": {
@@ -1337,7 +1337,7 @@
       "relation": "Joseph Peter’s father",
       "birth": {
         "date": "about 1868",
-        "place": "Queens County (now County Laois), Ireland"
+        "place": "Queens County, Ireland"
       },
       "story": "Joseph Peter McGowan’s father, confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan. Peter was born about 1868 in Queens County, now County Laois, Ireland, and died 5 Aug 1906 in San Francisco. The 1910 census says Joseph’s father was born in Ohio, and the 1930 census says the Irish Free State. The marriage record is the one followed here.",
       "textCitations": [
@@ -1440,7 +1440,8 @@
       ],
       "birth": {
         "date": "7 Dec 1912",
-        "note": "The censuses and his draft card say he was born in Mexico. The California death index says Texas. His mother’s maiden name there is Montemayor, which is likely, not a proven link to Manuel and Socorro Montemayor."
+        "note": "The censuses and his draft card say he was born in Mexico. The California death index says Texas. His mother’s maiden name there is Montemayor, which is likely, not a proven link to Manuel and Socorro Montemayor.",
+        "place": "Mexico"
       }
     },
     {
@@ -3023,7 +3024,10 @@
       "confidence": "likely",
       "role": "4th great-grandfather",
       "relation": "Nancy Ellen Vaughn’s probable father",
-      "story": "Probably Nancy Ellen Vaughn’s father. Her Illinois death-index entry, transcribed on Find a Grave, names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Forum posts say he married Frances Jane McKenzie in Montgomery County, Illinois, in 1835. Those posts are not a record. The same posts name his parents as Malachi Vaughn and Nancy. That generation is only a lead."
+      "story": "Probably Nancy Ellen Vaughn’s father. Her Illinois death-index entry, transcribed on Find a Grave, names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Forum posts say he married Frances Jane McKenzie in Montgomery County, Illinois, in 1835. Those posts are not a record. The same posts name his parents as Malachi Vaughn and Nancy. That generation is only a lead.",
+      "birth": {
+        "place": "Kentucky"
+      }
     },
     {
       "id": "frances-mckenzie",
@@ -3046,7 +3050,10 @@
       "confidence": "likely",
       "role": "4th great-grandmother",
       "relation": "Nancy Ellen Vaughn’s probable mother",
-      "story": "Probably Nancy Ellen Vaughn’s mother, named Frances J. McKenzie of Kentucky on Nancy’s Illinois death-index transcription. A forum post says she married William Vaughn in Montgomery County, Illinois, in 1835."
+      "story": "Probably Nancy Ellen Vaughn’s mother, named Frances J. McKenzie of Kentucky on Nancy’s Illinois death-index transcription. A forum post says she married William Vaughn in Montgomery County, Illinois, in 1835.",
+      "birth": {
+        "place": "Kentucky"
+      }
     },
     {
       "id": "malachi-vaughn",
@@ -3064,7 +3071,10 @@
       "confidence": "lead",
       "role": "5th great-grandfather",
       "relation": "Lead only: William Vaughn’s father",
-      "story": "Named in a forum post as William Vaughn’s father, earlier of Lincoln County, Kentucky, and before that South Carolina. A lead only. Not checked against a record."
+      "story": "Named in a forum post as William Vaughn’s father, earlier of Lincoln County, Kentucky, and before that South Carolina. A lead only. Not checked against a record.",
+      "birth": {
+        "place": "Lincoln County, Kentucky"
+      }
     },
     {
       "id": "nancy-vaughn-malachi",
@@ -5869,6 +5879,145 @@
       "title": "Related to Humboldt County Supervisor Harry Pritchard",
       "confidence": "unproven",
       "text": "Ernie says Benjamin’s sister Emma (Branscomb) Pritchard was Supervisor Harry Pritchard’s great-great-grandmother. That would make him a distant cousin of the Branscombs, not a direct ancestor. Not checked against records."
+    }
+  ],
+  "journeys": [
+    {
+      "id": "rushing",
+      "name": "Rushing",
+      "color": "#8e3b3a",
+      "summary": "North Carolina, then Tennessee, then Perry County, Illinois, and later California.",
+      "stops": [
+        {
+          "place": "Anson County, North Carolina",
+          "lat": 34.97,
+          "lng": -80.11,
+          "when": "1700s",
+          "who": "Robert Rushing and his son Joseph."
+        },
+        {
+          "place": "Bedford County, Tennessee",
+          "lat": 35.51,
+          "lng": -86.46,
+          "when": "1810s",
+          "who": "Joseph Rushing moved here. John W. Rushing was born here in 1824."
+        },
+        {
+          "place": "Perry County, Illinois",
+          "lat": 38.08,
+          "lng": -89.37,
+          "when": "1830s",
+          "who": "Joel Rushing arrived in December 1838. The family stayed for generations."
+        },
+        {
+          "place": "Tuscola, Illinois",
+          "lat": 39.8,
+          "lng": -88.28,
+          "when": "1880s",
+          "who": "Aileen Wood’s family. She was born here in 1914."
+        },
+        {
+          "place": "Northern California",
+          "lat": 38.3,
+          "lng": -122.0,
+          "when": "1900s",
+          "who": "Rueben died in Sonoma County, Aileen in Sacramento, and Charlie in Stockton."
+        }
+      ]
+    },
+    {
+      "id": "branscomb",
+      "name": "Branscomb and Rathjens",
+      "color": "#1e6b48",
+      "summary": "Virginia and Missouri, then Mendocino. Bill Rathjens came from Germany.",
+      "stops": [
+        {
+          "place": "Henry County, Virginia",
+          "lat": 36.68,
+          "lng": -79.87,
+          "when": "1800s",
+          "who": "Sheriff Joseph E. Branscomb was born here."
+        },
+        {
+          "place": "DeKalb County, Missouri",
+          "lat": 39.89,
+          "lng": -94.4,
+          "when": "1860s",
+          "who": "Sheriff Joseph E. Branscomb was killed here in 1865."
+        },
+        {
+          "place": "Elmshorn, Germany",
+          "lat": 53.75,
+          "lng": 9.65,
+          "when": "1880s",
+          "who": "Bill Rathjens was born here."
+        },
+        {
+          "place": "Mendocino County, California",
+          "lat": 39.55,
+          "lng": -123.44,
+          "when": "1850s–1900s",
+          "who": "Benjamin Franklin Branscomb settled the town of Branscomb. Bill Rathjens later lived in Laytonville."
+        }
+      ]
+    },
+    {
+      "id": "mcgowan",
+      "name": "McGowan and Leahy",
+      "color": "#234e70",
+      "summary": "From Ireland to San Francisco.",
+      "stops": [
+        {
+          "place": "County Laois, Ireland",
+          "lat": 53.03,
+          "lng": -7.3,
+          "when": "1860s",
+          "who": "Peter J. McGowan was born in Queens County, now County Laois."
+        },
+        {
+          "place": "Ireland",
+          "lat": 53.35,
+          "lng": -6.26,
+          "when": "1870s",
+          "who": "Annie Tynan, Timothy Leahy, and Margaret Hanley were born in Ireland."
+        },
+        {
+          "place": "San Francisco, California",
+          "lat": 37.77,
+          "lng": -122.42,
+          "when": "1890s–1900s",
+          "who": "Peter died here in 1906. Joseph Peter McGowan and Nora Leahy were born here."
+        }
+      ]
+    },
+    {
+      "id": "solis",
+      "name": "Solis and Hernandez",
+      "color": "#b25a30",
+      "summary": "Chihuahua to El Paso, then San Francisco.",
+      "stops": [
+        {
+          "place": "Chihuahua, Mexico",
+          "lat": 28.63,
+          "lng": -106.07,
+          "when": "1910s",
+          "who": "Elena Hernandez was born here. Jesus Solis and Gabina Barrios were born in Mexico."
+        },
+        {
+          "place": "El Paso, Texas",
+          "lat": 31.76,
+          "lng": -106.49,
+          "when": "1930s",
+          "who": "The family was in El Paso by 1935. Louis Solis was born here."
+        },
+        {
+          "place": "San Francisco, California",
+          "lat": 37.75,
+          "lng": -122.45,
+          "when": "1940s",
+          "who": "Jesus, Elena, and Gabina were in San Francisco by 1940. Elena later died in San Mateo County."
+        }
+      ]
     }
   ]
 }

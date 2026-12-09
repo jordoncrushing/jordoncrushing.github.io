@@ -17,7 +17,7 @@
     "no-evidence": { label: "No evidence" }
   };
 
-  var VIEWS = ["tree", "fan", "story", "notables", "sources"];
+  var VIEWS = ["tree", "fan", "map", "story", "notables", "sources"];
 
   var DASH = {
     confirmed: null,
@@ -84,9 +84,19 @@
     return "";
   }
 
+  function placeBits(person) {
+    if (!person || person.living) return [];
+    var birth = person.birth && person.birth.place;
+    var death = person.death && person.death.place;
+    var bits = [];
+    if (birth) bits.push("Born " + birth);
+    if (death && death !== birth) bits.push("Died " + death);
+    else if (death && !birth) bits.push(death);
+    return bits;
+  }
+
   function placeLine(person) {
-    if (!person || person.living) return "";
-    return (person.death && person.death.place) || (person.birth && person.birth.place) || "";
+    return placeBits(person).join(" · ");
   }
 
   function sourceById(id) {
@@ -245,8 +255,9 @@
     kids.push(el("span", { class: "card-name", text: person.shortName || person.name }));
     var life = lifeLine(person);
     if (life) kids.push(el("span", { class: "card-meta", text: life }));
-    var place = placeLine(person);
-    if (place && pos.direct) kids.push(el("span", { class: "card-place", text: place }));
+    placeBits(person).forEach(function (bit) {
+      kids.push(el("span", { class: "card-place", text: bit }));
+    });
     if (person.confidence) {
       kids.push(el("span", { class: "badge " + person.confidence, text: confLabel(person.confidence) }));
     }
@@ -1133,8 +1144,9 @@ function lastName(person) {
     } else {
       var life = lifeLine(person);
       if (life) body.appendChild(el("p", { class: "life", text: life }));
-      var place = placeLine(person);
-      if (place) body.appendChild(el("p", { class: "place", text: place }));
+      placeBits(person).forEach(function (bit) {
+        body.appendChild(el("p", { class: "place", text: bit }));
+      });
       if (person.birth && person.birth.note) body.appendChild(el("p", { class: "place", text: person.birth.note }));
       if (person.death && person.death.note && person.death.note !== life) body.appendChild(el("p", { class: "place", text: person.death.note }));
     }
@@ -1268,6 +1280,66 @@ function lastName(person) {
     return btn;
   }
 
+  var familyMap = null;
+  function renderMap() {
+    var host = $("family-map");
+    var key = $("map-key");
+    if (!host || !data.journeys) return;
+    key.textContent = "";
+    data.journeys.forEach(function (journey) {
+      var button = el("button", { type: "button", class: "map-route" });
+      button.appendChild(el("i", { class: "map-swatch", style: "background:" + journey.color }));
+      var text = el("span");
+      text.appendChild(el("strong", { text: journey.name }));
+      text.appendChild(document.createTextNode(" · " + journey.summary));
+      button.appendChild(text);
+      button.addEventListener("click", function () { focusJourney(journey); });
+      key.appendChild(button);
+    });
+    if (typeof L === "undefined") {
+      host.textContent = "The map could not load. The routes are listed below.";
+      return;
+    }
+    if (!familyMap) {
+      familyMap = L.map(host, { zoomControl: true, tap: true });
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap",
+        maxZoom: 12
+      }).addTo(familyMap);
+      var bounds = [];
+      data.journeys.forEach(function (journey) {
+        var latlngs = journey.stops.map(function (stop) { return [stop.lat, stop.lng]; });
+        L.polyline(latlngs, { color: journey.color, weight: 4, opacity: 0.85 }).addTo(familyMap);
+        journey.stops.forEach(function (stop) {
+          var marker = L.marker([stop.lat, stop.lng], {
+            icon: L.divIcon({
+              className: "",
+              html: "<div class='map-pin'><span style='background:" + journey.color + "'></span></div>",
+              iconSize: [44, 44],
+              iconAnchor: [22, 22]
+            }),
+            keyboard: true,
+            title: stop.place
+          });
+          marker.bindPopup("<strong>" + stop.place + "</strong><br>" + stop.when + "<br>" + stop.who, { maxWidth: 220, autoPanPadding: [12, 12] });
+          marker.addTo(familyMap);
+          bounds.push([stop.lat, stop.lng]);
+        });
+      });
+      familyMap._familyBounds = bounds;
+    }
+    familyMap.invalidateSize();
+    if (familyMap._familyBounds && familyMap._familyBounds.length) {
+      var home = familyMap._familyBounds.filter(function (point) { return point[1] < -70; });
+      familyMap.fitBounds(home.length ? home : familyMap._familyBounds, { padding: [24, 24], maxZoom: 5 });
+    }
+  }
+
+  function focusJourney(journey) {
+    if (!familyMap || !journey.stops.length) return;
+    familyMap.fitBounds(journey.stops.map(function (stop) { return [stop.lat, stop.lng]; }), { padding: [36, 36] });
+  }
+
   function show(view, person, replace) {
     state.view = view;
     VIEWS.forEach(function (name) {
@@ -1280,6 +1352,7 @@ function lastName(person) {
     });
     if (view === "tree" && treeView) requestAnimationFrame(function () { treeView.apply(false); placeGenLabels(); });
     if (view === "fan" && fanView && fanView.scale === 1 && fanView.tx === 0) requestAnimationFrame(focusFan);
+    if (view === "map") requestAnimationFrame(renderMap);
     writeHash(replace);
     if (!person && state.person) { /* keep sheet */ }
   }

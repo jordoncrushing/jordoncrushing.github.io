@@ -12,6 +12,7 @@
   <meta name="theme-color" content="#f3eee6" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#161310" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <script>
     try {
@@ -42,6 +43,7 @@
     <nav class="views" aria-label="Sections">
       <button type="button" data-view="tree">Tree</button>
       <button type="button" data-view="fan">Fan</button>
+      <button type="button" data-view="map">Map</button>
       <button type="button" data-view="story">Story</button>
       <button type="button" data-view="notables">Notables</button>
       <button type="button" data-view="sources">Sources</button>
@@ -95,6 +97,15 @@
       <div class="zoom" id="fan-zoom"></div>
     </section>
 
+    <section id="map-view" class="panel map-panel" hidden>
+      <div class="map-head">
+        <h2>Where we came from</h2>
+        <p>Pinch to look closer. Tap a colored dot, or a family name below.</p>
+      </div>
+      <div id="family-map" role="application" aria-label="Map of family places"></div>
+      <div class="map-key" id="map-key"></div>
+    </section>
+
     <section id="story-view" class="panel" hidden></section>
     <section id="notables-view" class="panel" hidden></section>
     <section id="sources-view" class="panel" hidden></section>
@@ -104,6 +115,7 @@
   <nav class="tabbar" aria-label="Sections">
     <button type="button" data-view="tree">Tree</button>
     <button type="button" data-view="fan">Fan</button>
+    <button type="button" data-view="map">Map</button>
     <button type="button" data-view="story">Story</button>
     <button type="button" data-view="notables">Notables</button>
     <button type="button" data-view="sources">Sources</button>
@@ -121,6 +133,7 @@
     <ul id="search-results"></ul>
   </div>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/layout.js"></script>
   <script src="js/app.js"></script>
 </body>

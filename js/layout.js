@@ -126,9 +126,13 @@
     return "branscomb";
   }
 
-  function placeLine(person) {
-    if (!person || person.living) return "";
-    return (person.death && person.death.place) || (person.birth && person.birth.place) || "";
+  function placeCount(person) {
+    if (!person || person.living) return 0;
+    var birth = person.birth && person.birth.place;
+    var death = person.death && person.death.place;
+    if (birth && death && birth !== death) return 2;
+    if (birth || death) return 1;
+    return 0;
   }
 
   function cardSize(person, kind) {
@@ -139,7 +143,7 @@
     var h = 18 + lines * (kind === "side" ? 17 : 21);
     h += 16;
     if (kind !== "side" && !person.living && (person.birth || person.death)) h += 16;
-    if (kind !== "side" && placeLine(person)) h += 15;
+    h += placeCount(person) * (kind === "side" ? 14 : 15);
     if (kind !== "side" && person.notable) h += 16;
     h += 20;
     if (kind === "root") h += 6;
@@ -227,7 +231,19 @@
         var cols = stack.length ? Math.min(2, stack.length) : 0;
         var stackRows = cols ? Math.ceil(stack.length / cols) : 0;
         var stackW = cols ? cols * SIDE_W + (cols - 1) * SIDE_GAP : 0;
-        var stackH = stackRows ? stackRows * SIDE_H + (stackRows - 1) * SIDE_GAP : 0;
+        var sideSizes = stack.map(function (id) { return sizeOf(id, "side"); });
+        var rowHeights = [];
+        var stackH = 0;
+        for (var rr = 0; rr < stackRows; rr++) {
+          var rh = SIDE_H;
+          for (var cc = 0; cc < cols; cc++) {
+            var item = sideSizes[rr * cols + cc];
+            if (item && item.h > rh) rh = item.h;
+          }
+          rowHeights.push(rh);
+          stackH += rh;
+        }
+        if (stackRows > 1) stackH += (stackRows - 1) * SIDE_GAP;
         var rowW = coupleW + (stack.length ? 14 + stackW : 0);
         var cardH = Math.max.apply(null, sizes.map(function (sz) { return sz.h; }));
         rows[lane][g] = {
@@ -237,6 +253,8 @@
           cols: cols,
           coupleW: coupleW,
           stackW: stackW,
+          sideSizes: sideSizes,
+          rowHeights: rowHeights,
           stackH: stackH,
           rowW: rowW,
           cardH: cardH,
@@ -315,15 +333,22 @@
       var anchor = pos[row.directs[row.directs.length - 1]];
       var stackLeft = anchor.x + anchor.w + 14;
       var stackTop = cy[g] - row.stackH / 2;
+      var rowY = [];
+      var yCursor = stackTop;
+      (row.rowHeights || []).forEach(function (rh) {
+        rowY.push(yCursor);
+        yCursor += rh + SIDE_GAP;
+      });
       row.stack.forEach(function (id, i) {
         var col = i % row.cols;
         var r = Math.floor(i / row.cols);
+        var sz = row.sideSizes[i];
         pos[id] = {
           id: id,
           x: stackLeft + col * (SIDE_W + SIDE_GAP),
-          y: stackTop + r * (SIDE_H + SIDE_GAP),
+          y: rowY[r],
           w: SIDE_W,
-          h: SIDE_H,
+          h: sz.h,
           gen: g,
           direct: false,
           lane: lane,

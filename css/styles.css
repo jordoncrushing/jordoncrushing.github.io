@@ -908,7 +908,60 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
   z-index: 20;
   padding-bottom: env(safe-area-inset-bottom);
 }
-.tabbar button { flex: 1; min-height: 48px; font-size: 15px; padding: 8px 2px; }
+.tabbar button { flex: 1; min-height: 48px; font-size: 14px; padding: 8px 1px; }
+
+.map-panel:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+.map-head { padding: 8px 16px 6px; }
+.map-head h2 {
+  margin: 0 0 2px;
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 560;
+  font-size: 24px;
+}
+.map-head p { margin: 0; font-size: 16px; line-height: 1.35; color: var(--ink-soft); }
+#family-map { flex: 1; min-height: 280px; background: #e7eef2; }
+.map-key { max-height: 30%; overflow: auto; padding: 4px 12px 8px; border-top: 1px solid var(--rule); }
+.leaflet-control-zoom a {
+  width: 44px !important;
+  height: 44px !important;
+  line-height: 44px !important;
+  font-size: 22px !important;
+}
+.map-route {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+  min-height: 44px;
+  padding: 10px 4px;
+  font-size: 16px;
+}
+.map-swatch { width: 14px; height: 14px; border-radius: 99px; margin-top: 4px; flex: none; }
+.map-pin {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.map-pin span {
+  width: 16px;
+  height: 16px;
+  border-radius: 99px;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+.leaflet-popup-content { font-size: 16px; line-height: 1.35; margin: 10px 14px; }
+.leaflet-popup-content strong { font-family: Fraunces, Georgia, serif; font-size: 18px; }
 
 .status {
   position: absolute; inset: 0;
@@ -1002,7 +1055,7 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
 }
 
 @media print {
-  .topbar, .tabbar, .zoom, .gen-jump, .line-jump, .legend, .backdrop, .search, .collateral, .fan-note, .gen-float { display: none !important; }
+  .topbar, .tabbar, .zoom, .gen-jump, .line-jump, .legend, .backdrop, .search, .collateral, .fan-note, .gen-float, .map-panel { display: none !important; }
   body { background: white; }
   .main { height: auto; }
   .viewport { height: 100vh; overflow: visible; }

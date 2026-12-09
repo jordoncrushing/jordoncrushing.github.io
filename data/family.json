@@ -1,0 +1,3209 @@
+{
+  "meta": {
+    "title": "Rushing–McGowan Family Tree",
+    "subjectId": "jordon-rushing",
+    "updated": "2026-12-09",
+    "summary": "Sharon’s parents are confirmed in a 1974 local history, and her Branscomb line runs back to the man who founded the town of Branscomb. Jordon’s mother’s family reaches El Paso, Texas, and San Francisco. Charlie Thomas Rushing is confirmed, and both leads for his parents are ruled out.",
+    "privacy": "Anyone with no death date who could still be alive is stored and shown as a name and a relationship only. No birth date, birth year, county, address, or record link is kept on that person.",
+    "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
+  },
+  "lines": [
+    {
+      "id": "rushing",
+      "name": "Rushing",
+      "blurb": "Charlie Thomas Rushing. His parents are still unknown."
+    },
+    {
+      "id": "branscomb",
+      "name": "Branscomb",
+      "blurb": "Confirmed back to the founder of the town of Branscomb."
+    },
+    {
+      "id": "rathjens",
+      "name": "Rathjens",
+      "blurb": "Bill Rathjens, Elsie’s father, from Elmshorn, Germany."
+    },
+    {
+      "id": "mcgowan",
+      "name": "McGowan",
+      "blurb": "Jerry’s line, in San Francisco."
+    },
+    {
+      "id": "leahy",
+      "name": "Leahy",
+      "blurb": "Nora Bridget Leahy, Joseph Peter’s wife."
+    },
+    {
+      "id": "tynan",
+      "name": "Tynan",
+      "blurb": "Annie B. Tynan, a possible mother of Joseph Peter."
+    },
+    {
+      "id": "solis",
+      "name": "Solis",
+      "blurb": "Lucky’s family, in El Paso by the 1930s and later in Pacifica."
+    },
+    {
+      "id": "barrios",
+      "name": "Barrios",
+      "blurb": "Gabina Barrios, named as Elena’s mother."
+    },
+    {
+      "id": "middleton",
+      "name": "Middleton",
+      "blurb": "Ruby’s father, Lafe Middleton."
+    },
+    {
+      "id": "lockhart",
+      "name": "Lockhart",
+      "blurb": "Laura Ellen Lockhart, Ruby’s mother."
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "blurb": "Zarilda’s father, Robert Hardin Poe."
+    },
+    {
+      "id": "lambert",
+      "name": "Lambert",
+      "blurb": "Louisa Lambert and her father Jerry."
+    },
+    {
+      "id": "taylor",
+      "name": "Taylor",
+      "blurb": "Jane’s father, the wagon-train captain, is only possible."
+    },
+    {
+      "id": "hanley",
+      "name": "Hanley",
+      "blurb": "Margaret Hanley, a lead for Nora’s mother."
+    },
+    {
+      "id": "oreilly",
+      "name": "O’Reilly",
+      "blurb": "Mary O’Reilly, named as Peter J. McGowan’s mother."
+    },
+    {
+      "id": "montemayor",
+      "name": "Montemayor",
+      "blurb": "A lead only, for Jesus Solis’s possible mother."
+    }
+  ],
+  "people": [
+    {
+      "id": "jordon-rushing",
+      "name": "Jordon Rushing",
+      "shortName": "Jordon Rushing",
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "This record",
+      "relation": "The person this tree is built around",
+      "story": "The family record is centered on Jordon Rushing. His father is Brent L. Rushing and his mother is Renee (McGowan) Rushing. His brothers are Jesse, Joel, and Jeremey.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "jesse-rushing",
+      "name": "Jesse Rushing",
+      "shortName": "Jesse Rushing",
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Brother",
+      "relation": "Brother of Jordon",
+      "story": "Brother of Jordon, and a son of Brent and Renee. Birth order was not recorded.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "joel-rushing",
+      "name": "Joel Rushing",
+      "shortName": "Joel Rushing",
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Brother",
+      "relation": "Brother of Jordon",
+      "story": "Brother of Jordon, and a son of Brent and Renee. Birth order was not recorded.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "jeremey-rushing",
+      "name": "Jeremey Rushing",
+      "shortName": "Jeremey Rushing",
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Brother",
+      "relation": "Brother of Jordon",
+      "story": "Brother of Jordon, and a son of Brent and Renee. The name is spelled Jeremey, as given. Birth order was not recorded.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "brent-rushing",
+      "name": "Brent L. Rushing",
+      "shortName": "Brent L. Rushing",
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Father",
+      "relation": "Father of Jordon",
+      "story": "Jordon's father, and a son of Charlie Thomas Rushing and Sharon (Branscomb) Adkins. Brother of Bartley (Bart) R. Rushing.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "bart-rushing",
+      "name": "Bartley (Bart) R. Rushing",
+      "shortName": "Bart Rushing",
+      "aka": [
+        "Bartley R. Rushing",
+        "Bart Rushing"
+      ],
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Paternal uncle",
+      "relation": "Father's brother",
+      "story": "Brent's brother, son of Charlie Thomas Rushing and Sharon (Branscomb) Adkins.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "renee-mcgowan",
+      "name": "Renee (McGowan) Rushing",
+      "shortName": "Renee (McGowan) Rushing",
+      "aka": [
+        "Renee McGowan"
+      ],
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Mother",
+      "relation": "Mother of Jordon",
+      "story": "Jordon's mother. Her parents are Jerry McGowan and Socorro “Lucky” (Solis) McGowan. Her siblings, in the spelling the family uses, are Michelle, Evette, Denise, and Micheal.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "michelle-mcgowan",
+      "name": "Michelle McGowan",
+      "shortName": "Michelle McGowan",
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Maternal aunt",
+      "relation": "Mother's sister",
+      "story": "Renee's sister, daughter of Jerry McGowan and Socorro “Lucky” (Solis) McGowan. Spelled as the family gave it.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "evette-mcgowan",
+      "name": "Evette McGowan",
+      "shortName": "Evette McGowan",
+      "aka": [
+        "Yvette McGowan"
+      ],
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Maternal aunt",
+      "relation": "Mother's sister",
+      "story": "Renee's sister. The family spelling is Evette; the index spelling is Yvette.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "denise-mcgowan",
+      "name": "Denise McGowan",
+      "shortName": "Denise McGowan",
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Maternal aunt",
+      "relation": "Mother's sister",
+      "story": "Renee's sister, daughter of Jerry McGowan and Socorro “Lucky” (Solis) McGowan.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "micheal-mcgowan",
+      "name": "Micheal McGowan",
+      "shortName": "Micheal McGowan",
+      "aka": [
+        "Michael McGowan"
+      ],
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Maternal uncle",
+      "relation": "Mother's brother",
+      "story": "Renee's brother. The family spelling is Micheal; the index spelling is Michael.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "charlie-thomas-rushing",
+      "name": "Charlie Thomas “Tom” Rushing",
+      "shortName": "Charlie Thomas Rushing",
+      "fanName": "Charlie Thomas",
+      "aka": [
+        "Tom Rushing",
+        "Tom T Rushing",
+        "Charlie T Rushing",
+        "Charles T Rushing",
+        "Thomas Rushing",
+        "Tom Charlie Rushing"
+      ],
+      "living": false,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Paternal grandfather",
+      "relation": "Father's father",
+      "birth": {
+        "date": "18 Apr 1939",
+        "note": "The California Birth Index has no Thomas, Charles, or Charlie Rushing born in 1939, so he was probably born outside California. His Social Security number was issued in California."
+      },
+      "death": {
+        "date": "13 Feb 2008",
+        "place": "Stockton, San Joaquin County, California",
+        "note": "He was 68. The Social Security Death Index marks the death “P”, meaning a death certificate was seen. Last residence California, ZIP 95203 (Stockton). FamilySearch’s copy of the SSDI lists the last residence as San Joaquin County."
+      },
+      "story": "Father of Brent and Bart, and husband of Sharon, who was born a Branscomb and later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents and birthplace are still unknown.",
+      "facts": [
+        "Aliases include Charlie Thomas Rushing, Tom T Rushing, Charlie T, Charles T, and Thomas.",
+        "The people-search listing “Tom Charlie Rushing, Age 68 (Deceased)”, Stockton, mentions past locations in San Jose, Daly City, and Lemoore. Brent, Bart, and Sharon are not listed. The one relative it names is Jeannette Caldwell. Her relationship is not stated.",
+        "No Stockton obituary turned up on Legacy.com, Echovita, Dignity Memorial, or obituariesonthenet. The Stockton Record returned a payment-required error, and Tributearchive returned 403.",
+        "Find a Grave has no Charlie or Thomas Rushing among the Stockton city, Stockton Rural, or Cherokee Memorial Park (Lodi) memorials. Park View Cemetery in Manteca has four Rushings — Antonio Walter, Eugene Allen, Mary Elizabeth, and William John — and none is a Charlie or Thomas.",
+        "The VA Gravesite Locator and the BIRLS update file (deaths 2020–2023) have no Charlie Thomas. The main BIRLS file would not download. No NUMIDENT entry exists for him. That file likely only runs through deaths in 2007, and he died in 2008.",
+        "A different Thomas Charles Rushing in the California Birth Index was ruled out. Charles A. Rushing, born 25 Oct 1924 in Alameda County, mother’s maiden name Cook, was also ruled out. An SSDI entry for a Charles Rushing born that day died in April 1981, with no place given.",
+        "The Houston census lead is ruled out: Thomas Charles Rushing, son of Raymond Dural Rushing and Leola Kennedy, died in 2000.",
+        "The Louisiana lead is ruled out: Charlie Rushing, son of Adger and Minnie M. Rushing of Bossier Parish, died on 16 Jul 1940 in Benton."
+      ],
+      "associations": [
+        {
+          "personId": "dolores-erasmy",
+          "confidence": "likely",
+          "text": "California Marriage Index 1960–1985. Charlie T Rushing, born 1939, and Dolores R. Erasmy married in 1971 in San Francisco. She is also indexed as Lech. There are two index records, one for each spouse. The name and birth year match Charlie, so this is likely him."
+        },
+        {
+          "personId": "patricia-finucane",
+          "confidence": "possible",
+          "text": "California Marriage Index 1960–1985, from search results only; no record link. Thomas C Rushing, born 1939, and Patricia L. Finucane married in 1974 in San Luis Obispo. The birth year matches, but the name is Thomas C rather than Charlie T, so this may be a different man."
+        },
+        {
+          "personId": "jeannette-caldwell",
+          "confidence": "lead",
+          "text": "The only relative named on the Stockton people-search listing. Her relationship is not stated. She could be a daughter from a later marriage, but nothing shows that."
+        }
+      ],
+      "sources": [
+        "fs-divorce-charlie",
+        "fs-ssdi",
+        "fs-public-records",
+        "archive-ssdi",
+        "spokeo",
+        "findagrave-stockton",
+        "findagrave-cherokee",
+        "interment-manteca",
+        "va-graves",
+        "cabirth-thomas",
+        "cabirth-charles",
+        "cadeath-charles",
+        "fs-dolores-1",
+        "fs-dolores-2",
+        "fs-houston",
+        "fs-louisiana",
+        "fs-louisiana-death"
+      ],
+      "textCitations": [
+        "Confirmed by Jordon",
+        "PeopleWin"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "sharon-branscomb",
+      "name": "Sharon Darlene (Branscomb) Adkins",
+      "shortName": "Sharon (Branscomb) Adkins",
+      "aka": [
+        "Sharon Darlene Branscomb",
+        "Sharon Darlene Rushing",
+        "Sharon D. Branscomb"
+      ],
+      "living": true,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Paternal grandmother",
+      "relation": "Father's mother",
+      "story": "Jordon’s paternal grandmother. Her maiden name is Branscomb, and she later used Adkins. Kate Mayo’s local history lists her as the daughter of Everett and Elizabeth Branscomb and as Mrs. Thomas Rushing. Her brother Ernie was confirmed by Jordon. A sister, Joleen, was named by the family and is not supported as a full sister by that history or by Ernie’s blog.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "raymond-rushing",
+      "name": "Raymond Dural Rushing",
+      "shortName": "Raymond Dural Rushing",
+      "living": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Ruled out as Charlie’s father",
+      "story": "The 1950 census in Houston, Texas, lists him as the father of a Thomas Charles Rushing, age 12, with Leola Kennedy and siblings Babbie Wayne and Barbara Ann. That son’s tree profile gives 1937–2000. Charlie Thomas Rushing died in 2008, so this is a different family.",
+      "facts": [
+        "FamilySearch census 1950: Thomas Charles Rushing, age 12, son of Raymond Dural Rushing and Leola Kennedy."
+      ],
+      "textCitations": [
+        "FamilySearch, 1950 census"
+      ],
+      "inTree": false,
+      "sources": [
+        "fs-houston"
+      ]
+    },
+    {
+      "id": "leola-rushing",
+      "name": "Leola (Kennedy) Rushing",
+      "shortName": "Leola (Kennedy) Rushing",
+      "living": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Ruled out as Charlie’s mother",
+      "story": "Named with Raymond Dural Rushing on the 1950 Houston census. Their son Thomas Charles died in 2000, not in 2008, so this is not Charlie’s mother.",
+      "facts": [],
+      "textCitations": [
+        "FamilySearch, 1950 census"
+      ],
+      "inTree": false,
+      "aka": [
+        "Leola Kennedy"
+      ],
+      "sources": [
+        "fs-houston"
+      ]
+    },
+    {
+      "id": "dolores-erasmy",
+      "name": "Dolores R. Erasmy",
+      "shortName": "Dolores R. Erasmy",
+      "aka": [
+        "Dolores R. Lech"
+      ],
+      "living": true,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "Possible later wife",
+      "relation": "Likely later wife of Charlie Thomas Rushing",
+      "story": "Named with a Charlie T Rushing in the California Marriage Index. She is also indexed as Lech. Shown here by name and relationship only.",
+      "namedBy": "Research index"
+    },
+    {
+      "id": "patricia-finucane",
+      "name": "Patricia L. Finucane",
+      "shortName": "Patricia L. Finucane",
+      "living": true,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "possible",
+      "role": "Possible later wife",
+      "relation": "Possible wife of a Thomas C Rushing",
+      "story": "Named with a Thomas C Rushing born the same year as Charlie. The given name does not match Charlie T, so this may be a different man. No record link was found. Shown here by name and relationship only.",
+      "namedBy": "Research index"
+    },
+    {
+      "id": "jeannette-caldwell",
+      "name": "Jeannette Caldwell",
+      "shortName": "Jeannette Caldwell",
+      "living": true,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "lead",
+      "role": "Lead only",
+      "relation": "Named on Charlie’s people-search listing; relationship unknown",
+      "story": "The only relative named on the Stockton listing for Tom Charlie Rushing. Nothing shows how they are related. She could be a daughter from a later marriage, but nothing shows that.",
+      "namedBy": "People-search listing"
+    },
+    {
+      "id": "thomas-charles-ruled-out",
+      "name": "Thomas Charles Rushing",
+      "shortName": "Thomas Charles Rushing",
+      "living": true,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Ruled out as Charlie",
+      "story": "The only Thomas Charles Rushing in the California Birth Index is not Jordon’s grandfather. Jordon confirmed Charlie Thomas Rushing instead. His birth details are not repeated here.",
+      "namedBy": "California Birth Index; Jordon"
+    },
+    {
+      "id": "charles-a-rushing",
+      "name": "Charles A. Rushing",
+      "shortName": "Charles A. Rushing",
+      "living": false,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Ruled out as Charlie",
+      "birth": {
+        "date": "25 Oct 1924",
+        "place": "Alameda County, California",
+        "note": "Mother’s maiden name Cook."
+      },
+      "death": {
+        "date": "April 1981",
+        "note": "Social Security Death Index. No place given."
+      },
+      "story": "Nothing ties him to Sharon, Brent, Bart, or Stockton. Jordon confirmed Charlie Thomas Rushing instead.",
+      "sources": [
+        "cabirth-charles",
+        "cadeath-charles"
+      ],
+      "textCitations": [
+        "SSDI",
+        "Jordon"
+      ]
+    },
+    {
+      "id": "ernie-branscomb",
+      "name": "Ernie (Ernest Leroy) Branscomb",
+      "shortName": "Ernie Branscomb",
+      "aka": [
+        "Ernest Leroy Branscomb"
+      ],
+      "living": true,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Great-uncle",
+      "relation": "Sharon’s brother",
+      "story": "Sharon’s brother, confirmed by Jordon. Kate Mayo’s history lists him as a son of Everett and Elizabeth. His blog describes his mother Elsie, his sister Sharon, and his grandfather Bill Rathjens.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "joleen-branscomb",
+      "name": "Joleen Branscomb",
+      "shortName": "Joleen Branscomb",
+      "aka": [
+        "Jolene Branscomb"
+      ],
+      "living": true,
+      "line": "branscomb",
+      "confidence": "not-supported",
+      "role": "Named, not supported",
+      "relation": "Named as Sharon’s sister; not supported as a full sister",
+      "siblingOf": [
+        "sharon-branscomb"
+      ],
+      "story": "Named by Jordon. Kate Mayo’s history lists only two children for Everett and Elsie, Sharon and Ernest. Ernie’s blog speaks of one sister. She is not a documented full sister. She could be a half-sister, a cousin, or a married or nickname form of another name.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "everett-branscomb",
+      "name": "Everett J. (James) Branscomb",
+      "shortName": "Everett J. Branscomb",
+      "fanName": "Everett J.",
+      "aka": [
+        "Everett James Branscomb",
+        "Everett (Elsie) Branscomb"
+      ],
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Great-grandfather",
+      "relation": "Father of Sharon",
+      "birth": {
+        "date": "26 Jul 1920",
+        "note": "Mother’s maiden name Middleton."
+      },
+      "death": {
+        "date": "23 May 1968",
+        "place": "Humboldt County, California",
+        "note": "Buried at Laytonville Cemetery."
+      },
+      "story": "Father of Sharon and Ernie. Born 26 Jul 1920, died 23 May 1968 in Humboldt County, mother’s maiden name Middleton. Buried at Laytonville Cemetery. Kate Mayo: he was born in 1920 and married Elizabeth Rathjens in 1940. Ernie’s blog calls the family bar in Briceland “Everett and Elsie’s” and says his father drove a truck for the Mast Lumber company in Laytonville.",
+      "facts": [
+        "The 1950 census index lists him at 28, a truck driver at a sawmill, on page 19 of district 23-16 in Long Valley, near Laytonville, with Elsie (26) and his younger brother Edwin (16). William H. Rathjens, 62, born in Germany, a carpenter, is on the same sheet. Sharon and Ernie are indexed on that sheet. Mayo and Ernie’s blog confirm this is the same family.",
+        "The Laytonville cemetery list gives him no military note. His brother Benjamin Leroy is marked U.S. Army, World War II. No enlistment, draft card, or headstone application for Everett was found in this research."
+      ],
+      "sources": [
+        "mayo-1974",
+        "cadeath-everett",
+        "layton-cem",
+        "mendocino-cem",
+        "ernie-briceland",
+        "ernie-lumber",
+        "edwin-obit",
+        "mendocino-1950-b"
+      ],
+      "textCitations": [
+        "CA Death Index"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "elsie-rathjens",
+      "name": "Elizabeth Augusta “Elsie” (Rathjens) Branscomb",
+      "shortName": "Elsie (Rathjens) Branscomb",
+      "fanName": "Elsie Rathjens",
+      "aka": [
+        "Elizabeth Augusta Branscomb",
+        "Elsie Rathjens Branscomb",
+        "Elizabet A. Rathgens"
+      ],
+      "living": false,
+      "line": "rathjens",
+      "confidence": "confirmed",
+      "role": "Great-grandmother",
+      "relation": "Mother of Sharon",
+      "birth": {
+        "date": "14 Jan 1923",
+        "place": "Mendocino County, California",
+        "note": "Mother’s maiden name Biesalski. The birth index spells the surname Rathgens."
+      },
+      "death": {
+        "date": "28 Nov 2017",
+        "note": "Buried at Laytonville Cemetery as Elizabeth Augusta Branscomb."
+      },
+      "story": "Mother of Sharon and Ernie. Mayo says Bill Rathjens was the father of Elsie Rathjens, who married Everett Branscomb. Ernie calls her his mother. She and her sister-in-law Vivian Newland ran the Owens Alley soda fountain in Garberville. Buried at Laytonville as Elizabeth Augusta Branscomb. She died 28 Nov 2017.",
+      "facts": [
+        "Born 14 Jan 1923 in Mendocino County. Mother’s maiden name Biesalski. The birth index spells the surname Rathgens.",
+        "A 2018 Willits News caption calls her Elsie Rathjens Branscomb. A 2018 local-history photo from the Elsie Branscomb Collection shows five-year-old Elsie at Bill Rathjens’s service station north of Laytonville."
+      ],
+      "sources": [
+        "mayo-1974",
+        "mendocino-births",
+        "mendocino-cem",
+        "willits-news",
+        "ernie-owens",
+        "ernie-rvfd",
+        "mendocino-1950-b"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "edwin-branscomb",
+      "name": "Edwin Branscomb",
+      "shortName": "Edwin Branscomb",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Everett’s brother",
+      "relation": "Brother of Everett J. Branscomb",
+      "birth": {
+        "date": "1934"
+      },
+      "death": {
+        "date": "2023",
+        "note": "Obituary in the Fort Bragg Advocate-News. It gives the years 1934–2023."
+      },
+      "story": "Everett’s younger brother. Mayo lists him among Roy and Ruby’s five children. The 1950 census index lists him at 16 on the Long Valley sheet. His obituary names his parents as Ruby and Roy and his brothers as Ben and Everett (Elsie).",
+      "sources": [
+        "mayo-1974",
+        "edwin-obit",
+        "mendocino-1950-b"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "benjamin-l-branscomb",
+      "name": "Benjamin Leroy “Ben” Branscomb",
+      "shortName": "Benjamin Leroy Branscomb",
+      "aka": [
+        "Ben Branscomb",
+        "Benjamin L. Branscomb"
+      ],
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Everett’s brother",
+      "relation": "Son of Roy and Ruby",
+      "story": "Mayo lists him among Roy and Ruby’s five children: Ben, Everett, Lillian, Vivian, and Edwin. The 1930 census lists a son Benjamin L. The Laytonville cemetery list marks him U.S. Army, World War II. That is the only documented Branscomb military service found in this research. No birth or death year is given beyond the cemetery mark.",
+      "inTree": true,
+      "notable": "U.S. Army, WWII",
+      "sources": [
+        "mayo-1974",
+        "layton-cem",
+        "rootsmagic"
+      ]
+    },
+    {
+      "id": "lillian-branscomb",
+      "name": "Lillian Branscomb",
+      "shortName": "Lillian Branscomb",
+      "living": true,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Everett’s sister",
+      "relation": "Daughter of Roy and Ruby",
+      "story": "Named by Kate Mayo as a child of Roy and Ruby, and listed with them on the census. No death date is in this record.",
+      "namedBy": "Census household of Roy and Ruby",
+      "inTree": true
+    },
+    {
+      "id": "vivian-branscomb",
+      "name": "Vivian (Branscomb) Newland",
+      "shortName": "Vivian Branscomb",
+      "living": true,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "Everett’s sister",
+      "relation": "Daughter of Roy and Ruby",
+      "story": "Named by Kate Mayo as a daughter of Roy and Ruby. Ernie’s blog calls her Vivian Newland, Elsie’s sister-in-law. No death date is in this record.",
+      "namedBy": "Census household of Roy and Ruby",
+      "inTree": true,
+      "aka": [
+        "Vivian Newland"
+      ]
+    },
+    {
+      "id": "roy-branscomb",
+      "name": "Roy Edmond Branscomb",
+      "shortName": "Roy Edmond Branscomb",
+      "fanName": "Roy Edmond",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "2nd great-grandfather",
+      "relation": "Grandfather of Sharon",
+      "birth": {
+        "date": "1892"
+      },
+      "death": {
+        "date": "1939",
+        "note": "Buried at Laytonville. He died before Sharon was born."
+      },
+      "story": "Father of Everett. Married Ruby Irene Middleton on 13 Oct 1917 in Mendocino County. Mayo lists their five children as Ben, Everett, Lillian, Vivian, and Edwin. He died in 1939 and is buried at Laytonville. He died before Sharon was born.",
+      "facts": [
+        "Edwin’s obituary names his parents as Ruby and Roy and his brothers as Ben and Everett. Benjamin L. in the 1930 census is likely that Ben."
+      ],
+      "sources": [
+        "mayo-1974",
+        "rootsmagic",
+        "mendocino-marr",
+        "mendocino-cem",
+        "edwin-obit"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "ruby-middleton",
+      "name": "Ruby Irene (Middleton) Branscomb",
+      "shortName": "Ruby (Middleton) Branscomb",
+      "fanName": "Ruby Middleton",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "2nd great-grandmother",
+      "relation": "Grandmother of Sharon",
+      "birth": {
+        "date": "22 Jun 1901",
+        "place": "Branscomb, California",
+        "note": "Mayo says she was born in 1900. The RootsMagic compilation gives 22 Jun 1901."
+      },
+      "death": {
+        "date": "1991",
+        "note": "Buried at Laytonville."
+      },
+      "story": "Mother of Everett. Daughter of Lafayette DeWitt “Lafe” Middleton and Laura Ellen Lockhart. Married Roy Edmond Branscomb on 13 Oct 1917 in Mendocino County.",
+      "sources": [
+        "mayo-1974",
+        "roots-ruby",
+        "rootsmagic",
+        "mendocino-marr",
+        "mendocino-cem"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "joseph-edmond-branscomb",
+      "name": "Joseph Edmond “Ed” Branscomb",
+      "shortName": "Joseph Edmond Branscomb",
+      "fanName": "Joseph Edmond",
+      "aka": [
+        "Joseph Edward Branscomb",
+        "J.G. Branscomb"
+      ],
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "3rd great-grandfather",
+      "relation": "Sharon’s great-grandfather",
+      "birth": {
+        "date": "1866",
+        "place": "Sonoma County, California",
+        "note": "Mayo says 1866. An earlier census compilation said 1865."
+      },
+      "death": {
+        "date": "1941",
+        "place": "Laytonville, California",
+        "note": "Buried at Laytonville. Mayo says he farmed in Long Valley and died there in 1941."
+      },
+      "story": "Father of Roy, and constable of Long Valley township for seventeen years. Sharon’s 3rd-great-grandfather. His wife was Zarilda (Sally) Poe, daughter of Robert and Louisa Poe.",
+      "facts": [
+        "Mayo and Ernie’s blog give the marriage as 2 Aug 1887. The Mendocino marriage index says 2 Aug 1889, under “Branscomb, J.G.” and “Poe, Zarilda”.",
+        "The 1910 and 1920 censuses show Joseph with son Roy. The 1914 county history calls Joseph Edmond a rancher in Long Valley, among Benjamin’s children. Mayo lists him among those ten children."
+      ],
+      "sources": [
+        "mayo-1974",
+        "ernie-genealogy",
+        "mendocino-marr",
+        "rootsmagic",
+        "mendocino-cem",
+        "county-history"
+      ],
+      "inTree": true,
+      "notable": "Constable"
+    },
+    {
+      "id": "zarilda-poe",
+      "name": "Zarilda “Sally” (Poe) Branscomb",
+      "shortName": "Zarilda “Sally” Branscomb",
+      "fanName": "Zarilda Poe",
+      "aka": [
+        "Sallie Poe",
+        "Sally Poe",
+        "Sally Branscomb",
+        "Zarilda Poe"
+      ],
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "3rd great-grandmother",
+      "relation": "Sharon’s great-grandmother",
+      "birth": {
+        "date": "1871"
+      },
+      "death": {
+        "date": "1941",
+        "note": "Buried at Laytonville."
+      },
+      "story": "Wife of Joseph Edmond Branscomb and mother of Roy. Mayo says she was the daughter of Robert and Louisa Poe. Called Sally in Mayo and Sallie in the 1910 census.",
+      "sources": [
+        "mayo-1974",
+        "rootsmagic",
+        "mendocino-marr",
+        "mendocino-cem"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "benjamin-franklin-branscomb",
+      "name": "Benjamin Franklin Branscomb",
+      "shortName": "Benjamin Franklin Branscomb",
+      "fanName": "Benjamin Franklin",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "4th great-grandfather",
+      "relation": "Sharon’s 2nd great-grandfather",
+      "birth": {
+        "date": "24 Mar 1836",
+        "place": "Ohio",
+        "note": "The 1914 county history gives 24 Mar 1836 and death in 1923. Wikipedia gives 1832–1921. The years disagree."
+      },
+      "death": {
+        "date": "1923",
+        "note": "Buried near Branscomb. Wikipedia gives 1921."
+      },
+      "story": "Sharon’s 4th-great-grandfather, and the man for whom Branscomb, California is named. He came to California in 1857 with the Benjamin Taylor ox-team wagon train, married Jane Taylor in 1859 near Sebastopol, homesteaded at Branscomb in 1880, founded the first school, ran a hotel, store, and livery, and in 1894–95 became the first postmaster. The settlement took his name. Mayo lists Joseph Edmond among his ten children.",
+      "facts": [
+        "John Mitchell Branscomb ran the store and was postmaster. Charles William Branscomb was a blacksmith in Covelo and Laytonville. Both are sons of Benjamin, so Sharon’s great-great-uncles, not a separate family."
+      ],
+      "sources": [
+        "mayo-1974",
+        "county-history",
+        "wiki-branscomb",
+        "mendocino-cem"
+      ],
+      "inTree": true,
+      "notable": "Town founder"
+    },
+    {
+      "id": "jane-taylor",
+      "name": "Jane (Taylor) Branscomb",
+      "shortName": "Jane (Taylor) Branscomb",
+      "fanName": "Jane Taylor",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "confirmed",
+      "role": "4th great-grandmother",
+      "relation": "Sharon’s 2nd great-grandmother",
+      "birth": {
+        "date": "1839"
+      },
+      "death": {
+        "date": "1919",
+        "note": "Buried near Branscomb."
+      },
+      "story": "Married Benjamin Franklin Branscomb in 1859 near Sebastopol. The 1914 history and Mayo are the sources for her place in his household. Birth and death years in the compiled line are 1839–1919. Ernie’s blog, which he marks unverified, says she was born in De Kalb County, Missouri, and that her mother was Rachael Ernest.",
+      "sources": [
+        "mayo-1974",
+        "county-history",
+        "mendocino-cem",
+        "ernie-genealogy"
+      ],
+      "inTree": true,
+      "facts": [
+        "Mayo says the wagon-train captain, Benjamin Taylor, was accompanied by his daughter Jane."
+      ]
+    },
+    {
+      "id": "joseph-e-branscomb",
+      "name": "Joseph E. Branscomb",
+      "shortName": "Joseph E. Branscomb",
+      "fanName": "Joseph E.",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "possible",
+      "role": "5th great-grandfather",
+      "relation": "Possible father of Benjamin Franklin",
+      "birth": {
+        "place": "Henry County, Virginia",
+        "note": "The family story says he came from Virginia by way of Ohio, Illinois, Iowa, and Missouri."
+      },
+      "death": {
+        "date": "1865",
+        "place": "Missouri",
+        "note": "The 1914 history says he was assassinated in Missouri a few days before Lincoln’s assassination."
+      },
+      "story": "Named in the 1914 county history as Benjamin Franklin Branscomb’s father. The history says he was assassinated in Missouri a few days before Lincoln’s assassination, in 1865. Ernie’s blog, which he describes as unverified, adds that Joseph was born in 1813, married Diana Pierce in Jackson County, Ohio, about 1835, lived in Knox County, Illinois, Dubuque, Iowa in 1854, and De Kalb County, Missouri in 1856, where he was sheriff, and that a rival story puts the killing in Grass Valley, California. Those extras stay unverified.",
+      "sources": [
+        "county-history",
+        "ernie-genealogy"
+      ],
+      "inTree": true,
+      "facts": [
+        "Born in Henry County, Virginia, according to the 1914 history. The family story says he came from Virginia by way of Ohio, Illinois, Iowa, and Missouri.",
+        "Ernie also says Joseph was the son of an Edmond Branscom born in the late 1700s. That claim is part of the unverified blog account and is not drawn as a further generation."
+      ]
+    },
+    {
+      "id": "diana-pierce",
+      "name": "Diana (Pierce) Branscomb",
+      "shortName": "Diana (Pierce) Branscomb",
+      "fanName": "Diana Pierce",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "possible",
+      "role": "5th great-grandmother",
+      "relation": "Possible mother of Benjamin Franklin",
+      "birth": {
+        "place": "Fayette County, Ohio"
+      },
+      "story": "Named in the 1914 county history as Benjamin Franklin Branscomb’s mother, born in Fayette County, Ohio. The history does not give a death date. Ernie’s unverified account says she married Joseph in Jackson County, Ohio, about 1835.",
+      "sources": [
+        "county-history",
+        "ernie-genealogy"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "john-m-branscomb",
+      "name": "John Mitchell “John M.” Branscomb",
+      "shortName": "John M. Branscomb",
+      "aka": [
+        "John Mitchell Branscomb"
+      ],
+      "living": false,
+      "line": "branscomb",
+      "confidence": "likely",
+      "role": "Sharon’s great-great-uncle",
+      "relation": "Son of Benjamin Franklin Branscomb",
+      "story": "Son of Benjamin Franklin Branscomb. Mayo says he ran the Branscomb store and was postmaster until the early 1940s. He married Nellie Frances Raab. The Mendocino marriage index lists John Mitchell and Nellie Raab in 1916. He is one of Sharon’s great-great-uncles, not a separate family.",
+      "sources": [
+        "mayo-1974",
+        "county-history",
+        "mendocino-marr"
+      ],
+      "inTree": true,
+      "birth": {
+        "date": "1871"
+      },
+      "notable": "Postmaster"
+    },
+    {
+      "id": "nellie-raab",
+      "name": "Nellie Frances (Raab) Branscomb",
+      "shortName": "Nellie Frances Raab",
+      "beside": "john-m-branscomb",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "likely",
+      "role": "John’s wife",
+      "relation": "Wife of John Mitchell Branscomb",
+      "story": "Married John Mitchell Branscomb in 1916. The Mendocino marriage index lists John Mitchell and Nellie Raab.",
+      "sources": [
+        "mendocino-marr",
+        "county-history"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "william-garfield-branscom",
+      "name": "William Garfield Branscom",
+      "shortName": "William Garfield Branscom",
+      "aka": [
+        "William Garfield Branscomb"
+      ],
+      "living": false,
+      "inTree": false,
+      "line": "branscomb",
+      "confidence": "not-linked",
+      "role": "Not linked",
+      "relation": "Not connected to Sharon",
+      "birth": {
+        "date": "1881",
+        "place": "Iowa"
+      },
+      "death": {
+        "date": "1969",
+        "place": "Redding"
+      },
+      "story": "A WikiTree profile exists for a William Garfield Branscom, born in Iowa and died in Redding. Nothing connects him to Sharon. He is not part of this tree. The surname is spelled Branscom on that profile.",
+      "textCitations": [
+        "WikiTree"
+      ]
+    },
+    {
+      "id": "william-rathjens",
+      "name": "William Heinrich “Bill” Rathjens",
+      "shortName": "Bill Rathjens",
+      "fanName": "Bill Rathjens",
+      "aka": [
+        "William H. Rathjens",
+        "Wilhelm Heinrich Rathjens",
+        "Grampa Bill"
+      ],
+      "living": false,
+      "line": "rathjens",
+      "confidence": "confirmed",
+      "role": "2nd great-grandfather",
+      "relation": "Father of Elsie",
+      "birth": {
+        "date": "10 Oct 1888",
+        "place": "Elmshorn, Germany",
+        "note": "A comment on Ernie’s blog quotes a 1942 draft registration for this birthplace. That detail is likely, not a record read here."
+      },
+      "death": {
+        "date": "11 Sep 1965",
+        "place": "Humboldt County, California"
+      },
+      "story": "Elsie’s father, confirmed by Kate Mayo. He owned a service station north of Laytonville, managed the Rancho Primero ranch, sold Kohler light plants, and supplied the Hartsook Inn’s first electricity. A 1926 newspaper notice records his naturalization. Ernie writes that Bill served as a young man in the Kaiser’s German army and held a 1922 volunteer fire-marshal document. A commenter says a World War I draft registration exists for him.",
+      "facts": [
+        "No record found in this research states that he was Elizabeth’s father. He is drawn with a dotted line for that reason."
+      ],
+      "sources": [
+        "mayo-1974",
+        "ernie-bill",
+        "ernie-draft",
+        "ernie-hartsook",
+        "willits-rancho",
+        "willits-news"
+      ],
+      "textCitations": [
+        "CA Death Index",
+        "Mendocino newspaper index"
+      ],
+      "inTree": true,
+      "notable": "Rancho Primero"
+    },
+    {
+      "id": "augusta-biesalski",
+      "name": "Augusta (Biesalski) Rathjens",
+      "shortName": "Augusta (Biesalski) Rathjens",
+      "fanName": "Augusta Rathjens",
+      "living": false,
+      "line": "rathjens",
+      "confidence": "likely",
+      "role": "2nd great-grandmother",
+      "relation": "Likely mother of Elsie",
+      "birth": {
+        "date": "30 Sep 1889",
+        "place": "Outside the United States",
+        "note": "1950 census index: Denmark. A blog commenter reads the 1920 census as Lorraine. The two birthplaces conflict."
+      },
+      "death": {
+        "date": "27 Aug 1953",
+        "place": "Mendocino County, California",
+        "note": "California Death Index. Ernie writes 1957. Mother’s maiden name Lentens."
+      },
+      "story": "Elsie’s birth record gives her mother’s maiden name as Biesalski, and Ernie’s blog names his grandmother as Augusta. Her records disagree. The California Death Index gives 27 Aug 1953 in Mendocino County, mother’s maiden name Lentens. Ernie writes 1957. A blog commenter reads her 1920 census birthplace as Lorraine. The 1950 census index says Denmark and lists her as a patient at the state hospital in Ukiah. She is buried at Ukiah Cemetery.",
+      "sources": [
+        "cadeath-augusta",
+        "mendocino-1950-r",
+        "ernie-bill"
+      ],
+      "textCitations": [
+        "Cemetery index"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "jerry-mcgowan",
+      "name": "Jerry (Gerald Thomas) McGowan",
+      "shortName": "Jerry McGowan",
+      "aka": [
+        "Gerald Thomas McGowan"
+      ],
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Maternal grandfather",
+      "relation": "Mother's father",
+      "story": "Jordon's maternal grandfather, husband of Socorro “Lucky” (Solis) McGowan, and father of Renee and her siblings. His parents are Joseph Peter McGowan and Nora Bridget (Leahy) McGowan.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "margaret-anne-mcgowan",
+      "name": "Margaret Anne McGowan",
+      "shortName": "Margaret Anne McGowan",
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Great-aunt",
+      "relation": "Jerry’s sister",
+      "story": "Listed among Jerry’s siblings: a McGowan child with a Leahy mother. Drawn as likely, not confirmed.",
+      "namedBy": "CA Birth Index; FamilySearch",
+      "inTree": true
+    },
+    {
+      "id": "mary-nora-mcgowan",
+      "name": "Mary Nora McGowan",
+      "shortName": "Mary Nora McGowan",
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Great-aunt",
+      "relation": "Jerry’s sister",
+      "story": "Listed among Jerry’s siblings: a McGowan child with a Leahy mother.",
+      "namedBy": "CA Birth Index; FamilySearch",
+      "inTree": true
+    },
+    {
+      "id": "william-joseph-mcgowan",
+      "name": "William Joseph McGowan",
+      "shortName": "William J. McGowan",
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Great-uncle",
+      "relation": "Jerry’s brother",
+      "story": "Listed among Jerry’s siblings: a McGowan child with a Leahy mother.",
+      "namedBy": "CA Birth Index; FamilySearch",
+      "inTree": true
+    },
+    {
+      "id": "kathleen-frances-mcgowan",
+      "name": "Kathleen Frances McGowan",
+      "shortName": "Kathleen McGowan",
+      "aka": [
+        "Kathleen Frances McGowan"
+      ],
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Great-aunt",
+      "relation": "Jerry’s sister",
+      "story": "Listed among Jerry’s siblings: a McGowan child with a Leahy mother.",
+      "namedBy": "CA Birth Index; FamilySearch",
+      "inTree": true
+    },
+    {
+      "id": "cecilia-anne-mcgowan",
+      "name": "Cecilia Anne McGowan",
+      "shortName": "Cecilia Anne McGowan",
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Great-aunt",
+      "relation": "Jerry’s sister",
+      "story": "Listed among Jerry’s siblings: a McGowan child with a Leahy mother.",
+      "namedBy": "CA Birth Index; FamilySearch",
+      "inTree": true
+    },
+    {
+      "id": "eileen-patricia-mcgowan",
+      "name": "Eileen Patricia McGowan",
+      "shortName": "Eileen P. McGowan",
+      "aka": [
+        "Eileen Patricia McGowan"
+      ],
+      "living": true,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Great-aunt",
+      "relation": "Jerry’s sister",
+      "story": "Listed among Jerry’s siblings: a McGowan child with a Leahy mother.",
+      "namedBy": "CA Birth Index; FamilySearch",
+      "inTree": true
+    },
+    {
+      "id": "joseph-peter-mcgowan",
+      "name": "Joseph Peter McGowan",
+      "shortName": "Joseph Peter McGowan",
+      "fanName": "Joseph Peter",
+      "living": false,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Great-grandfather",
+      "relation": "Jerry’s father",
+      "birth": {
+        "date": "15 Aug 1900",
+        "place": "San Francisco, California"
+      },
+      "death": {
+        "date": "18 Oct 1967",
+        "place": "San Francisco, California",
+        "note": "Buried at Holy Cross Catholic Cemetery, Colma. He lived in San Francisco in 1950."
+      },
+      "story": "Born in San Francisco on 15 Aug 1900, died there on 18 Oct 1967. Married Nora Bridget Leahy in San Francisco on 20 May 1931. Buried at Holy Cross Catholic Cemetery, Colma. Lived in San Francisco in 1950. A family-submitted genealogy post names his parents as Peter J. McGowan and Annie Tynan, who married in San Francisco in 1894.",
+      "sources": [
+        "fs-joseph",
+        "gen-mcgowan"
+      ],
+      "textCitations": [
+        "Jordon",
+        "FamilySearch tree summary"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "nora-leahy",
+      "name": "Nora Bridget (Leahy) McGowan",
+      "shortName": "Nora (Leahy) McGowan",
+      "fanName": "Nora Leahy",
+      "living": false,
+      "line": "leahy",
+      "confidence": "likely",
+      "role": "Great-grandmother",
+      "relation": "Jerry’s mother",
+      "birth": {
+        "date": "9 Oct 1905",
+        "place": "San Francisco, California",
+        "note": "She was born in San Francisco, so there is no Irish immigration record for her. If her parents came from Ireland, that origin is still unknown."
+      },
+      "death": {
+        "date": "1981"
+      },
+      "story": "A Social Security-derived index names her parents as Timothy Leahy and Margaret Hanley. No birthplace, dates, or immigration record for those parents was found.",
+      "sources": [
+        "sorted-nora",
+        "fs-joseph"
+      ],
+      "textCitations": [
+        "Jordon",
+        "FamilySearch tree summary"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "peter-j-mcgowan",
+      "name": "Peter J. McGowan",
+      "shortName": "Peter J. McGowan",
+      "fanName": "Peter J.",
+      "living": false,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "2nd great-grandfather",
+      "relation": "Father of Joseph Peter McGowan",
+      "birth": {
+        "date": "about 1868",
+        "place": "Queens County (now County Laois), Ireland"
+      },
+      "story": "A family-submitted genealogy post gives this birthplace and death. An independent Social Security-derived entry for his daughter Mary (McGowan) Conlon, born 30 May 1895 in San Francisco, names her parents as Peter McGowan and Anna Tynan. The post says he married Annie Tynan in San Francisco in 1894, and names his parents as Thomas McGowan and Mary O’Reilly.",
+      "textCitations": [
+        "FamilySearch tree summary"
+      ],
+      "inTree": true,
+      "death": {
+        "date": "5 Aug 1906",
+        "place": "San Francisco, California"
+      },
+      "sources": [
+        "gen-mcgowan",
+        "sorted-peter"
+      ]
+    },
+    {
+      "id": "annie-tynan",
+      "name": "Annie B. (Tynan) McGowan",
+      "shortName": "Annie (Tynan) McGowan",
+      "fanName": "Annie Tynan",
+      "living": false,
+      "line": "tynan",
+      "confidence": "likely",
+      "role": "2nd great-grandmother",
+      "relation": "Mother of Joseph Peter McGowan",
+      "birth": {
+        "date": "about 1872",
+        "note": "Birthplace and parents not found."
+      },
+      "story": "Married Peter J. McGowan in San Francisco in 1894. Also called Anna Tynan on the record for their daughter Mary Conlon.",
+      "textCitations": [
+        "FamilySearch tree summary"
+      ],
+      "inTree": true,
+      "sources": [
+        "gen-mcgowan",
+        "sorted-peter"
+      ]
+    },
+    {
+      "id": "socorro-solis",
+      "name": "Socorro “Lucky” (Solis) McGowan",
+      "shortName": "Lucky (Solis) McGowan",
+      "aka": [
+        "Socorro Solis",
+        "Lucky McGowan",
+        "Lucky Solis"
+      ],
+      "living": true,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Maternal grandmother",
+      "relation": "Mother's mother",
+      "story": "Jordon’s maternal grandmother, called Lucky. Her parents are named as Jesus M. Solis and Elena Hernandez Solis. Her brother Jess’s obituary lists Socorro (Jerry) McGowan among his siblings.",
+      "namedBy": "Jordon",
+      "inTree": true
+    },
+    {
+      "id": "jesus-solis",
+      "name": "Jesus M. Solis",
+      "shortName": "Jesus M. Solis",
+      "fanName": "Jesus M. Solis",
+      "aka": [
+        "Jesus Montemayor Solis"
+      ],
+      "living": false,
+      "line": "solis",
+      "confidence": "confirmed-as-named",
+      "role": "Great-grandfather",
+      "relation": "Lucky’s father",
+      "death": {
+        "note": "Died before 2004. Called “the late Jesus” in Jess’s 2010 obituary."
+      },
+      "story": "Died before 2004. A family-tree excerpt gives his name as Jesus Montemayor Solis. Louis Solis’s Social Security-derived entry, born 28 Jun 1937 in El Paso, names his parents as Jesus M. Solis and Elena Hernandez. Jess Solis’s obituary says Jess was born 22 Oct 1933 in El Paso, son of the late Jesus and Elena Solis. Jesus’s own birthplace and parents were not found.",
+      "textCitations": [
+        "MyHeritage excerpt",
+        "Pacifica Tribune"
+      ],
+      "inTree": true,
+      "facts": [
+        "The Montemayor middle name, and the names Manuel and Socorro among the children, match an El Paso family of Manuel Solis and Socorro Montemayor. That is a naming pattern only. No record links Jesus to them."
+      ],
+      "sources": [
+        "turlock-jess",
+        "sorted-louis",
+        "mercury-elena"
+      ]
+    },
+    {
+      "id": "elena-solis",
+      "name": "Elena (Hernandez) Solis",
+      "shortName": "Elena (Hernandez) Solis",
+      "fanName": "Elena H. Solis",
+      "living": false,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Great-grandmother",
+      "relation": "Lucky’s mother",
+      "birth": {
+        "date": "24 Jul 1914",
+        "note": "Birthplace not found. The family was in El Paso by 1933. She may have been born in Mexico or Texas."
+      },
+      "death": {
+        "date": "26 Feb 2010",
+        "place": "Pacifica area, California",
+        "note": "Age 95. Duggan’s Serra gives 26 Feb 2010. Another obituary site says 2 Mar 2010; the funeral-home date is the one kept here."
+      },
+      "story": "Mother of Lucky, Louis, Jess, and their siblings. Maiden name Hernandez is confirmed by the Louis Solis record. Her obituary names her mother, Gabina Barrios, and a brother, Moises Castillo.",
+      "sources": [
+        "duggans-elena",
+        "mercury-elena",
+        "sorted-louis"
+      ],
+      "textCitations": [
+        "Pacifica Tribune",
+        "CA Birth Index"
+      ],
+      "inTree": true,
+      "aka": [
+        "Elena H. Solis",
+        "Elena Hernandez"
+      ]
+    },
+    {
+      "id": "gabina-barrios",
+      "name": "Gabina Barrios",
+      "shortName": "Gabina Barrios",
+      "fanName": "Gabina Barrios",
+      "living": false,
+      "line": "barrios",
+      "confidence": "confirmed-as-named",
+      "role": "2nd great-grandmother",
+      "relation": "Elena’s mother",
+      "death": {
+        "note": "Died before 2010. Named in Elena’s obituary as her mother."
+      },
+      "story": "Named in Elena’s obituary as her mother. Died before 2010. No dates, birthplace, or further records were found. Moises Castillo’s different surname suggests a half-brother or a remarriage, so he is not drawn as her son.",
+      "sources": [
+        "mercury-elena"
+      ],
+      "textCitations": [
+        "Pacifica Tribune"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "moises-castillo",
+      "name": "Moises Castillo",
+      "shortName": "Moises Castillo",
+      "living": true,
+      "line": "solis",
+      "confidence": "confirmed-as-named",
+      "role": "Elena’s brother",
+      "relation": "Brother of Elena H. Solis",
+      "siblingOf": [
+        "elena-solis"
+      ],
+      "story": "Named in Elena’s obituary. A different surname suggests a half-brother or a remarriage by Gabina. No further records were found. No death date is in this record, so only the name and relationship are shown.",
+      "namedBy": "Pacifica Tribune",
+      "inTree": true
+    },
+    {
+      "id": "louis-solis",
+      "name": "Louis (Luis) Solis",
+      "shortName": "Louis Solis",
+      "living": false,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Great-uncle",
+      "relation": "Lucky’s brother",
+      "death": {
+        "date": "19 Feb 2004",
+        "note": "Sacred Heart graduate and scenic artist."
+      },
+      "story": "Lucky’s brother. Born in El Paso and died in 2004. The San Francisco Chronicle notice and a Social Security-derived entry are the sources.",
+      "sources": [
+        "sfgate-louis",
+        "sorted-louis"
+      ],
+      "textCitations": [
+        "SFGate",
+        "Pacifica Tribune"
+      ],
+      "inTree": true,
+      "aka": [
+        "Luis Solis"
+      ],
+      "birth": {
+        "date": "28 Jun 1937",
+        "place": "El Paso, Texas",
+        "note": "Parents named as Jesus M. Solis and Elena Hernandez."
+      }
+    },
+    {
+      "id": "maria-elena-solis",
+      "name": "Maria Elena Solis",
+      "shortName": "Maria Elena Solis",
+      "living": false,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Great-aunt",
+      "relation": "Lucky’s sister",
+      "story": "Jess’s 2010 obituary lists a late sister Maria Elena, distinct from his living sister Maria Elena (Charlie) Sorenson. Two sisters carried that name. No birth date or exact death date was found. She had died by the time of Jess’s obituary.",
+      "inTree": true,
+      "aka": [
+        "the late Maria Elena"
+      ],
+      "death": {
+        "note": "Died before 3 Apr 2010, when Jess’s obituary called her his late sister."
+      },
+      "sources": [
+        "turlock-jess"
+      ]
+    },
+    {
+      "id": "manuel-solis",
+      "name": "Manuel Solis",
+      "shortName": "Manuel Solis",
+      "living": true,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Great-uncle",
+      "relation": "Lucky’s brother",
+      "story": "Named among Lucky’s siblings. No death date is in this record.",
+      "namedBy": "SFGate; Pacifica Tribune",
+      "inTree": true
+    },
+    {
+      "id": "jess-solis",
+      "name": "Jesus “Jess” Solis",
+      "shortName": "Jess Solis",
+      "living": false,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Great-uncle",
+      "relation": "Lucky’s brother",
+      "story": "Lucky’s brother. Born in El Paso. His obituary lists Socorro (Jerry) McGowan among his siblings, a living sister Maria Elena (Charlie) Sorenson, and a late sister Maria Elena.",
+      "inTree": true,
+      "aka": [
+        "Jesus Solis"
+      ],
+      "birth": {
+        "date": "22 Oct 1933",
+        "place": "El Paso, Texas"
+      },
+      "death": {
+        "date": "3 Apr 2010",
+        "note": "Turlock Journal. Son of the late Jesus and Elena Solis. His wife is Rose."
+      },
+      "sources": [
+        "turlock-jess"
+      ]
+    },
+    {
+      "id": "rose-jess",
+      "name": "Rose",
+      "shortName": "Rose",
+      "beside": "jess-solis",
+      "living": true,
+      "line": "solis",
+      "confidence": "confirmed-as-named",
+      "role": "Jess’s wife",
+      "relation": "Wife of Jess Solis",
+      "story": "Named as Jess Solis’s wife. No surname or death date is in this record.",
+      "namedBy": "SFGate; Pacifica Tribune",
+      "inTree": true
+    },
+    {
+      "id": "maria-solis",
+      "name": "Maria Elena (Solis) Sorenson",
+      "shortName": "Maria Elena Sorenson",
+      "living": true,
+      "line": "solis",
+      "confidence": "confirmed",
+      "role": "Great-aunt",
+      "relation": "Lucky’s sister",
+      "story": "Jess’s obituary lists a living sister, Maria Elena (Charlie) Sorenson. No death date is in this record.",
+      "namedBy": "SFGate; Pacifica Tribune",
+      "inTree": true,
+      "aka": [
+        "Maria Elena Solis"
+      ]
+    },
+    {
+      "id": "charlie-sorenson",
+      "name": "Charlie Sorenson",
+      "shortName": "Charlie Sorenson",
+      "beside": "maria-solis",
+      "living": true,
+      "line": "solis",
+      "confidence": "confirmed-as-named",
+      "role": "Maria’s husband",
+      "relation": "Husband of Maria Solis",
+      "story": "Named as the husband of Maria Elena Solis, the sister Jess’s obituary lists as living. No death date is in this record.",
+      "namedBy": "SFGate; Pacifica Tribune",
+      "inTree": true
+    },
+    {
+      "id": "thomas-charles-houston",
+      "name": "Thomas Charles Rushing",
+      "shortName": "Thomas Charles Rushing",
+      "living": false,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Ruled out as Charlie",
+      "birth": {
+        "date": "about 1937–38",
+        "place": "Houston, Texas",
+        "note": "Age 12 on the 1950 census. The tree profile gives 1937."
+      },
+      "death": {
+        "date": "2000",
+        "note": "FamilySearch tree profile gives 1937–2000. Charlie Thomas Rushing died in 2008."
+      },
+      "story": "Son of Raymond Dural Rushing and Leola Kennedy, with siblings Babbie Wayne and Barbara Ann. A different man from Charlie Thomas Rushing of Stockton.",
+      "sources": [
+        "fs-houston"
+      ],
+      "textCitations": [
+        "FamilySearch tree profile"
+      ]
+    },
+    {
+      "id": "charlie-bossier",
+      "name": "Charlie Rushing",
+      "shortName": "Charlie Rushing",
+      "living": false,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Ruled out as Charlie",
+      "birth": {
+        "date": "1939",
+        "place": "Bossier Parish, Louisiana",
+        "note": "Son of Adger and Minnie M. Rushing."
+      },
+      "death": {
+        "date": "16 Jul 1940",
+        "place": "Benton, Louisiana"
+      },
+      "story": "He appears in the 1940 census in Bossier Parish, Louisiana, and a Louisiana death record shows he died on 16 Jul 1940 in Benton. That is not Charlie Thomas Rushing of Stockton.",
+      "sources": [
+        "fs-louisiana",
+        "fs-louisiana-death"
+      ]
+    },
+    {
+      "id": "adger-rushing",
+      "name": "Adger Rushing",
+      "shortName": "Adger Rushing",
+      "living": false,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Father of the Louisiana Charlie who died in 1940",
+      "story": "Named in the 1940 census as the father of the Bossier Parish Charlie Rushing who died in 1940. Not Charlie Thomas Rushing’s father.",
+      "sources": [
+        "fs-louisiana"
+      ]
+    },
+    {
+      "id": "minnie-rushing",
+      "name": "Minnie M. Rushing",
+      "shortName": "Minnie M. Rushing",
+      "living": false,
+      "inTree": false,
+      "line": "rushing",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Mother of the Louisiana Charlie who died in 1940",
+      "story": "Named in the 1940 census as the mother of the Bossier Parish Charlie Rushing who died in 1940. Not Charlie Thomas Rushing’s mother.",
+      "sources": [
+        "fs-louisiana"
+      ]
+    },
+    {
+      "id": "peter-sligo",
+      "name": "Peter McGowan of Sligo",
+      "shortName": "Peter McGowan of Sligo",
+      "living": false,
+      "inTree": false,
+      "line": "mcgowan",
+      "confidence": "ruled-out",
+      "role": "Ruled out",
+      "relation": "Dropped lead for Peter J. McGowan’s father",
+      "birth": {
+        "date": "about 1828",
+        "place": "Sligo"
+      },
+      "story": "An earlier lead. Nothing supports it. The only account of Peter J. McGowan’s parents names Thomas McGowan and Mary O’Reilly, in Queens County, not Sligo.",
+      "sources": [
+        "gen-mcgowan"
+      ]
+    },
+    {
+      "id": "charles-william-branscomb",
+      "name": "Charles William Branscomb",
+      "shortName": "Charles William Branscomb",
+      "living": false,
+      "line": "branscomb",
+      "confidence": "likely",
+      "role": "Sharon’s great-great-uncle",
+      "relation": "Son of Benjamin Franklin Branscomb",
+      "birth": {
+        "date": "1860"
+      },
+      "story": "Mayo says he was a blacksmith in Covelo and Laytonville whose skills became known far and wide. Ernie calls him world famous. He is a son of Benjamin, so one of Sharon’s great-great-uncles, not a separate family.",
+      "notable": "Blacksmith",
+      "sources": [
+        "mayo-1974",
+        "ernie-genealogy"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "lafe-middleton",
+      "name": "Lafayette DeWitt “Lafe” Middleton",
+      "shortName": "Lafe Middleton",
+      "fanName": "Lafe Middleton",
+      "aka": [
+        "Lafayette DeWitt Middleton"
+      ],
+      "living": false,
+      "line": "middleton",
+      "confidence": "confirmed",
+      "role": "3rd great-grandfather",
+      "relation": "Father of Ruby Irene Middleton",
+      "birth": {
+        "date": "1865"
+      },
+      "death": {
+        "date": "1940"
+      },
+      "story": "Father of Ruby Irene Middleton, from the RootsMagic compilation cited with the confirmed Roy and Ruby line. The Middletons in this research are described as Quakers who left Illinois in 1853. John and Suzanne Middleton are named as pioneers, and this research does not state that they are Lafe’s parents.",
+      "sources": [
+        "roots-ruby",
+        "mayo-1974"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "laura-lockhart",
+      "name": "Laura Ellen (Lockhart) Middleton",
+      "shortName": "Laura Ellen Lockhart",
+      "fanName": "Laura Lockhart",
+      "living": false,
+      "line": "lockhart",
+      "confidence": "confirmed",
+      "role": "3rd great-grandmother",
+      "relation": "Mother of Ruby Irene Middleton",
+      "birth": {
+        "date": "1871"
+      },
+      "death": {
+        "date": "1956"
+      },
+      "story": "Mother of Ruby Irene Middleton, from the RootsMagic compilation cited with Roy and Ruby.",
+      "sources": [
+        "roots-ruby",
+        "mayo-1974"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "robert-poe",
+      "name": "Robert Hardin Poe",
+      "shortName": "Robert Hardin Poe",
+      "fanName": "Robert Poe",
+      "living": false,
+      "line": "poe",
+      "confidence": "confirmed",
+      "role": "4th great-grandfather",
+      "relation": "Father of Zarilda Poe",
+      "birth": {
+        "date": "1832"
+      },
+      "story": "Zarilda Poe’s father, an early Long Valley settler. Mayo names him. He married Louisa Lambert in 1855. A claim that his father was William B. Poe is called supposition by a Poe descendant and is not drawn here.",
+      "notable": "Pioneer",
+      "sources": [
+        "mayo-1974",
+        "ernie-poe",
+        "rootsmagic"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "louisa-lambert",
+      "name": "Louisa (Lambert) Poe",
+      "shortName": "Louisa (Lambert) Poe",
+      "fanName": "Louisa Lambert",
+      "living": false,
+      "line": "lambert",
+      "confidence": "confirmed",
+      "role": "4th great-grandmother",
+      "relation": "Mother of Zarilda Poe",
+      "birth": {
+        "date": "1840",
+        "place": "Fremont County, Iowa"
+      },
+      "story": "Zarilda Poe’s mother. Born in 1840 in Fremont County, Iowa. Married Robert Hardin Poe in 1855. Her father, Jeremiah “Jerry” Lambert, arrived in Long Valley in 1858.",
+      "notable": "Pioneer",
+      "sources": [
+        "mayo-1974",
+        "ernie-poe"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "jerry-lambert",
+      "name": "Jeremiah “Jerry” Lambert",
+      "shortName": "Jerry Lambert",
+      "fanName": "Jerry Lambert",
+      "living": false,
+      "line": "lambert",
+      "confidence": "likely",
+      "role": "5th great-grandfather",
+      "relation": "Father of Louisa Lambert",
+      "story": "Louisa Lambert’s father. Mayo and Ernie’s blog say he arrived in Long Valley in 1858.",
+      "notable": "Pioneer",
+      "sources": [
+        "mayo-1974",
+        "ernie-poe"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "benjamin-taylor",
+      "name": "Benjamin Taylor",
+      "shortName": "Benjamin Taylor",
+      "fanName": "Benjamin Taylor",
+      "living": false,
+      "line": "taylor",
+      "confidence": "possible",
+      "role": "5th great-grandfather",
+      "relation": "Possible father of Jane Taylor",
+      "story": "Mayo says the 1857 wagon-train captain, Benjamin Taylor, was accompanied by his daughter Jane. That is the published link. No birth or death date for him is given in this research.",
+      "sources": [
+        "mayo-1974"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "rachael-ernest",
+      "name": "Rachael (Ernest) Taylor",
+      "shortName": "Rachael (Ernest) Taylor",
+      "fanName": "Rachael Ernest",
+      "living": false,
+      "line": "taylor",
+      "confidence": "possible",
+      "role": "5th great-grandmother",
+      "relation": "Possible mother of Jane Taylor",
+      "story": "Ernie’s blog, which he labels unverified, says Jane Taylor’s mother was Rachael Ernest and that Jane was born in De Kalb County, Missouri. Treat the mother’s name as a lead inside a possible generation.",
+      "sources": [
+        "ernie-genealogy",
+        "mayo-1974"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "john-middleton",
+      "name": "John Middleton",
+      "shortName": "John Middleton",
+      "living": false,
+      "inTree": false,
+      "line": "middleton",
+      "confidence": "likely",
+      "role": "Pioneer",
+      "relation": "Middleton pioneer; link to Lafe is not stated",
+      "story": "Named with Suzanne Shim as Middleton pioneers. They were Quakers who left Illinois in 1853 and mined near Timbuctoo, California. This research does not say they are Lafe Middleton’s parents, so they are not drawn on the pedigree.",
+      "notable": "Pioneer",
+      "sources": [
+        "mayo-1974",
+        "ernie-middleton"
+      ]
+    },
+    {
+      "id": "suzanne-shim",
+      "name": "Suzanne (Shim) Middleton",
+      "shortName": "Suzanne (Shim) Middleton",
+      "living": false,
+      "inTree": false,
+      "line": "middleton",
+      "confidence": "likely",
+      "role": "Pioneer",
+      "relation": "Middleton pioneer; link to Lafe is not stated",
+      "story": "Named with John Middleton. The exact link to Ruby’s father, Lafe Middleton, is not stated in this research.",
+      "sources": [
+        "mayo-1974",
+        "ernie-middleton"
+      ]
+    },
+    {
+      "id": "mary-conlon",
+      "name": "Mary (McGowan) Conlon",
+      "shortName": "Mary (McGowan) Conlon",
+      "living": false,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "Joseph’s sister",
+      "relation": "Daughter of Peter McGowan and Anna Tynan",
+      "birth": {
+        "date": "30 May 1895",
+        "place": "San Francisco, California"
+      },
+      "story": "A Social Security-derived entry names her parents as Peter McGowan and Anna Tynan. She is a sister of Joseph Peter McGowan on that account. No death date was found. Born in 1895, so this record shows the birth.",
+      "sources": [
+        "sorted-peter"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "timothy-leahy",
+      "name": "Timothy Leahy",
+      "shortName": "Timothy Leahy",
+      "fanName": "Timothy Leahy",
+      "living": false,
+      "line": "leahy",
+      "confidence": "lead",
+      "role": "Lead · Nora’s father",
+      "relation": "Lead only · father of Nora Leahy",
+      "story": "Named, with Margaret Hanley, on a Social Security-derived index entry for Nora McGowan. No birthplace, dates, or immigration record was found.",
+      "sources": [
+        "sorted-nora"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "margaret-hanley",
+      "name": "Margaret (Hanley) Leahy",
+      "shortName": "Margaret Hanley",
+      "fanName": "Margaret Hanley",
+      "living": false,
+      "line": "hanley",
+      "confidence": "lead",
+      "role": "Lead · Nora’s mother",
+      "relation": "Lead only · mother of Nora Leahy",
+      "story": "Named, with Timothy Leahy, on Nora’s Social Security-derived index entry. No birthplace, dates, or immigration record was found.",
+      "sources": [
+        "sorted-nora",
+        "sorted-hanley"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "thomas-mcgowan",
+      "name": "Thomas McGowan",
+      "shortName": "Thomas McGowan",
+      "fanName": "Thomas McGowan",
+      "living": false,
+      "line": "mcgowan",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Father of Peter J. McGowan, from a family post",
+      "story": "A family-submitted genealogy post names him, with Mary O’Reilly, as Peter J. McGowan’s father, in Queens County (now County Laois), Ireland, not Sligo. No dates were found.",
+      "sources": [
+        "gen-mcgowan"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "mary-oreilly",
+      "name": "Mary (O’Reilly) McGowan",
+      "shortName": "Mary O’Reilly",
+      "fanName": "Mary O’Reilly",
+      "living": false,
+      "line": "oreilly",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Mother of Peter J. McGowan, from a family post",
+      "story": "Named with Thomas McGowan in the family-submitted post about Peter J. McGowan. No dates were found.",
+      "sources": [
+        "gen-mcgowan"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "manuel-solis-lead",
+      "name": "Manuel Solis",
+      "shortName": "Manuel Solis",
+      "fanName": "Manuel Solis",
+      "living": false,
+      "line": "solis",
+      "confidence": "lead",
+      "role": "Lead · possible father",
+      "relation": "Lead only · possible father of Jesus M. Solis",
+      "story": "Suggested only by Jesus’s middle name, Montemayor, and by the names Manuel and Socorro among Jesus’s children. An El Paso family of Manuel Solis and Socorro Montemayor had children there in 1919 and 1920, one of them Agustin Montemayor Solis. Nothing documents that this couple were Jesus’s parents.",
+      "sources": [
+        "sorted-manuel"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "socorro-montemayor",
+      "name": "Socorro (Montemayor) Solis",
+      "shortName": "Socorro Montemayor",
+      "fanName": "Socorro Montemayor",
+      "living": false,
+      "line": "montemayor",
+      "confidence": "lead",
+      "role": "Lead · possible mother",
+      "relation": "Lead only · possible mother of Jesus M. Solis",
+      "story": "Named with Manuel Solis in the El Paso lead. A naming pattern only. No record links her to Jesus M. Solis.",
+      "sources": [
+        "sorted-manuel"
+      ],
+      "inTree": true
+    }
+  ],
+  "unions": [
+    {
+      "id": "u-brent-renee",
+      "partners": [
+        "brent-rushing",
+        "renee-mcgowan"
+      ],
+      "children": [
+        {
+          "id": "jesse-rushing",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "joel-rushing",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "jordon-rushing",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "jeremey-rushing",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Jordon named Brent and Renee as his parents, and Jesse, Joel, and Jeremey as his brothers. Birth order of the brothers was not recorded. No marriage date is in this research."
+    },
+    {
+      "id": "u-charlie-sharon",
+      "partners": [
+        "charlie-thomas-rushing",
+        "sharon-branscomb"
+      ],
+      "children": [
+        {
+          "id": "brent-rushing",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "bart-rushing",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "The California Divorce Index proves Charlie and Sharon were married. No marriage record was found; it was probably before 1960 or outside California. Mayo in 1974 calls Sharon “Mrs. Thomas Rushing”, so they were married by then.",
+      "events": [
+        {
+          "label": "Divorce",
+          "confidence": "confirmed",
+          "text": "December 1970, San Francisco. The index names Charlie T Rushing and ex-spouse Sharon D. Branscomb. Sharon has a matching entry in the same index."
+        }
+      ]
+    },
+    {
+      "id": "u-jerry-lucky",
+      "partners": [
+        "jerry-mcgowan",
+        "socorro-solis"
+      ],
+      "children": [
+        {
+          "id": "renee-mcgowan",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "michelle-mcgowan",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "evette-mcgowan",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "denise-mcgowan",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "micheal-mcgowan",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Jordon named Jerry and Lucky as Renee’s parents, and Michelle, Evette, Denise, and Micheal as her siblings. Spellings are the ones the family uses. Sibling order is the order they were written down, not a confirmed birth order."
+    },
+    {
+      "id": "u-everett-elsie",
+      "partners": [
+        "everett-branscomb",
+        "elsie-rathjens"
+      ],
+      "children": [
+        {
+          "id": "sharon-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "ernie-branscomb",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Kate Mayo, 1974: Everett Branscomb was born in 1920 and married Elizabeth Rathjens in 1940. They have two children, Sharon Darlene, Mrs. Thomas Rushing, and Ernest Leroy. Joleen is not listed.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "1940, according to Kate Mayo’s 1974 history. No separate marriage-index entry for them was found in this research."
+        }
+      ]
+    },
+    {
+      "id": "u-roy-ruby",
+      "partners": [
+        "roy-branscomb",
+        "ruby-middleton"
+      ],
+      "children": [
+        {
+          "id": "everett-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "benjamin-l-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "lillian-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "vivian-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "edwin-branscomb",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Mayo lists five children: Ben, Everett, Lillian, Vivian, and Edwin. The 1930 census lists Benjamin L., Everett J., Lillian, and Vivian.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "13 Oct 1917, Mendocino County."
+        }
+      ]
+    },
+    {
+      "id": "u-joseph-zarilda",
+      "partners": [
+        "joseph-edmond-branscomb",
+        "zarilda-poe"
+      ],
+      "children": [
+        {
+          "id": "roy-branscomb",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "Mayo and Ernie’s blog say 2 Aug 1887. The Mendocino marriage index says 2 Aug 1889."
+        }
+      ]
+    },
+    {
+      "id": "u-benjamin-jane",
+      "partners": [
+        "benjamin-franklin-branscomb",
+        "jane-taylor"
+      ],
+      "children": [
+        {
+          "id": "joseph-edmond-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "john-m-branscomb",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "charles-william-branscomb",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Mayo lists Joseph Edmond among Benjamin and Jane’s ten children. John Mitchell and Charles William are other sons named in this research. The rest of the ten are not named here, so they are not drawn.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "1859, near Sebastopol. Jane’s maiden name is Taylor."
+        }
+      ]
+    },
+    {
+      "id": "u-joseph-diana",
+      "partners": [
+        "joseph-e-branscomb",
+        "diana-pierce"
+      ],
+      "children": [
+        {
+          "id": "benjamin-franklin-branscomb",
+          "confidence": "possible"
+        }
+      ],
+      "confidence": "possible",
+      "note": "The 1914 county history names them as Benjamin’s parents. Marked possible."
+    },
+    {
+      "id": "u-bill-augusta",
+      "partners": [
+        "william-rathjens",
+        "augusta-biesalski"
+      ],
+      "children": [
+        {
+          "id": "elsie-rathjens",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Mayo says Bill Rathjens was the father of Elsie Rathjens, who married Everett Branscomb. Augusta is named by Ernie as his grandmother and fits the Biesalski maiden name on Elsie’s birth record. Augusta’s own birthplace and death year conflict, so her card stays likely."
+    },
+    {
+      "id": "u-joseph-nora",
+      "partners": [
+        "joseph-peter-mcgowan",
+        "nora-leahy"
+      ],
+      "children": [
+        {
+          "id": "jerry-mcgowan",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "margaret-anne-mcgowan",
+          "confidence": "likely"
+        },
+        {
+          "id": "mary-nora-mcgowan",
+          "confidence": "likely"
+        },
+        {
+          "id": "william-joseph-mcgowan",
+          "confidence": "likely"
+        },
+        {
+          "id": "kathleen-frances-mcgowan",
+          "confidence": "likely"
+        },
+        {
+          "id": "cecilia-anne-mcgowan",
+          "confidence": "likely"
+        },
+        {
+          "id": "eileen-patricia-mcgowan",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Joseph and Nora are confirmed as Jerry’s parents. The six siblings are likely: born to a McGowan father and a Leahy mother. Their order here is the order in the research, not a confirmed birth order.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "20 May 1931, San Francisco."
+        }
+      ]
+    },
+    {
+      "id": "u-peter-annie",
+      "partners": [
+        "peter-j-mcgowan",
+        "annie-tynan"
+      ],
+      "children": [
+        {
+          "id": "joseph-peter-mcgowan",
+          "confidence": "likely"
+        },
+        {
+          "id": "mary-conlon",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "A family-submitted post and a Social Security-derived entry for daughter Mary Conlon. Married in San Francisco in 1894.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "1894, San Francisco."
+        }
+      ]
+    },
+    {
+      "id": "u-jesus-elena",
+      "partners": [
+        "jesus-solis",
+        "elena-solis"
+      ],
+      "children": [
+        {
+          "id": "socorro-solis",
+          "confidence": "confirmed-as-named"
+        },
+        {
+          "id": "louis-solis",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "maria-elena-solis",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "manuel-solis",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "jess-solis",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "maria-solis",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed-as-named",
+      "note": "Jesus and Elena are named as the parents in Jess’s obituary and in Louis’s Social Security-derived entry. Lucky herself was confirmed by Jordon. Two daughters were both named Maria Elena: one living, married to Charlie Sorenson, and one who had died by 2010."
+    },
+    {
+      "id": "u-gabina",
+      "partners": [
+        "gabina-barrios"
+      ],
+      "children": [
+        {
+          "id": "elena-solis",
+          "confidence": "confirmed-as-named"
+        }
+      ],
+      "confidence": "confirmed-as-named",
+      "note": "Gabina is named as Elena’s mother. Elena’s father is not identified. Moises Castillo is Elena’s brother and is not attached as Gabina’s son, because the different surname suggests a half-brother or a remarriage."
+    },
+    {
+      "id": "u-john-nellie",
+      "partners": [
+        "john-m-branscomb",
+        "nellie-raab"
+      ],
+      "children": [],
+      "confidence": "likely",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "1916. Mendocino marriage index: John Mitchell and Nellie Raab."
+        }
+      ]
+    },
+    {
+      "id": "u-jess-rose",
+      "partners": [
+        "jess-solis",
+        "rose-jess"
+      ],
+      "children": [],
+      "confidence": "confirmed-as-named"
+    },
+    {
+      "id": "u-maria-charlie",
+      "partners": [
+        "maria-solis",
+        "charlie-sorenson"
+      ],
+      "children": [],
+      "confidence": "confirmed-as-named"
+    },
+    {
+      "id": "u-lafe-laura",
+      "partners": [
+        "lafe-middleton",
+        "laura-lockhart"
+      ],
+      "children": [
+        {
+          "id": "ruby-middleton",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "RootsMagic compilation cited with the confirmed Roy and Ruby line: Ruby’s parents are Lafayette DeWitt Middleton and Laura Ellen Lockhart."
+    },
+    {
+      "id": "u-robert-louisa",
+      "partners": [
+        "robert-poe",
+        "louisa-lambert"
+      ],
+      "children": [
+        {
+          "id": "zarilda-poe",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "1855."
+        }
+      ],
+      "note": "Mayo says Zarilda (Sally) Poe was the daughter of Robert and Louisa Poe."
+    },
+    {
+      "id": "u-jerry-lambert",
+      "partners": [
+        "jerry-lambert"
+      ],
+      "children": [
+        {
+          "id": "louisa-lambert",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Louisa’s father, Jeremiah Lambert, arrived in Long Valley in 1858."
+    },
+    {
+      "id": "u-taylor",
+      "partners": [
+        "benjamin-taylor",
+        "rachael-ernest"
+      ],
+      "children": [
+        {
+          "id": "jane-taylor",
+          "confidence": "possible"
+        }
+      ],
+      "confidence": "possible",
+      "note": "Mayo says Benjamin Taylor’s daughter Jane came with the wagon train. Rachael Ernest is from Ernie’s unverified account."
+    },
+    {
+      "id": "u-timothy-margaret",
+      "partners": [
+        "timothy-leahy",
+        "margaret-hanley"
+      ],
+      "children": [
+        {
+          "id": "nora-leahy",
+          "confidence": "lead"
+        }
+      ],
+      "confidence": "lead",
+      "note": "Names only, from Nora’s Social Security-derived index. Lead only."
+    },
+    {
+      "id": "u-thomas-mary",
+      "partners": [
+        "thomas-mcgowan",
+        "mary-oreilly"
+      ],
+      "children": [
+        {
+          "id": "peter-j-mcgowan",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Family-submitted post. Queens County (now County Laois), Ireland. The Sligo Peter born about 1828 is a different, dropped lead."
+    },
+    {
+      "id": "u-manuel-socorro",
+      "partners": [
+        "manuel-solis-lead",
+        "socorro-montemayor"
+      ],
+      "children": [
+        {
+          "id": "jesus-solis",
+          "confidence": "lead"
+        }
+      ],
+      "confidence": "lead",
+      "note": "Lead only. A naming pattern, not a documented parent link. Jesus remains confirmed as named from the obituaries and the El Paso birth entries of his children."
+    }
+  ],
+  "story": [
+    "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Germany, managed the Rancho Primero ranch, and ran a service station.",
+    "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California."
+  ],
+  "questions": [
+    "Does the family know where Grandpa Charlie was born, or who his parents were? The Houston lead (Raymond and Leola) and the Louisiana lead (Adger and Minnie) are both ruled out.",
+    "Does anyone know who Dolores is? A 1971 San Francisco marriage record lists a Charlie T Rushing, born 1939, marrying Dolores R. Erasmy.",
+    "Does anyone know who Jeannette Caldwell is? She is the only relative on the Stockton people-search listing for Tom Charlie Rushing, and she could be a daughter from a later marriage. Do Brent or Bart have Charlie’s obituary?",
+    "Who is Joleen? Ernie’s blog and the 1974 book list only Sharon and Ernie as Everett and Elsie’s children. Is she a half-sister, a cousin, or a different name?",
+    "Which grandfather did Brent mean when he said one was a photographer in a war? Which war, and was it Everett Branscomb, Bill Rathjens, Charlie’s father, or someone on Renee’s side?",
+    "Who told the family about the Dalton brothers, and which side of the family did they say the link came from?"
+  ],
+  "gaps": [
+    {
+      "title": "Charlie’s parents and birthplace",
+      "text": "Both known leads are ruled out. No NUMIDENT entry exists (he died in 2008), and no 1940 census match or obituary was found. A signed-in search of the 1940 and 1950 censuses for a Charles or Thomas Rushing born in 1939 is the next step."
+    },
+    {
+      "title": "Charlie’s obituary",
+      "text": "The 2008 SSDI record gives the death date, but no obituary was found. The Stockton Record returned a payment-required error and Tributearchive returned 403. An obituary from about 14–20 Feb 2008 could name his parents."
+    },
+    {
+      "title": "Charlie and Sharon’s marriage record",
+      "text": "Their divorce is documented, but no marriage record was found. It was probably before 1960 or outside California. Mayo in 1974 calls Sharon “Mrs. Thomas Rushing”, so they were married by then."
+    },
+    {
+      "title": "Joleen",
+      "text": "Not found in any index, and not listed as a sibling in the 1974 book or on Ernie’s blog. The family is the one who can say who she is."
+    },
+    {
+      "title": "A 1986 obituary naming “Elsie Branscomb, Garberville” as a sister",
+      "text": "The text was not found. Elsie lived in Garberville. The likeliest explanation is that an obituary listed her as a sister-in-law of the person who died, someone on Everett’s side. That is unproven, and the obituary itself is unidentified."
+    },
+    {
+      "title": "Branscomb generation count",
+      "text": "Ernie’s blog calls Benjamin his 3rd-great-grandfather, but the Mayo and census chain makes Benjamin his great-great-grandfather. This is probably a counting slip, and it is unresolved."
+    },
+    {
+      "title": "Everett’s military service",
+      "text": "No World War II enlistment, draft card, or headstone record was found. This needs a signed-in FamilySearch or NARA search."
+    },
+    {
+      "title": "Solis origins",
+      "text": "Elena’s birthplace, Gabina Barrios, Jesus M. Solis’s birthplace and parents, any immigration or naturalization record, and the 1930, 1940, and 1950 censuses were not found."
+    },
+    {
+      "title": "Leahy and Tynan origins",
+      "text": "Timothy Leahy, Margaret Hanley, and Annie Tynan: no birthplaces or further records were found."
+    },
+    {
+      "title": "Augusta Rathjens",
+      "text": "Her birthplace (Lorraine or Denmark) and death year (1953 or 1957) conflict, and her parents are unknown."
+    }
+  ],
+  "checked": [
+    {
+      "name": "Mary Elizabeth Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1956 in San Joaquin County. One of ten Rushings in the public death index for that county. Not linked to Charlie."
+    },
+    {
+      "name": "Edna C. Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1963 in San Joaquin County. A Find a Grave search for Stockton also shows an Edna Rushing, 1890–1963. Not linked to Charlie."
+    },
+    {
+      "name": "Ennis L. Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1963 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Eugene T. Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1965 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Louie Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1968 in San Joaquin County. Find a Grave in Stockton also shows a Louie Rushing, 1888–1968. Not linked to Charlie."
+    },
+    {
+      "name": "Kay Frances Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1988 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Lee Eugene Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1992 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Ramon Gene Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1993 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Robert Lee Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1993 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Edward P. Rushing",
+      "confidence": "not-a-match",
+      "text": "Died 1994 in San Joaquin County. Not linked to Charlie."
+    },
+    {
+      "name": "Antonio Walter Rushing",
+      "confidence": "not-a-match",
+      "text": "Park View Cemetery, Manteca. Not a Charlie or Thomas."
+    },
+    {
+      "name": "Eugene Allen Rushing",
+      "confidence": "not-a-match",
+      "text": "Park View Cemetery, Manteca. Not a Charlie or Thomas."
+    },
+    {
+      "name": "Mary Elizabeth Rushing",
+      "confidence": "not-a-match",
+      "text": "Park View Cemetery, Manteca, listed with Antonio Walter, Eugene Allen, and William John. Not a Charlie or Thomas."
+    },
+    {
+      "name": "William John Rushing",
+      "confidence": "not-a-match",
+      "text": "Park View Cemetery, Manteca. Not a Charlie or Thomas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fs-divorce-charlie",
+      "lines": [
+        "rushing",
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "California Divorce Index 1966–1984: Charlie T Rushing and ex-spouse Sharon D Branscomb, December 1970, San Francisco",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VP5V-N9X"
+    },
+    {
+      "id": "fs-divorce-sharon",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "California Divorce Index 1966–1984: Sharon D Branscomb’s matching record",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VP5V-N96",
+      "aboutLiving": true,
+      "note": "Listed in the bibliography because the research cited it. It is not linked from Sharon’s page."
+    },
+    {
+      "id": "fs-ssdi",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Social Security Death Index: Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, San Joaquin County",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J52Z-FYM"
+    },
+    {
+      "id": "fs-public-records",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "US Public Records 1970–2009: Charles T (Tom, Charlie T, Thomas) Rushing, born 18 Apr 1939, Stockton about 1989–2007",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K1NJ-RPB"
+    },
+    {
+      "id": "archive-ssdi",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Internet Archive",
+      "title": "Social Security Death Index, November 2010 file (Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, ZIP 95203)",
+      "url": "https://archive.org/details/SocialSecurityDeathIndex"
+    },
+    {
+      "id": "spokeo",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Spokeo",
+      "title": "Tom Rushing in Stockton (people-search listing: “Tom Charlie Rushing, Age 68 (Deceased)”)",
+      "url": "https://www.spokeo.com/Tom-Rushing/California/Stockton"
+    },
+    {
+      "id": "cabirth-thomas",
+      "lines": [
+        "rushing"
+      ],
+      "site": "CaliforniaBirthIndex.org",
+      "title": "Thomas Rushing births in the California Birth Index. Consulted while identifying Charlie. The matching entry was ruled out and is not transcribed here.",
+      "url": "https://californiabirthindex.org/fullname/rushing/thomas"
+    },
+    {
+      "id": "cabirth-charles",
+      "lines": [
+        "rushing"
+      ],
+      "site": "CaliforniaBirthIndex.org",
+      "title": "Charles Rushing births, California Birth Index (Charles A., 25 Oct 1924, Alameda, mother Cook)",
+      "url": "https://californiabirthindex.org/fullname/rushing/charles"
+    },
+    {
+      "id": "findagrave-stockton",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Rushing memorials in Stockton (Edna 1890–1963, Louie 1888–1968). No Charlie or Thomas.",
+      "url": "https://www.findagrave.com/memorial/search?lastname=Rushing&locationId=city_20604"
+    },
+    {
+      "id": "findagrave-cherokee",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Rushing memorials, Cherokee Memorial Park, Lodi. No Charlie or Thomas.",
+      "url": "https://www.findagrave.com/cemetery/152043/memorial-search?lastname=Rushing"
+    },
+    {
+      "id": "interment-manteca",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Interment.net",
+      "title": "Park View Cemetery, Manteca, office records (R surnames): Antonio Walter, Eugene Allen, Mary Elizabeth, and William John Rushing",
+      "url": "https://www.interment.net/united-states/california/san-joaquin-county/manteca/park-view-cemetery/transcription/2576.php?alpha=R"
+    },
+    {
+      "id": "va-graves",
+      "lines": [
+        "rushing"
+      ],
+      "site": "U.S. Department of Veterans Affairs",
+      "title": "VA Nationwide Gravesite Locator. No Charlie Thomas Rushing.",
+      "url": "https://gravelocator.cem.va.gov/ngl/"
+    },
+    {
+      "id": "mendocino-births",
+      "lines": [
+        "branscomb",
+        "rathjens"
+      ],
+      "site": "Mendocino County GenWeb",
+      "title": "Mendocino County birth index, letter B, including the Rathgens birth entry for Elizabeth",
+      "url": "https://www.cagenweb.org/mendocino/mci/birth/birthsb.txt"
+    },
+    {
+      "id": "mendocino-1950-b",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Mendocino County GenWeb",
+      "title": "Mendocino County 1950 census index, B (Everett, Elsie, Sharon A, Ernie, Edwin)",
+      "url": "https://www.cagenweb.org/mendocino/mci/census/1950csb.txt"
+    },
+    {
+      "id": "mendocino-1950-r",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "Mendocino County GenWeb",
+      "title": "Mendocino County 1950 census index, R (William H. and Augusta Rathjens)",
+      "url": "https://www.cagenweb.org/mendocino/mci/census/1950csr.txt"
+    },
+    {
+      "id": "mendocino-cem",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Mendocino County GenWeb",
+      "title": "Mendocino County cemetery index, B (Branscomb burials)",
+      "url": "https://www.cagenweb.org/mendocino/mci/cemetery/cemb.txt"
+    },
+    {
+      "id": "mendocino-marr",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Mendocino County GenWeb",
+      "title": "Mendocino County marriage index, B (Roy–Ruby 1917, J.G.–Zarilda 1889, John Mitchell–Nellie Raab 1916)",
+      "url": "https://www.cagenweb.org/mendocino/mci/marriage/marrb.txt"
+    },
+    {
+      "id": "county-history",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Internet Archive",
+      "title": "History of Mendocino and Lake Counties (1914), Benjamin Franklin Branscomb sketch, pp. 1022–1023",
+      "url": "https://archive.org/details/historyofmendoci00carp"
+    },
+    {
+      "id": "mytrees",
+      "lines": [
+        "branscomb",
+        "rathjens"
+      ],
+      "site": "MyTrees",
+      "title": "Everett James Branscomb and Elizabeth Rathjens, married 1940 (submitted tree)",
+      "url": "https://www.mytrees.com/ancestry-family/la001714-2801/Family_Preview_for_Everett_Branscomb_married_1940_to_Elizabeth_Rathjens.html"
+    },
+    {
+      "id": "rootsmagic",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "RootsMagic",
+      "title": "Roy Edmond Branscomb (1892–1939), with 1920 and 1930 census households",
+      "url": "https://sites.rootsmagic.com/NEHP/individual.php?p=1100"
+    },
+    {
+      "id": "cadeath-everett",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Death Records",
+      "title": "Everett J Branscomb, died 1968, Humboldt County",
+      "url": "https://californiadeathrecords.com/lastname/branscomb/everett"
+    },
+    {
+      "id": "willits-news",
+      "lines": [
+        "rathjens",
+        "branscomb"
+      ],
+      "site": "The Willits News",
+      "title": "Remember Willits: Bill Rathjens’ Service Station (caption names Elsie Rathjens Branscomb)",
+      "url": "https://www.willitsnews.com/2018/09/13/remember-willits-bill-rathjens-service-station/"
+    },
+    {
+      "id": "edwin-obit",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Fort Bragg Advocate-News",
+      "title": "Edwin Branscomb obituary (1934–2023), names parents Ruby and Roy and brother Everett (Elsie)",
+      "url": "https://www.advocate-news.com/obituaries/edwin-branscomb-fort-bragg-ca/"
+    },
+    {
+      "id": "cadeath-charles",
+      "lines": [
+        "rushing"
+      ],
+      "site": "California Death Records",
+      "title": "Charles Rushing deaths, California Death Index 1940–1997",
+      "url": "https://californiadeathrecords.com/lastname/rushing/charles"
+    },
+    {
+      "id": "cadeath-rushing",
+      "lines": [
+        "rushing"
+      ],
+      "site": "California Death Records",
+      "title": "Rushing deaths by first name, California Death Index 1940–1997",
+      "url": "https://californiadeathrecords.com/lastname/rushing"
+    },
+    {
+      "id": "cadeath-augusta",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "California Death Records",
+      "title": "Augusta Rathjens, died 1953, Mendocino County (father Biesalski)",
+      "url": "https://californiadeathrecords.com/lastname/rathjens/augusta"
+    },
+    {
+      "id": "sfgate-louis",
+      "lines": [
+        "solis"
+      ],
+      "site": "San Francisco Chronicle / SFGate",
+      "title": "SOLIS, Louis (died 19 Feb 2004)",
+      "url": "https://www.sfgate.com/news/article/SOLIS-Louis-2791168.php"
+    },
+    {
+      "id": "mercury-elena",
+      "lines": [
+        "solis",
+        "barrios"
+      ],
+      "site": "Pacifica Tribune via The Mercury News",
+      "title": "Memorial services Saturday for Elena H. Solis (died 26 Feb 2010)",
+      "url": "https://www.mercurynews.com/2010/03/02/memorial-services-saturday-for-elena-h-solis/"
+    },
+    {
+      "id": "fs-joseph",
+      "lines": [
+        "mcgowan",
+        "leahy"
+      ],
+      "site": "FamilySearch",
+      "title": "Joseph Peter McGowan (1900–1967)",
+      "url": "https://ancestors.familysearch.org/en/L625-5Q1/joseph-peter-mcgowan-1900-1967"
+    },
+    {
+      "id": "mayo-1974",
+      "lines": [
+        "branscomb",
+        "rathjens",
+        "poe",
+        "middleton"
+      ],
+      "site": "Mendocino County GenWeb",
+      "title": "Pioneering in the Shadow of Cahto Mountain, by Kate Mayo (1974): Everett and Elizabeth’s children Sharon Darlene, Mrs. Thomas Rushing, and Ernest Leroy; Bill Rathjens as Elsie’s father; Branscomb, Poe, and Middleton families",
+      "url": "https://www.cagenweb.org/mendocino/mci/pioneering_in_the_shadow_of_cahto_mountain.pdf"
+    },
+    {
+      "id": "ernie-rvfd",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Photo caption: “Mother Elsie, sister Sharon, me Ernie”",
+      "url": "https://ernielb.blogspot.com/2010/06/rvfd.html"
+    },
+    {
+      "id": "ernie-bill",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Wilhelm Heinrich Rathjens, “Grampa Bill”",
+      "url": "https://ernielb.blogspot.com/2008/02/wilhelm-heinrich-rathjens-grampa-bill.html"
+    },
+    {
+      "id": "ernie-draft",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Comments quoting Bill Rathjens’s 1942 draft registration (born Elmshorn, Germany)",
+      "url": "https://ernielb.blogspot.com/2008/01/it-must-be-genetic-my-grandpa-was.html"
+    },
+    {
+      "id": "ernie-owens",
+      "lines": [
+        "branscomb",
+        "rathjens"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Owens Alley (Elsie and Vivian Newland)",
+      "url": "https://ernielb.blogspot.com/2008/12/owens-alley.html"
+    },
+    {
+      "id": "ernie-briceland",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "“Everett and Elsie’s” bar in Briceland",
+      "url": "https://ernielb.blogspot.com/2011/02/drunk-hogs.html"
+    },
+    {
+      "id": "ernie-lumber",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "The Great (personal) Depression: Everett drove for Mast Lumber",
+      "url": "https://ernielb.blogspot.com/2010/08/blog-post.html"
+    },
+    {
+      "id": "ernie-sausage",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Rathjens Sausage Company",
+      "url": "https://ernielb.blogspot.com/2011/03/chocolate.html"
+    },
+    {
+      "id": "ernie-hartsook",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Hartsook Inn: Bill Rathjens and Kohler light plants",
+      "url": "https://ernielb.blogspot.com/2011/07/hartsook-inn.html"
+    },
+    {
+      "id": "ernie-genealogy",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Some genealogy about Laytonville (Branscomb, Taylor, Middleton). Ernie marks parts of this unverified.",
+      "url": "https://ernielb.blogspot.com/2009/03/some-geneology-about-laytonville.html"
+    },
+    {
+      "id": "ernie-poe",
+      "lines": [
+        "poe",
+        "lambert"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Laytonville pioneer question about the Poe family",
+      "url": "https://ernielb.blogspot.com/2009/05/laytonville-pioneer-question-about-poe.html"
+    },
+    {
+      "id": "ernie-middleton",
+      "lines": [
+        "middleton"
+      ],
+      "site": "Ernie’s Place blog",
+      "title": "Laytonville Middletons and the Arizona Middletons",
+      "url": "https://ernielb.blogspot.com/2010/11/laytonville-middletons-and-arizona.html"
+    },
+    {
+      "id": "roots-ruby",
+      "lines": [
+        "middleton",
+        "lockhart",
+        "branscomb"
+      ],
+      "site": "RootsMagic",
+      "title": "Ruby Irene Middleton (1901–1991), parents and siblings",
+      "url": "https://sites.rootsmagic.com/NEHP/site/individual.php?p=531"
+    },
+    {
+      "id": "wiki-branscomb",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Wikipedia",
+      "title": "Branscomb, California (Benjamin Franklin Branscomb, namesake and first postmaster)",
+      "url": "https://en.wikipedia.org/wiki/Branscomb,_California"
+    },
+    {
+      "id": "layton-cem",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "USGenWeb Archives",
+      "title": "Laytonville cemetery list (Benjamin Leroy Branscomb, U.S. Army, WW II; Everett J. 1920–1968)",
+      "url": "http://files.usgwarchives.net/ca/mendocino/cemeteries/layton.txt"
+    },
+    {
+      "id": "willits-rancho",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "The Willits News",
+      "title": "Remember Laytonville: Rancho Primero and the Rathjens Meat Packing Co.",
+      "url": "https://www.willitsnews.com/2021/02/11/remember-laytonville-5/"
+    },
+    {
+      "id": "turlock-jess",
+      "lines": [
+        "solis"
+      ],
+      "site": "Turlock Journal",
+      "title": "Jesus “Jess” Solis, born 22 Oct 1933 in El Paso; sister Socorro (Jerry) McGowan",
+      "url": "https://www.turlockjournal.com/obits/jesus-jess-solis/"
+    },
+    {
+      "id": "duggans-elena",
+      "lines": [
+        "solis"
+      ],
+      "site": "Duggan’s Serra Mortuary",
+      "title": "Elena Hernandez Solis, 24 Jul 1914 – 26 Feb 2010",
+      "url": "https://www.duggans-serra.com/obituaries/Elena-Hernandez-Solis?obId=3339123"
+    },
+    {
+      "id": "sorted-louis",
+      "lines": [
+        "solis"
+      ],
+      "site": "SortedByName (NUMIDENT-derived)",
+      "title": "Louis Solis, born 28 Jun 1937 in El Paso, parents Jesus M. Solis and Elena Hernandez",
+      "url": "https://sortedbyname.com/letter_s/solis/jesus_solis_3.html"
+    },
+    {
+      "id": "sorted-manuel",
+      "lines": [
+        "solis",
+        "montemayor"
+      ],
+      "site": "SortedByName (NUMIDENT-derived)",
+      "title": "Manuel Solis and Socorro Montemayor, El Paso (lead only)",
+      "url": "https://sortedbyname.com/letter_s/solis/manuel_solis_1.html"
+    },
+    {
+      "id": "sorted-nora",
+      "lines": [
+        "leahy",
+        "hanley",
+        "mcgowan"
+      ],
+      "site": "SortedByName (NUMIDENT-derived)",
+      "title": "Nora McGowan, born in San Francisco, 9 Oct 1905",
+      "url": "https://sortedbyname.com/letter_m/mcgowan/nora_mcgowan.html"
+    },
+    {
+      "id": "sorted-hanley",
+      "lines": [
+        "hanley"
+      ],
+      "site": "SortedByName (NUMIDENT-derived)",
+      "title": "Margaret Hanley (Leahy family)",
+      "url": "https://sortedbyname.com/letter_h/hanley/margaret_hanley_4.html"
+    },
+    {
+      "id": "sorted-peter",
+      "lines": [
+        "mcgowan",
+        "tynan"
+      ],
+      "site": "SortedByName (NUMIDENT-derived)",
+      "title": "Peter McGowan, Anna Tynan, and daughter Mary Conlon",
+      "url": "https://sortedbyname.com/letter_m/mcgowan/peter_mcgowan_1.html"
+    },
+    {
+      "id": "gen-mcgowan",
+      "lines": [
+        "mcgowan",
+        "oreilly"
+      ],
+      "site": "genealogy.com forum",
+      "title": "McGowan family posts: Peter J. McGowan, Queens County; Annie Tynan",
+      "url": "https://www.genealogy.com/forum/surnames/topics/mcgowan/101/"
+    },
+    {
+      "id": "fs-houston",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1950 census: Thomas Charles Rushing, age 12, Houston, son of Raymond and Leola (ruled out)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6XPW-54NV"
+    },
+    {
+      "id": "fs-louisiana",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1940 census: Charlie Rushing, Bossier Parish, Louisiana (ruled out)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VYR8-J96"
+    },
+    {
+      "id": "fs-louisiana-death",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Louisiana Deaths: Charlie Rushing, died 16 Jul 1940 in Benton (ruled out)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:F3SC-66X"
+    },
+    {
+      "id": "fs-dolores-1",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "California Marriage Index 1960–1985: Charlie T Rushing and Dolores R Erasmy (record 1)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V6XR-XS1"
+    },
+    {
+      "id": "fs-dolores-2",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "California Marriage Index 1960–1985: Charlie T Rushing and Dolores R Erasmy (record 2)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V6GH-TWM"
+    },
+    {
+      "id": "dalton-book",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch Library Catalog",
+      "title": "The Dalton Gang Family: a genealogical study (Samuelson, 1989)",
+      "url": "https://libcat.familysearch.org/Record/521008"
+    },
+    {
+      "id": "dalton-ok",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Oklahoma Historical Society",
+      "title": "Dalton family, Encyclopedia of Oklahoma History and Culture",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=DA006"
+    }
+  ],
+  "notables": [
+    {
+      "personId": "benjamin-franklin-branscomb",
+      "title": "Town founder",
+      "confidence": "confirmed-published",
+      "text": "Branscomb, California is named for him. Wikipedia and Mayo say he came to California in 1857, homesteaded in 1880, founded the first school, ran a hotel, store, and livery, and in 1894–95 became the first postmaster. Birth and death years differ between sources: 1832–1921 versus 1836–1923."
+    },
+    {
+      "personId": "joseph-edmond-branscomb",
+      "title": "Elected official",
+      "confidence": "confirmed-published",
+      "text": "Constable of Long Valley township for seventeen years, per Kate Mayo. He is Sharon’s 3rd-great-grandfather."
+    },
+    {
+      "personId": "john-m-branscomb",
+      "title": "Postmaster",
+      "confidence": "likely",
+      "text": "Born in 1871. He ran the Branscomb store and was postmaster until the early 1940s. Son of Benjamin, so a great-great-uncle on Sharon’s father’s side."
+    },
+    {
+      "personId": "charles-william-branscomb",
+      "title": "Blacksmith",
+      "confidence": "likely",
+      "text": "Born in 1860. A blacksmith in Covelo and Laytonville whose skills, Mayo writes, became known far and wide. Ernie calls him world famous. Also a son of Benjamin."
+    },
+    {
+      "personId": "robert-poe",
+      "title": "Pioneer",
+      "confidence": "likely",
+      "text": "Zarilda Poe’s father, Robert Hardin Poe, born in 1832. An early Long Valley settler. He married Louisa Lambert in 1855."
+    },
+    {
+      "personId": "louisa-lambert",
+      "title": "Pioneer",
+      "confidence": "likely",
+      "text": "Born in 1840 in Fremont County, Iowa. Daughter of Jeremiah Lambert, who arrived in Long Valley in 1858."
+    },
+    {
+      "personId": "jerry-lambert",
+      "title": "Pioneer",
+      "confidence": "likely",
+      "text": "Louisa’s father. Arrived in Long Valley in 1858."
+    },
+    {
+      "personId": "john-middleton",
+      "title": "Pioneer",
+      "confidence": "likely",
+      "text": "John and Suzanne (Shim) Middleton were Quakers who left Illinois in 1853 and mined near Timbuctoo, California. Their exact link to Lafe Middleton is not stated."
+    },
+    {
+      "personId": "william-rathjens",
+      "title": "Notable business",
+      "confidence": "possible",
+      "text": "Bill’s uncles, first names not given, ran the Rathjens Sausage Company in San Francisco and owned the Rancho Primero ranch near Laytonville, where Bill was manager. Which uncle was his father’s brother is not documented."
+    },
+    {
+      "personId": "elsie-rathjens",
+      "title": "Family business",
+      "confidence": "likely",
+      "text": "Elsie and her sister-in-law Vivian Newland ran the Owens Alley soda fountain in Garberville. Everett and Elsie also ran a bar and restaurant in Briceland. Bill ran the service station and sold Kohler light plants."
+    },
+    {
+      "personId": "benjamin-l-branscomb",
+      "title": "Military, documented",
+      "confidence": "likely",
+      "text": "The Laytonville cemetery list marks Benjamin Leroy Branscomb “U.S. Army, WW II”. This is the only documented Branscomb service found here."
+    }
+  ],
+  "legends": [
+    {
+      "title": "A grandfather who was a photographer in one of the wars",
+      "confidence": "no-evidence",
+      "text": "Brent told the family this. No evidence has been found. Everett, born in 1920, is the best age fit for the Second World War, but no enlistment, draft card, headstone application, or newspaper mention of his service turned up. He was a truck driver for a sawmill in 1950, and the cemetery list gives him no military marker. Bill Rathjens, born in 1888, served in the German army as a young man, according to Ernie, so not as a United States photographer. A United States World War I draft registration for Bill is reported by a commenter. Charlie Rushing’s father is unknown. Verdict: no evidence found."
+    },
+    {
+      "title": "Related to the Dalton brothers and the Youngers",
+      "confidence": "no-evidence",
+      "text": "The Daltons’ parents were James Lewis Dalton, born in Kentucky, and Adeline Lee Younger, a half-sister of the Younger brothers’ father. Every ancestor name found so far was checked, including Branscomb, Taylor, Pierce, Poe, Lambert, Middleton, Lockhart, Rathjens, Biesalski, McGowan, Tynan, Leahy, Hanley, Solis, Hernandez, Barrios, and Montemayor. None is Dalton or Younger. The unknown lines — Charlie’s parents, Jesus Solis’s parents, and Benjamin Taylor’s wife’s family — could still hold a link. Verdict: no evidence found. Not proven."
+    },
+    {
+      "title": "Zarilda Poe linked to a famous Poe family",
+      "confidence": "unproven",
+      "text": "Ernie’s blog and a Poe descendant say Robert Hardin Poe’s father was probably William B. Poe, born in 1809 in North Carolina and killed in Long Valley in 1858. The descendant himself calls that link supposition. Nothing found here connects this family to Edgar Allan Poe. Verdict: unproven. No evidence for the famous link."
+    },
+    {
+      "title": "Related to Humboldt County Supervisor Harry Pritchard",
+      "confidence": "unproven",
+      "text": "Ernie says Benjamin’s sister Emma (Branscomb) Pritchard was Supervisor Harry Pritchard’s great-great-grandmother. That would make him a distant cousin of the Branscombs, not a direct ancestor. Not checked against records."
+    }
+  ]
+}

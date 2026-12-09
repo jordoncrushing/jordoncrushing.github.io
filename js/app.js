@@ -1,0 +1,1125 @@
+/* Rushing–McGowan family record. Static, no build. Edit data/family.json. */
+(function () {
+  var CONF = {
+    confirmed: { label: "Confirmed" },
+    "confirmed-as-named": { label: "Confirmed as named" },
+    "confirmed-published": { label: "Confirmed, published" },
+    "named-by-family": { label: "Named by you" },
+    "not-supported": { label: "Not supported" },
+    likely: { label: "Likely" },
+    possible: { label: "Possible" },
+    lead: { label: "Lead only" },
+    "ruled-out": { label: "Ruled out" },
+    "not-linked": { label: "Not linked" },
+    "not-a-match": { label: "Not a match" },
+    "not-found": { label: "Not found" },
+    unproven: { label: "Unproven" },
+    "no-evidence": { label: "No evidence" }
+  };
+
+  var VIEWS = ["tree", "fan", "story", "notables", "sources"];
+
+  var DASH = {
+    confirmed: null,
+    "confirmed-as-named": null,
+    "confirmed-published": null,
+    "named-by-family": "5 4",
+    "not-supported": "3 3",
+    likely: "8 6",
+    possible: "1.5 5.5",
+    lead: "2 4 10 4",
+    unproven: "2 4",
+    "no-evidence": "2 4"
+  };
+
+  var data = null;
+  var byId = {};
+  var layout = null;
+  var state = { view: "tree", person: null, q: "" };
+  var treeView = null;
+  var fanView = null;
+  var suppress = false;
+
+  function $(id) { return document.getElementById(id); }
+
+  function el(tag, attrs, kids) {
+    var node = document.createElement(tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (key) {
+        var value = attrs[key];
+        if (value == null || value === false) return;
+        if (key === "class") node.className = value;
+        else if (key === "text") node.textContent = value;
+        else if (key === "style") {
+          if (typeof value === "string") node.setAttribute("style", value);
+          else Object.assign(node.style, value);
+        }
+        else node.setAttribute(key, value === true ? "" : value);
+      });
+    }
+    (kids || []).forEach(function (kid) {
+      if (kid == null || kid === false) return;
+      node.appendChild(typeof kid === "string" ? document.createTextNode(kid) : kid);
+    });
+    return node;
+  }
+
+  function confLabel(key) {
+    return (CONF[key] && CONF[key].label) || key || "";
+  }
+
+  function lineName(id) {
+    var line = (data.lines || []).filter(function (l) { return l.id === id; })[0];
+    return line ? line.name : "";
+  }
+
+  function lifeLine(person) {
+    if (!person || person.living) return "";
+    var birth = person.birth && person.birth.date;
+    var death = person.death && person.death.date;
+    if (birth && death) return birth + " – " + death;
+    if (death) return "Died " + death;
+    if (birth) return "Born " + birth;
+    if (person.death && person.death.note) return person.death.note;
+    return "";
+  }
+
+  function placeLine(person) {
+    if (!person || person.living) return "";
+    return (person.death && person.death.place) || (person.birth && person.birth.place) || "";
+  }
+
+  function sourceById(id) {
+    return (data.sources || []).filter(function (s) { return s.id === id; })[0];
+  }
+
+  function load() {
+    $("status").hidden = false;
+    fetch(new URL("data/family.json", document.baseURI).href)
+      .then(function (res) {
+        if (!res.ok) throw new Error("Could not read data/family.json");
+        return res.json();
+      })
+      .then(function (json) {
+        data = json;
+        byId = {};
+        data.people.forEach(function (p) { byId[p.id] = p; });
+        layout = FamilyLayout.layout(data);
+        $("status").hidden = true;
+        buildChrome();
+        renderTree();
+        renderFan();
+        renderStory();
+        renderNotables();
+        renderSources();
+        bindGlobal();
+        applyHash(true);
+        requestAnimationFrame(function () { focusTree(data.meta.subjectId, true); });
+      })
+      .catch(function (err) {
+        console.error(err);
+        $("status").hidden = false;
+        $("status").textContent = "The record did not open. " + ((err && err.message) || "");
+      });
+  }
+
+  function buildChrome() {
+    var colors = $("legend-colors");
+    colors.textContent = "";
+    data.lines.forEach(function (line) {
+      colors.appendChild(el("span", null, [
+        el("i", { class: "dot", style: "background:" + cssVar(line.id) }),
+        line.name
+      ]));
+    });
+
+    var jump = $("gen-jump");
+    jump.textContent = "";
+    layout.bands.forEach(function (band) {
+      var btn = el("button", { type: "button", class: "chip", text: shortGen(band.label) });
+      btn.addEventListener("click", function () { focusGeneration(band.gen); });
+      jump.appendChild(btn);
+    });
+
+    var lines = $("line-jump");
+    lines.textContent = "";
+    ["rushing", "branscomb", "mcgowan", "solis"].forEach(function (id) {
+      var btn = el("button", { type: "button", class: "chip", text: lineName(id) });
+      btn.addEventListener("click", function () { focusLine(id); });
+      lines.appendChild(btn);
+    });
+
+    mountZoom($("tree-zoom"), function () { return treeView; }, function () { focusTree(data.meta.subjectId); }, function () { fitTree(); });
+    mountZoom($("fan-zoom"), function () { return fanView; }, function () { focusFan(); }, function () { fitFan(); });
+
+    document.querySelectorAll("[data-view]").forEach(function (btn) {
+      if (btn.closest(".viewport, .panel")) return;
+      btn.addEventListener("click", function () { show(btn.getAttribute("data-view"), state.person, false); });
+    });
+  }
+
+  function cssVar(line) {
+    return "var(--line-" + line + ")";
+  }
+
+  function shortGen(label) {
+    if (label.indexOf("Jordon") === 0) return "Jordon";
+    return label.replace("-grandparents", "").replace("grandparents", "grandparents");
+  }
+
+  function mountZoom(host, getView, onReset, onFit) {
+    function btn(label, path, fn) {
+      var b = el("button", { type: "button", "aria-label": label });
+      b.innerHTML = path;
+      b.addEventListener("click", fn);
+      return b;
+    }
+    host.appendChild(btn("Zoom in", plusIcon(), function () { zoomBy(getView(), 1.18); }));
+    host.appendChild(btn("Zoom out", minusIcon(), function () { zoomBy(getView(), 1 / 1.18); }));
+    host.appendChild(btn("Fit the whole chart", fitIcon(), onFit));
+    host.appendChild(btn("Reset view", focusIcon(), onReset));
+    if (host.id === "tree-zoom") {
+      var key = el("button", { type: "button", class: "key-btn", "aria-label": "Show the key", text: "Key" });
+      key.addEventListener("click", function () { $("legend").classList.toggle("show"); });
+      host.appendChild(key);
+    }
+  }
+
+  function plusIcon() { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>'; }
+  function minusIcon() { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14" stroke-linecap="round"/></svg>'; }
+  function fitIcon() { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke-linecap="round"/></svg>'; }
+  function focusIcon() { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke-linecap="round"/></svg>'; }
+
+  function renderTree() {
+    var stage = $("tree-stage");
+    stage.textContent = "";
+    stage.style.width = layout.bounds.w + "px";
+    stage.style.height = layout.bounds.h + "px";
+
+    var head = el("div", { class: "poster-head" }, [
+      el("p", { text: "A family record · 8 December 2026" }),
+      el("h2", null, ["The family of ", el("em", { text: "Jordon Rushing" })]),
+    ]);
+    var threads = el("div", { class: "threads" });
+    ["rushing", "branscomb", "mcgowan", "solis"].forEach(function (id) {
+      threads.appendChild(el("span", null, [
+        el("i", { style: "background:" + cssVar(id) }),
+        lineName(id)
+      ]));
+    });
+    head.appendChild(threads);
+    stage.appendChild(head);
+
+    layout.bands.forEach(function (band, i) {
+      stage.appendChild(el("div", {
+        class: "band",
+        style: "top:" + band.y + "px;height:" + band.h + "px;opacity:" + (i % 2 ? "1" : "0.35")
+      }));
+    });
+
+    var svg = svgEl("svg", { class: "edges", width: layout.bounds.w, height: layout.bounds.h });
+    layout.edges.forEach(function (edge) {
+      if (edge.kind === "child") svg.appendChild(edgePath(edge));
+      else if (edge.kind === "spouse" || edge.kind === "sibling") svg.appendChild(linkPath(edge));
+    });
+    stage.appendChild(svg);
+
+    Object.keys(layout.positions).forEach(function (id) {
+      stage.appendChild(personCard(byId[id], layout.positions[id]));
+    });
+
+    treeView = makeView($("tree-canvas"), stage, 0.22, 2.1);
+    stage.addEventListener("click", function (event) {
+      if (treeView.dragged) { treeView.dragged = false; return; }
+      var card = event.target.closest && event.target.closest(".card");
+      if (card) openPerson(card.getAttribute("data-id"));
+    });
+  }
+
+  function personCard(person, pos) {
+    var kids = [
+      el("span", { class: "card-role", text: person.role || person.relation || "" })
+    ];
+    if (person.notable && pos.direct) kids.push(el("span", { class: "card-notable", text: person.notable }));
+    kids.push(el("span", { class: "card-name", text: person.shortName || person.name }));
+    var life = lifeLine(person);
+    if (life) kids.push(el("span", { class: "card-meta", text: life }));
+    var place = placeLine(person);
+    if (place && pos.direct) kids.push(el("span", { class: "card-place", text: place }));
+    if (pos.direct || person.confidence === "lead" || person.confidence === "not-supported" || person.confidence === "named-by-family") {
+      kids.push(el("span", { class: "badge " + person.confidence, text: confLabel(person.confidence) }));
+    }
+    var btn = el("button", {
+      type: "button",
+      class: "card" + (pos.direct ? "" : " is-side") + (person.id === data.meta.subjectId ? " is-root" : ""),
+      "data-id": person.id,
+      "data-line": person.line,
+      "data-confidence": person.confidence,
+      "aria-label": person.name + ", " + (person.relation || "") + ", " + confLabel(person.confidence)
+    }, kids);
+    btn.style.left = pos.x + "px";
+    btn.style.top = pos.y + "px";
+    btn.style.width = pos.w + "px";
+    btn.style.height = pos.h + "px";
+    return btn;
+  }
+
+  function edgePath(edge) {
+    var person = byId[edge.from];
+    var d = ortho(edge.x1, edge.y1, edge.x2, edge.y2, edge.channel);
+    var path = svgEl("path", {
+      class: "edge",
+      d: d,
+      stroke: "var(--line-" + (person ? person.line : "rushing") + ")",
+      "stroke-width": edge.confidence === "lead" ? "1.25" : "1.7",
+      "stroke-opacity": edge.confidence === "lead" ? "0.75" : "0.9"
+    });
+    var dash = DASH[edge.confidence];
+    if (dash) path.setAttribute("stroke-dasharray", dash);
+    return path;
+  }
+
+  function linkPath(edge) {
+    var a = layout.positions[edge.from];
+    var b = layout.positions[edge.to];
+    if (!a || !b) return svgEl("g");
+    var x1 = edge.x1 != null ? edge.x1 : a.x + a.w / 2;
+    var y1 = edge.y1 != null ? edge.y1 : a.y + a.h / 2;
+    var x2 = edge.x2 != null ? edge.x2 : b.x + b.w / 2;
+    var y2 = edge.y2 != null ? edge.y2 : b.y + b.h / 2;
+    var path = svgEl("path", {
+      class: "edge kind-" + edge.kind,
+      d: "M " + x1 + " " + y1 + " C " + x1 + " " + ((y1 + y2) / 2) + ", " + x2 + " " + ((y1 + y2) / 2) + ", " + x2 + " " + y2,
+      "stroke-width": "1.3"
+    });
+    var dash = DASH[edge.confidence];
+    if (dash) path.setAttribute("stroke-dasharray", dash);
+    return path;
+  }
+
+  function ortho(x1, y1, x2, y2, channel) {
+    if (channel == null || Math.abs(x1 - x2) < 8) {
+      var mid = (y1 + y2) / 2;
+      return "M " + x1 + " " + y1 + " C " + x1 + " " + mid + ", " + x2 + " " + mid + ", " + x2 + " " + y2;
+    }
+    var dir = x2 >= x1 ? 1 : -1;
+    var room = Math.min(Math.abs(x2 - x1) / 2, Math.abs(channel - y1) / 2, Math.abs(y2 - channel) / 2);
+    var r = Math.max(0, Math.min(14, room));
+    if (r < 4) return "M " + x1 + " " + y1 + " L " + x1 + " " + channel + " L " + x2 + " " + channel + " L " + x2 + " " + y2;
+    return [
+      "M " + x1 + " " + y1,
+      "L " + x1 + " " + (channel - r),
+      "Q " + x1 + " " + channel + " " + (x1 + dir * r) + " " + channel,
+      "L " + (x2 - dir * r) + " " + channel,
+      "Q " + x2 + " " + channel + " " + x2 + " " + (channel + r),
+      "L " + x2 + " " + y2
+    ].join(" ");
+  }
+
+  function svgEl(name, attrs) {
+    var node = document.createElementNS("http://www.w3.org/2000/svg", name);
+    if (attrs) Object.keys(attrs).forEach(function (key) {
+      if (attrs[key] != null) node.setAttribute(key, attrs[key]);
+    });
+    return node;
+  }
+
+  function renderFan() {
+    var wedges = FamilyLayout.fan(layout.graph);
+    var cx = 520;
+    var cy = 520;
+    var inner = 78;
+    var ring = 58;
+    var maxR = inner + 7 * ring + 8;
+    var size = maxR * 2 + 40;
+    var stage = $("fan-stage");
+    stage.textContent = "";
+    stage.style.width = size + "px";
+    stage.style.height = size + "px";
+    var svg = svgEl("svg", { width: size, height: size, viewBox: "0 0 " + size + " " + size, role: "img", "aria-label": "Fan chart of Jordon Rushing’s ancestors" });
+    var defs = svgEl("defs");
+    svg.appendChild(defs);
+    var shift = size / 2 - cx;
+    wedges.forEach(function (w) {
+      var person = byId[w.id];
+      if (!person) return;
+      var r0 = inner + (w.depth - 1) * ring;
+      var r1 = r0 + ring - 4;
+      var pad = Math.min(0.8, (w.a1 - w.a0) * 0.06);
+      var d = wedgePath(cx + shift, cy + shift, r0, r1, w.a0 + pad, w.a1 - pad);
+      var clipId = "clip-" + person.id;
+      var clip = svgEl("clipPath", { id: clipId });
+      clip.appendChild(svgEl("path", { d: d }));
+      defs.appendChild(clip);
+      var g = svgEl("g", {
+        class: "wedge-group line-" + person.line + " tone-" + tone(person.confidence),
+        "data-id": person.id,
+        "clip-path": "url(#" + clipId + ")"
+      });
+      g.appendChild(svgEl("path", { class: "wedge", d: d }));
+      var title = svgEl("title");
+      title.textContent = person.name + " — " + confLabel(person.confidence);
+      g.appendChild(title);
+      var span = w.a1 - w.a0;
+      if (span > 8) {
+        var mid = (((w.a0 + w.a1) / 2) % 360 + 360) % 360;
+        var radius = r0 + (r1 - r0) * 0.56;
+        var pt = polar(cx + shift, cy + shift, radius, mid);
+        var rot = mid;
+        if (mid > 90 && mid < 270) rot += 180;
+        var fitted = fitFanLabel(person, span, radius);
+        var text = svgEl("text", {
+          x: pt[0],
+          y: pt[1],
+          "text-anchor": "middle",
+          "dominant-baseline": "middle",
+          transform: "rotate(" + rot + " " + pt[0] + " " + pt[1] + ")",
+          "font-size": fitted.size
+        });
+        text.textContent = fitted.label;
+        g.appendChild(text);
+        var life = lifeLine(person);
+        if (life && span > 24 && !person.living && fitted.label.length < 22) {
+          var innerPt = polar(cx + shift, cy + shift, radius - 13, mid);
+          var sub = svgEl("text", {
+            x: innerPt[0],
+            y: innerPt[1],
+            "text-anchor": "middle",
+            "dominant-baseline": "middle",
+            transform: "rotate(" + rot + " " + innerPt[0] + " " + innerPt[1] + ")",
+            "font-size": 9,
+            "font-family": "Outfit, sans-serif"
+          });
+          sub.textContent = life;
+          g.appendChild(sub);
+        }
+      }
+      svg.appendChild(g);
+    });
+
+    svg.appendChild(svgEl("circle", {
+      cx: cx + shift, cy: cy + shift, r: inner - 8,
+      fill: "var(--card)", stroke: "var(--gold)", "stroke-width": "1.25"
+    }));
+    var name = svgEl("text", { class: "fan-center-name", x: cx + shift, y: cy + shift - 4, "text-anchor": "middle" });
+    name.textContent = "Jordon";
+    var sub = svgEl("text", { class: "fan-center-sub", x: cx + shift, y: cy + shift + 16, "text-anchor": "middle" });
+    sub.textContent = "RUSHING";
+    svg.appendChild(name);
+    svg.appendChild(sub);
+    stage.appendChild(svg);
+
+    fanView = makeView($("fan-canvas"), stage, 0.35, 2.4);
+    stage.addEventListener("click", function (event) {
+      if (fanView.dragged) { fanView.dragged = false; return; }
+      var group = event.target.closest && event.target.closest(".wedge-group");
+      if (group) openPerson(group.getAttribute("data-id"));
+    });
+    svg.addEventListener("click", function (event) {
+      if (event.target.closest && event.target.closest(".wedge-group")) return;
+      if (fanView.dragged) return;
+      openPerson(data.meta.subjectId);
+    });
+    fanView.center = { x: size / 2, y: size / 2, r: maxR };
+  }
+
+  function tone(confidence) {
+    if (confidence === "lead") return "lead";
+    if (confidence === "possible") return "possible";
+    return "solid";
+  }
+
+  function fitFanLabel(person, span, radius) {
+  var arc = radius * span * Math.PI / 180;
+  var options = [];
+  if (person.shortName) options.push(person.shortName);
+  if (person.fanName) options.push(person.fanName);
+  options.push(person.name);
+  options.push(lastName(person));
+  var size = span > 32 ? 15 : span > 18 ? 13 : 11;
+  var i;
+  for (i = 0; i < options.length; i++) {
+    var label = options[i];
+    if (!label) continue;
+    if (label.length * size * 0.5 <= arc * 0.88) return { label: label, size: size };
+  }
+  var surname = lastName(person);
+  var fitted = size;
+  while (surname.length * fitted * 0.5 > arc * 0.9 && fitted > 8) fitted -= 1;
+  return { label: surname, size: fitted };
+}
+
+function lastName(person) {
+    var name = person.shortName || person.name;
+    var parts = name.replace(/[“”"]/g, "").split(" ");
+    return parts[parts.length - 1];
+  }
+
+  function polar(cx, cy, r, deg) {
+    var a = (deg - 90) * Math.PI / 180;
+    return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+  }
+
+  function wedgePath(cx, cy, r0, r1, a0, a1) {
+    var large = a1 - a0 > 180 ? 1 : 0;
+    var p0 = polar(cx, cy, r1, a0);
+    var p1 = polar(cx, cy, r1, a1);
+    var p2 = polar(cx, cy, r0, a1);
+    var p3 = polar(cx, cy, r0, a0);
+    return "M " + p0[0] + " " + p0[1] +
+      " A " + r1 + " " + r1 + " 0 " + large + " 1 " + p1[0] + " " + p1[1] +
+      " L " + p2[0] + " " + p2[1] +
+      " A " + r0 + " " + r0 + " 0 " + large + " 0 " + p3[0] + " " + p3[1] + " Z";
+  }
+
+  function makeView(viewport, stage, min, max) {
+    var view = { el: viewport, stage: stage, scale: 1, tx: 0, ty: 0, min: min, max: max, pointers: new Map() };
+    function apply(animate) {
+      stage.style.transition = animate ? "transform .45s cubic-bezier(.2,.7,.2,1)" : "none";
+      stage.style.transform = "translate(" + view.tx + "px," + view.ty + "px) scale(" + view.scale + ")";
+      if (view === treeView) placeGenLabels();
+    }
+    view.apply = apply;
+    viewport.addEventListener("wheel", function (event) {
+      if (viewport.hidden) return;
+      event.preventDefault();
+      zoomAt(view, event.clientX, event.clientY, Math.exp(-event.deltaY * 0.0014));
+    }, { passive: false });
+
+    var drag = null;
+    viewport.addEventListener("pointerdown", function (event) {
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note")) return;
+      viewport.setPointerCapture(event.pointerId);
+      view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (view.pointers.size === 1) {
+        drag = { id: event.pointerId, x: event.clientX, y: event.clientY, tx: view.tx, ty: view.ty, moved: false, target: event.target };
+      }
+    });
+    viewport.addEventListener("pointermove", function (event) {
+      if (!view.pointers.has(event.pointerId)) return;
+      view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (view.pointers.size >= 2) {
+        var pts = Array.from(view.pointers.values());
+        var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        if (view.pinch) zoomAt(view, (pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, dist / view.pinch);
+        view.pinch = dist;
+        drag = null;
+        return;
+      }
+      if (!drag || event.pointerId !== drag.id) return;
+      var dx = event.clientX - drag.x;
+      var dy = event.clientY - drag.y;
+      if (Math.hypot(dx, dy) > 6) drag.moved = true;
+      view.tx = drag.tx + dx;
+      view.ty = drag.ty + dy;
+      apply(false);
+    });
+    function end(event) {
+      view.pointers.delete(event.pointerId);
+      if (view.pointers.size < 2) view.pinch = 0;
+      if (drag && event.pointerId === drag.id) {
+        view.dragged = drag.moved;
+        drag = null;
+      }
+    }
+    viewport.addEventListener("pointerup", end);
+    viewport.addEventListener("pointercancel", end);
+    return view;
+  }
+
+  function zoomAt(view, clientX, clientY, factor) {
+    if (!view) return;
+    var rect = view.el.getBoundingClientRect();
+    var x = clientX - rect.left;
+    var y = clientY - rect.top;
+    var next = clamp(view.scale * factor, view.min, view.max);
+    var k = next / view.scale;
+    view.tx = x - (x - view.tx) * k;
+    view.ty = y - (y - view.ty) * k;
+    view.scale = next;
+    view.apply(false);
+  }
+
+  function zoomBy(view, factor) {
+    if (!view) return;
+    var rect = view.el.getBoundingClientRect();
+    zoomAt(view, rect.left + rect.width / 2, rect.top + rect.height / 2, factor);
+  }
+
+  function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
+
+  function focusTree(id, instant) {
+    var pos = layout.positions[id];
+    if (!pos || !treeView) return;
+    var rect = treeView.el.getBoundingClientRect();
+    if (!rect.width) return;
+    var scale = rect.width < 720 ? 0.9 : 0.62;
+    treeView.scale = scale;
+    treeView.tx = rect.width / 2 - (pos.x + pos.w / 2) * scale;
+    treeView.ty = rect.height * (rect.width < 720 ? 0.58 : 0.7) - (pos.y + pos.h / 2) * scale;
+    treeView.apply(!instant);
+    markCard(id);
+  }
+
+  function focusGeneration(gen) {
+    show("tree", state.person, true);
+    var band = layout.bands.filter(function (b) { return b.gen === gen; })[0];
+    if (!band || !treeView) return;
+    var rect = treeView.el.getBoundingClientRect();
+    var scale = rect.width < 720 ? 0.72 : 0.62;
+    treeView.scale = scale;
+    var focusId = gen === 0 ? data.meta.subjectId : directAt(gen);
+    var pos = focusId && layout.positions[focusId];
+    var x = pos ? pos.x + pos.w / 2 : layout.bounds.w / 2;
+    treeView.tx = rect.width / 2 - x * scale;
+    treeView.ty = rect.height * 0.45 - band.cy * scale;
+    treeView.apply(true);
+  }
+
+  function directAt(gen) {
+    var ids = Object.keys(layout.graph.direct).filter(function (id) { return layout.graph.gen[id] === gen; });
+    return ids[0];
+  }
+
+  function fitTree() {
+    fitView(treeView, layout.bounds);
+  }
+
+  function fitView(view, bounds) {
+    if (!view) return;
+    var rect = view.el.getBoundingClientRect();
+    var pad = 28;
+    var sx = (rect.width - pad) / bounds.w;
+    var sy = (rect.height - pad) / bounds.h;
+    view.scale = clamp(Math.min(sx, sy), view.min, 1.15);
+    view.tx = (rect.width - bounds.w * view.scale) / 2 - (bounds.x || 0) * view.scale;
+    view.ty = (rect.height - bounds.h * view.scale) / 2 - (bounds.y || 0) * view.scale;
+    view.apply(true);
+  }
+
+  function focusFan() {
+    if (!fanView) return;
+    var rect = fanView.el.getBoundingClientRect();
+    var c = fanView.center;
+    var scale = rect.width < 720 ? 0.92 : Math.min(1, (Math.min(rect.width, rect.height) - 48) / (c.r * 2));
+    if (rect.width < 720) scale = Math.max(scale, 0.9);
+    fanView.scale = scale;
+    fanView.tx = rect.width / 2 - c.x * scale;
+    fanView.ty = rect.height / 2 - c.y * scale;
+    fanView.apply(true);
+  }
+
+  function fitFan() { focusFan(); }
+
+  function focusLine(line) {
+    show("fan", state.person, true);
+    var wedges = FamilyLayout.fan(layout.graph);
+    var matches = wedges.filter(function (w) {
+      var person = byId[w.id];
+      return person && (person.line === line || (line === "branscomb" && person.line === "rathjens") || (line === "mcgowan" && (person.line === "leahy" || person.line === "tynan")) || (line === "solis" && person.line === "barrios"));
+    });
+    if (!matches.length || !fanView) { focusFan(); return; }
+    var mid = matches.reduce(function (s, w) { return s + (w.a0 + w.a1) / 2; }, 0) / matches.length;
+    var rect = fanView.el.getBoundingClientRect();
+    var c = fanView.center;
+    fanView.scale = rect.width < 720 ? 1.15 : 1.05;
+    var pt = polar(c.x, c.y, c.r * 0.45, ((mid % 360) + 360) % 360);
+    fanView.tx = rect.width / 2 - pt[0] * fanView.scale;
+    fanView.ty = rect.height * 0.58 - pt[1] * fanView.scale;
+    fanView.apply(true);
+  }
+
+  function placeGenLabels() {
+    var host = $("gen-float");
+    if (!host || !treeView) return;
+    host.textContent = "";
+    var last = -999;
+    layout.bands.forEach(function (band) {
+      var y = band.cy * treeView.scale + treeView.ty;
+      if (y < 52 || y > treeView.el.clientHeight - 8) return;
+      if (y - last < 22) return;
+      last = y;
+      var span = el("span", { text: shortGen(band.label), style: "top:" + y + "px" });
+      host.appendChild(span);
+    });
+  }
+
+  function markCard(id) {
+    document.querySelectorAll(".card.is-on, .wedge-group.is-on").forEach(function (n) { n.classList.remove("is-on"); });
+    if (!id) return;
+    document.querySelectorAll('[data-id="' + cssEscape(id) + '"]').forEach(function (n) {
+      if (n.classList.contains("card") || n.classList.contains("wedge-group")) n.classList.add("is-on");
+    });
+  }
+
+  function cssEscape(value) {
+    if (window.CSS && CSS.escape) return CSS.escape(value);
+    return String(value).replace(/"/g, "");
+  }
+
+  function renderStory() {
+    var root = $("story-view");
+    root.textContent = "";
+    var article = el("article", { class: "article" });
+    article.appendChild(el("p", { class: "kicker", text: "The family story, so far" }));
+    article.appendChild(el("h2", null, ["Four lines, ", el("em", { text: "one record" })]));
+    article.appendChild(el("p", { class: "deck", text: data.meta.summary }));
+    data.story.forEach(function (para, i) {
+      article.appendChild(el("p", { class: i === 0 ? "lead" : "", text: para }));
+    });
+
+    article.appendChild(el("h3", { text: "The four lines" }));
+    var grid = el("div", { class: "lines-grid" });
+    [
+      { line: "rushing", id: "charlie-thomas-rushing", title: "Rushing" },
+      { line: "branscomb", id: "sharon-branscomb", title: "Branscomb" },
+      { line: "mcgowan", id: "jerry-mcgowan", title: "McGowan" },
+      { line: "solis", id: "socorro-solis", title: "Solis" }
+    ].forEach(function (item) {
+      var card = el("article", { class: "line-card", style: "--line:" + cssVar(item.line) });
+      var blurb = (data.lines.filter(function (l) { return l.id === item.line; })[0] || {}).blurb || "";
+      card.appendChild(el("h3", { text: item.title }));
+      card.appendChild(el("p", { text: blurb }));
+      var list = el("ol");
+      ancestorChain(item.id).forEach(function (person) {
+        var btn = el("button", { type: "button", class: "linkish" });
+        btn.appendChild(document.createTextNode(person.shortName || person.name));
+        btn.appendChild(document.createTextNode(" · " + confLabel(linkConfidence(person.id) || person.confidence)));
+        btn.addEventListener("click", function () { openPerson(person.id); });
+        list.appendChild(el("li", null, [btn]));
+      });
+      card.appendChild(list);
+      grid.appendChild(card);
+    });
+    article.appendChild(grid);
+    article.appendChild(el("p", { class: "fine", text: "Hernandez is the probable maiden name behind Elena’s initial H. No separate Hernandez ancestor is named. Rathjens is drawn on Elsie’s side as possible, not proven. Tynan and Leahy are Annie and Nora." }));
+
+    article.appendChild(el("h3", { text: "Open questions" }));
+    var qs = el("ol", { class: "questions" });
+    data.questions.forEach(function (q) { qs.appendChild(el("li", { text: q })); });
+    article.appendChild(qs);
+
+    article.appendChild(el("h3", { text: "What could not be checked" }));
+    var gaps = el("div", { class: "gaps" });
+    data.gaps.forEach(function (gap) {
+      gaps.appendChild(el("article", null, [
+        el("h4", { text: gap.title }),
+        el("p", { text: gap.text })
+      ]));
+    });
+    article.appendChild(gaps);
+    article.appendChild(el("p", { class: "fine", text: "Research draft confirmed with Jordon on 8 December 2026. Nothing in this record was added beyond that research. People with no death date are shown by name and relationship only." }));
+    root.appendChild(article);
+  }
+
+  function ancestorChain(id) {
+    var chain = [];
+    var guard = 0;
+    var current = id;
+    while (current && guard < 12) {
+      var person = byId[current];
+      if (!person) break;
+      chain.push(person);
+      var link = layout.graph.parentsOf[current];
+      if (!link || !link.union.partners.length) break;
+      current = link.union.partners[0];
+      guard++;
+    }
+    return chain;
+  }
+
+  function linkConfidence(id) {
+    var link = layout.graph.parentsOf[id];
+    return link ? link.confidence : null;
+  }
+
+  function renderNotables() {
+    var root = $("notables-view");
+    root.textContent = "";
+    var article = el("article", { class: "article" });
+    article.appendChild(el("p", { class: "kicker", text: "From the research, not from family lore alone" }));
+    article.appendChild(el("h2", null, ["Notables ", el("em", { text: "& legends" })]));
+    article.appendChild(el("p", { class: "deck", text: "Offices, businesses, and pioneers that the sources actually name. The legends underneath were tested and are marked unproven. None of them is drawn as a fact." }));
+    article.appendChild(el("h3", { text: "Notables" }));
+    var grid = el("div", { class: "notable-grid" });
+    (data.notables || []).forEach(function (item) {
+      var person = byId[item.personId];
+      var card = el("article", { class: "notable-card", style: "--line:" + cssVar(person ? person.line : "branscomb") });
+      card.appendChild(el("p", { class: "kicker", text: item.title }));
+      var btn = el("button", { type: "button", class: "notable-name", text: person ? person.name : item.title });
+      if (person) btn.addEventListener("click", function () { openPerson(person.id); });
+      card.appendChild(btn);
+      card.appendChild(el("p", { text: item.text }));
+      card.appendChild(el("span", { class: "badge " + item.confidence, text: confLabel(item.confidence) }));
+      grid.appendChild(card);
+    });
+    article.appendChild(grid);
+    article.appendChild(el("h3", { text: "Legends" }));
+    article.appendChild(el("p", { class: "fine", text: "These were checked against the ancestor names in this record. They stay here so the family can see the test. They are not part of the pedigree." }));
+    var legends = el("div", { class: "legend-list" });
+    (data.legends || []).forEach(function (item) {
+      var card = el("article", { class: "legend-card" });
+      card.appendChild(el("p", { class: "stamp", text: confLabel(item.confidence) }));
+      card.appendChild(el("h3", { text: item.title }));
+      card.appendChild(el("p", { text: item.text }));
+      legends.appendChild(card);
+    });
+    article.appendChild(legends);
+    root.appendChild(article);
+  }
+
+  function renderSources() {
+    var root = $("sources-view");
+    root.textContent = "";
+    var wrap = el("div", { class: "source-wrap" });
+    wrap.appendChild(el("p", { class: "kicker", text: "Bibliography" }));
+    wrap.appendChild(el("h2", { text: "Sources" }));
+    wrap.appendChild(el("p", { class: "deck", text: "Every citation from the research draft. Record links are attached to deceased people. A living person’s page does not link out to a record about them." }));
+
+    var groups = [
+      { title: "Rushing", ids: ["rushing"] },
+      { title: "Branscomb and Rathjens", ids: ["branscomb", "rathjens"] },
+      { title: "McGowan, Leahy, and Tynan", ids: ["mcgowan", "leahy", "tynan"] },
+      { title: "Solis and Barrios", ids: ["solis", "barrios"] }
+    ];
+    var used = {};
+    groups.forEach(function (group) {
+      var items = data.sources.filter(function (s) {
+        return (s.lines || []).some(function (id) { return group.ids.indexOf(id) !== -1; });
+      });
+      items.forEach(function (s) { used[s.id] = true; });
+      wrap.appendChild(sourceGroup(group.title, items));
+    });
+    var rest = data.sources.filter(function (s) { return !used[s.id]; });
+    if (rest.length) wrap.appendChild(sourceGroup("Other", rest));
+
+    wrap.appendChild(el("h3", { text: "Names checked, and not matched" }));
+    wrap.appendChild(el("p", { class: "fine", text: "These people appear in indexes that were searched. None of them is Charlie Thomas Rushing, and none is drawn on the tree." }));
+    var ul = el("ul", { class: "checked" });
+    data.checked.forEach(function (item) {
+      ul.appendChild(el("li", null, [
+        el("b", { text: item.name }),
+        document.createTextNode(" — " + item.text + " ")
+      ]));
+      ul.lastChild.appendChild(el("span", { class: "badge not-a-match", text: confLabel(item.confidence) }));
+    });
+    wrap.appendChild(ul);
+    root.appendChild(wrap);
+  }
+
+  function sourceGroup(title, items) {
+    var section = el("section", { class: "source-group" });
+    section.appendChild(el("h3", { text: title }));
+    items.forEach(function (item) {
+      var a = el("a", { class: "src", href: item.url, target: "_blank", rel: "noopener noreferrer" });
+      a.appendChild(el("span", { class: "src-site", text: item.site }));
+      a.appendChild(el("span", { class: "src-title", text: item.title }));
+      if (item.aboutLiving) a.appendChild(el("span", { class: "src-note", text: item.note || "Names a living person. Not linked from their page." }));
+      section.appendChild(a);
+    });
+    return section;
+  }
+
+  function openPerson(id, fromHash) {
+    var person = byId[id];
+    if (!person) return;
+    state.person = id;
+    if (!fromHash) writeHash(false);
+    renderSheet(person);
+    $("sheet").hidden = false;
+    $("backdrop").hidden = false;
+    requestAnimationFrame(function () {
+      $("sheet").classList.add("open");
+      $("backdrop").classList.add("show");
+    });
+    markCard(id);
+    if (layout.positions[id] && state.view === "tree") focusTree(id);
+    document.title = person.name + " · Rushing–McGowan Family Tree";
+    $("sheet-close").focus();
+  }
+
+  function closePerson(fromHash) {
+    state.person = null;
+    $("sheet").classList.remove("open");
+    $("backdrop").classList.remove("show");
+    markCard(null);
+    setTimeout(function () {
+      if (!state.person) {
+        $("sheet").hidden = true;
+        $("backdrop").hidden = true;
+      }
+    }, 280);
+    if (!fromHash) writeHash(true);
+    document.title = "Rushing–McGowan Family Tree";
+  }
+
+  function renderSheet(person) {
+    var body = $("sheet-body");
+    body.textContent = "";
+    body.appendChild(el("div", { class: "sheet-top", style: "background:" + cssVar(person.line) }));
+    body.appendChild(el("p", { class: "eyebrow", text: (person.relation || person.role || "") + (lineName(person.line) ? " · " + lineName(person.line) : "") }));
+    var h = el("h2", { id: "sheet-title", text: person.name });
+    body.appendChild(h);
+    if (person.aka && person.aka.length) body.appendChild(el("p", { class: "aka", text: person.aka.join(" · ") }));
+    body.appendChild(el("span", { class: "badge " + person.confidence, text: confLabel(person.confidence) }));
+    if (person.notable) body.appendChild(el("p", { class: "notable-flag", text: person.notable }));
+
+    if (person.living) {
+      body.appendChild(el("p", { class: "privacy-note", text: "No death date is in this record, so only a name and a relationship are shown." }));
+    } else {
+      var life = lifeLine(person);
+      if (life) body.appendChild(el("p", { class: "life", text: life }));
+      var place = placeLine(person);
+      if (place) body.appendChild(el("p", { class: "place", text: place }));
+      if (person.birth && person.birth.note) body.appendChild(el("p", { class: "place", text: person.birth.note }));
+      if (person.death && person.death.note && person.death.note !== life) body.appendChild(el("p", { class: "place", text: person.death.note }));
+    }
+    if (person.story) body.appendChild(el("p", { class: "story", text: person.story }));
+
+    var link = layout.graph.parentsOf[person.id];
+    if (link && link.confidence && link.confidence !== person.confidence) {
+      body.appendChild(el("p", { class: "fine", text: "The link to the parents is marked " + confLabel(link.confidence).toLowerCase() + ", which is separate from the badge on the name." }));
+    }
+
+    var rel = relatives(person.id);
+    if (rel.parents.length || rel.spouses.length || rel.children.length || rel.siblings.length) {
+      body.appendChild(el("h3", { text: "Family" }));
+      var row = el("div", { class: "rel" });
+      rel.parents.forEach(function (id) { row.appendChild(personChip(id, "parent")); });
+      rel.spouses.forEach(function (id) { row.appendChild(personChip(id, "spouse")); });
+      rel.siblings.forEach(function (id) { row.appendChild(personChip(id, "sibling")); });
+      rel.children.forEach(function (entry) { row.appendChild(personChip(entry.id, "child")); });
+      body.appendChild(row);
+    }
+
+    if (!person.living) {
+      var union = unionsFor(person.id);
+      var events = [];
+      union.forEach(function (u) { (u.events || []).forEach(function (event) { events.push(event); }); });
+      if (uNote(union)) {
+        body.appendChild(el("h3", { text: "This link" }));
+        uNote(union).forEach(function (note) { body.appendChild(el("p", { class: "story", text: note })); });
+      }
+      if (events.length || (person.facts || []).length) {
+        body.appendChild(el("h3", { text: "Recorded facts" }));
+        var list = el("ul", { class: "facts" });
+        events.forEach(function (event) {
+          list.appendChild(el("li", null, [
+            el("strong", { text: event.label + ". " }),
+            document.createTextNode(event.text + " "),
+            el("span", { class: "badge " + event.confidence, text: confLabel(event.confidence) })
+          ]));
+        });
+        (person.facts || []).forEach(function (fact) { list.appendChild(el("li", { text: fact })); });
+        body.appendChild(list);
+      }
+      if (person.associations && person.associations.length) {
+        body.appendChild(el("h3", { text: "Other names in the research" }));
+        person.associations.forEach(function (item) {
+          var other = byId[item.personId];
+          var box = el("div", { class: "assoc" });
+          box.appendChild(el("span", { class: "badge " + item.confidence, text: confLabel(item.confidence) }));
+          box.appendChild(el("p", { text: item.text, style: "margin:6px 0" }));
+          if (other) {
+            var jump = el("button", { type: "button", class: "linkish", text: other.name });
+            jump.addEventListener("click", function () { openPerson(other.id); });
+            box.appendChild(jump);
+          }
+          body.appendChild(box);
+        });
+      }
+      var cites = person.sources || [];
+      var texts = person.textCitations || [];
+      if (cites.length || texts.length || person.namedBy) {
+        body.appendChild(el("h3", { text: "Sources" }));
+        var sl = el("div", { class: "sources-list" });
+        cites.forEach(function (sid) {
+          var src = sourceById(sid);
+          if (!src || src.aboutLiving) return;
+          var a = el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: src.title });
+          sl.appendChild(el("div", null, [a, el("div", { class: "fine", text: src.site })]));
+        });
+        texts.forEach(function (text) { sl.appendChild(el("div", { class: "fine", text: text })); });
+        if (person.namedBy && !person.living) sl.appendChild(el("div", { class: "fine", text: person.namedBy }));
+        body.appendChild(sl);
+      }
+    } else if (person.namedBy) {
+      body.appendChild(el("h3", { text: "Source" }));
+      body.appendChild(el("p", { class: "fine", text: "Named by " + person.namedBy + "." }));
+    }
+  }
+
+  function uNote(list) {
+    return list.map(function (u) { return u.note; }).filter(Boolean);
+  }
+
+  function unionsFor(id) {
+    return data.unions.filter(function (u) {
+      return (u.partners || []).indexOf(id) !== -1 || (u.children || []).some(function (c) { return c.id === id; });
+    });
+  }
+
+  function relatives(id) {
+    var parents = [];
+    var link = layout.graph.parentsOf[id];
+    if (link) parents = link.union.partners.slice();
+    var spouses = (layout.graph.spousesOf[id] || []).map(function (s) { return s.id; });
+    var children = [];
+    var siblings = [];
+    data.unions.forEach(function (u) {
+      if ((u.partners || []).indexOf(id) !== -1) (u.children || []).forEach(function (c) { children.push(c); });
+      var ids = (u.children || []).map(function (c) { return c.id; });
+      if (ids.indexOf(id) !== -1) ids.forEach(function (sid) { if (sid !== id) siblings.push(sid); });
+    });
+    var person = byId[id];
+    (person.siblingOf || []).forEach(function (sid) { if (siblings.indexOf(sid) === -1) siblings.push(sid); });
+    data.people.forEach(function (p) {
+      if ((p.siblingOf || []).indexOf(id) !== -1 && siblings.indexOf(p.id) === -1) siblings.push(p.id);
+    });
+    return {
+      parents: unique(parents),
+      spouses: unique(spouses),
+      siblings: unique(siblings),
+      children: children
+    };
+  }
+
+  function unique(list) {
+    var seen = {};
+    return list.filter(function (id) {
+      if (!byId[id] || seen[id]) return false;
+      seen[id] = true;
+      return true;
+    });
+  }
+
+  function personChip(id, kind) {
+    var person = byId[id];
+    var btn = el("button", { type: "button", text: (person.shortName || person.name) + " · " + kind });
+    btn.addEventListener("click", function () { openPerson(id); });
+    return btn;
+  }
+
+  function show(view, person, replace) {
+    state.view = view;
+    VIEWS.forEach(function (name) {
+      var node = $(name + "-view");
+      node.hidden = name !== view;
+    });
+    document.querySelectorAll(".views button, .tabbar button").forEach(function (btn) {
+      if (btn.getAttribute("data-view") === view) btn.setAttribute("aria-current", "page");
+      else btn.removeAttribute("aria-current");
+    });
+    if (view === "tree" && treeView) requestAnimationFrame(function () { treeView.apply(false); placeGenLabels(); });
+    if (view === "fan" && fanView && fanView.scale === 1 && fanView.tx === 0) requestAnimationFrame(focusFan);
+    writeHash(replace);
+    if (!person && state.person) { /* keep sheet */ }
+  }
+
+  function writeHash(replace) {
+    var hash = state.view + (state.person ? "/" + state.person : "");
+    var next = "#" + hash;
+    if (location.hash === next) return;
+    suppress = true;
+    if (replace) history.replaceState({ view: state.view, person: state.person }, "", next);
+    else history.pushState({ view: state.view, person: state.person }, "", next);
+    suppress = false;
+  }
+
+  function applyHash(replace) {
+    var raw = (location.hash || "#tree").replace(/^#/, "");
+    var bits = raw.split("/").filter(Boolean);
+    var view = VIEWS.indexOf(bits[0]) !== -1 ? bits[0] : "tree";
+    var person = bits[1] && byId[bits[1]] ? bits[1] : (byId[bits[0]] ? bits[0] : null);
+    if (byId[bits[0]] && VIEWS.indexOf(bits[0]) === -1) view = state.view || "tree";
+    state.view = view;
+    show(view, person, replace !== false);
+    if (person) openPerson(person, true);
+    else if (state.person) closePerson(true);
+  }
+
+  function bindGlobal() {
+    $("sheet-close").addEventListener("click", function () { closePerson(false); });
+    $("backdrop").addEventListener("click", function () { closePerson(false); });
+    $("search-open").addEventListener("click", openSearch);
+    $("theme-toggle").addEventListener("click", toggleTheme);
+    $("print-btn").addEventListener("click", function () { window.print(); });
+    $("theme-toggle").setAttribute("aria-pressed", document.documentElement.dataset.theme === "dark" ? "true" : "false");
+    $("search-input").addEventListener("input", function () { renderSearch($("search-input").value); });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "/" && !event.metaKey && !event.ctrlKey && event.target.tagName !== "INPUT") {
+        event.preventDefault();
+        openSearch();
+      } else if (event.key === "Escape") {
+        if (!$("search").hidden) closeSearch();
+        else if (state.person) closePerson(false);
+      } else if (event.key === "0" && event.target.tagName !== "INPUT") {
+        if (state.view === "fan") focusFan();
+        else focusTree(data.meta.subjectId);
+      }
+    });
+    window.addEventListener("hashchange", function () { if (!suppress) applyHash(true); });
+    window.addEventListener("resize", function () {
+      if (state.view === "tree" && !state.person) focusTree(data.meta.subjectId, true);
+    });
+  }
+
+  function openSearch() {
+    $("search").hidden = false;
+    $("search-input").value = "";
+    renderSearch("");
+    $("search-input").focus();
+  }
+  function closeSearch() { $("search").hidden = true; }
+
+  function renderSearch(query) {
+    var list = $("search-results");
+    list.textContent = "";
+    var q = query.trim().toLowerCase();
+    var people = data.people.filter(function (p) {
+      if (!q) return p.inTree !== false;
+      var hay = [p.name, p.shortName, (p.aka || []).join(" "), p.relation, p.role, lineName(p.line), lifeLine(p), placeLine(p)].join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    }).slice(0, 40);
+    if (!people.length) {
+      list.appendChild(el("li", { class: "empty", text: q ? "No one in this record matches." : "Type a name." }));
+      return;
+    }
+    people.forEach(function (p) {
+      var btn = el("button", { type: "button" });
+      btn.appendChild(el("span", { class: "who", text: p.name }));
+      btn.appendChild(el("span", { class: "meta", text: [p.relation, confLabel(p.confidence), p.inTree === false ? "Not on the chart" : ""].filter(Boolean).join(" · ") }));
+      btn.addEventListener("click", function () {
+        closeSearch();
+        if (layout.positions[p.id]) show("tree", p.id, false);
+        openPerson(p.id);
+      });
+      list.appendChild(el("li", null, [btn]));
+    });
+    if (q) {
+      data.checked.filter(function (item) { return item.name.toLowerCase().indexOf(q) !== -1; }).forEach(function (item) {
+        list.appendChild(el("li", null, [
+          el("button", { type: "button" }, [
+            el("span", { class: "who", text: item.name }),
+            el("span", { class: "meta", text: "Not a match · " + item.text })
+          ])
+        ]));
+      });
+    }
+  }
+
+  function toggleTheme() {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    if (next === "light") delete document.documentElement.dataset.theme;
+    else document.documentElement.dataset.theme = "dark";
+    localStorage.setItem("rushing-theme", next === "dark" ? "dark" : "light");
+    $("theme-toggle").setAttribute("aria-pressed", next === "dark" ? "true" : "false");
+  }
+
+  window.addEventListener("beforeprint", function () {
+    if (state.view === "tree") fitTree();
+    if (state.view === "fan") fitFan();
+  });
+
+  load();
+})();

@@ -48,6 +48,14 @@
   --line-hanley: #5c6e78;
   --line-oreilly: #3e5a48;
   --line-montemayor: #8d5344;
+  --line-wood: #8a5a32;
+  --line-berry: #7a3e4a;
+  --line-jones: #4e5c68;
+  --line-vaughn: #5c6a3e;
+  --line-craig: #6e6248;
+  --line-brooks: #5a6a48;
+  --line-mccrary: #6a5848;
+  --line-murphy: #7a5344;
   --fan-rushing: #8e3b3a;
   --fan-branscomb: #1f6a49;
   --fan-rathjens: #8d6434;
@@ -94,6 +102,14 @@
   --line-hanley: #c5d4de;
   --line-oreilly: #b7d4c4;
   --line-montemayor: #e2b8aa;
+  --line-wood: #e2b888;
+  --line-berry: #e2a0ae;
+  --line-jones: #b7c4ce;
+  --line-vaughn: #c5d4a4;
+  --line-craig: #d4c8ae;
+  --line-brooks: #c5d4b4;
+  --line-mccrary: #d4c4b4;
+  --line-murphy: #e2b4a4;
   --fan-rushing: #a85a56;
   --fan-branscomb: #2f7a56;
   --fan-rathjens: #a07840;
@@ -308,6 +324,14 @@ a { color: var(--gold-ink); }
 .card[data-line="hanley"] { --line: var(--line-hanley); }
 .card[data-line="oreilly"] { --line: var(--line-oreilly); }
 .card[data-line="montemayor"] { --line: var(--line-montemayor); }
+.card[data-line="wood"] { --line: var(--line-wood); }
+.card[data-line="berry"] { --line: var(--line-berry); }
+.card[data-line="jones"] { --line: var(--line-jones); }
+.card[data-line="vaughn"] { --line: var(--line-vaughn); }
+.card[data-line="craig"] { --line: var(--line-craig); }
+.card[data-line="brooks"] { --line: var(--line-brooks); }
+.card[data-line="mccrary"] { --line: var(--line-mccrary); }
+.card[data-line="murphy"] { --line: var(--line-murphy); }
 .card[data-confidence="likely"] { border-style: dashed; }
 .card[data-confidence="possible"],
 .card[data-confidence="named-by-family"],
@@ -554,6 +578,14 @@ a { color: var(--gold-ink); }
 .wedge-group.line-hanley .wedge { fill: var(--line-hanley); }
 .wedge-group.line-oreilly .wedge { fill: var(--line-oreilly); }
 .wedge-group.line-montemayor .wedge { fill: var(--line-montemayor); }
+.wedge-group.line-wood .wedge { fill: var(--line-wood); }
+.wedge-group.line-berry .wedge { fill: var(--line-berry); }
+.wedge-group.line-jones .wedge { fill: var(--line-jones); }
+.wedge-group.line-vaughn .wedge { fill: var(--line-vaughn); }
+.wedge-group.line-craig .wedge { fill: var(--line-craig); }
+.wedge-group.line-brooks .wedge { fill: var(--line-brooks); }
+.wedge-group.line-mccrary .wedge { fill: var(--line-mccrary); }
+.wedge-group.line-murphy .wedge { fill: var(--line-murphy); }
 .wedge-group.tone-lead .wedge { fill: var(--fan-lead); stroke: var(--gold); stroke-dasharray: 3 3; }
 .wedge-group.tone-possible .wedge { fill-opacity: 0.72; }
 .wedge-group.is-on .wedge { stroke: var(--gold); stroke-width: 2.5; }

@@ -329,8 +329,10 @@
     var cx = 520;
     var cy = 520;
     var inner = 78;
-    var ring = 58;
-    var maxR = inner + 7 * ring + 8;
+    var maxDepth = 1;
+    wedges.forEach(function (w) { if (w.depth > maxDepth) maxDepth = w.depth; });
+    var ring = maxDepth > 6 ? 52 : 58;
+    var maxR = inner + maxDepth * ring + 10;
     var size = maxR * 2 + 40;
     var stage = $("fan-stage");
     stage.textContent = "";
@@ -481,6 +483,12 @@ function lastName(person) {
     var DRAG_THRESHOLD = 5;
 
     function paint() {
+      if (!isFinite(view.tx) || !isFinite(view.ty) || !isFinite(view.scale) || view.scale <= 0) {
+        view.tx = 0;
+        view.ty = 0;
+        view.scale = 1;
+      }
+      view.scale = clamp(view.scale, view.min, view.max);
       stage.style.transform = "translate3d(" + view.tx + "px," + view.ty + "px,0) scale(" + view.scale + ")";
     }
     function requestPaint() {
@@ -579,12 +587,33 @@ function lastName(person) {
       drag = null;
     }
 
+    function forgetPointer(pointerId) {
+      view.pointers.delete(pointerId);
+      if (drag && drag.id === pointerId) drag = null;
+      if (view.pointers.size < 2) pinch = null;
+      if (view.pointers.size === 0) viewport.classList.remove("is-panning");
+    }
+    function resetPointers() {
+      stopCoast();
+      view.pointers.clear();
+      drag = null;
+      pinch = null;
+      viewport.classList.remove("is-panning");
+      stage.style.transition = "none";
+    }
+    viewport.addEventListener("dragstart", function (event) { event.preventDefault(); });
     viewport.addEventListener("pointerdown", function (event) {
       if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
+      event.preventDefault();
       stopCoast();
       stage.style.transition = "none";
-      try { viewport.setPointerCapture(event.pointerId); } catch (err) { /* already released */ }
-      view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (event.pointerType === "mouse") {
+        view.pointers.clear();
+        pinch = null;
+        drag = null;
+      }
+      try { viewport.setPointerCapture(event.pointerId); } catch (err) { /* pointer already gone */ }
+      view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY, type: event.pointerType });
       var rect = viewport.getBoundingClientRect();
       if (view.pointers.size >= 2) {
         beginPinch(rect);
@@ -599,6 +628,7 @@ function lastName(person) {
         ty: view.ty,
         moved: false,
         rect: rect,
+        target: event.target,
         trail: [{ t: event.timeStamp, x: event.clientX, y: event.clientY }]
       };
     });
@@ -636,11 +666,24 @@ function lastName(person) {
       requestPaint();
     });
 
+    var closedPointer = null;
     function endGesture(event) {
+      if (!event || !view.pointers.has(event.pointerId)) {
+        if (view.pointers.size === 0) {
+          drag = null;
+          pinch = null;
+          viewport.classList.remove("is-panning");
+        }
+        return;
+      }
+      if (closedPointer === event.pointerId) return;
+      closedPointer = event.pointerId;
       var wasDrag = drag && drag.id === event.pointerId ? drag : null;
-      view.pointers.delete(event.pointerId);
-      try { viewport.releasePointerCapture(event.pointerId); } catch (err) { /* not captured */ }
-      if (view.pointers.size >= 2) return;
+      forgetPointer(event.pointerId);
+      if (view.pointers.size >= 2) {
+        closedPointer = null;
+        return;
+      }
       if (view.pointers.size === 1) {
         pinch = null;
         var remaining = pointerPositions()[0];
@@ -654,6 +697,7 @@ function lastName(person) {
           rect: viewport.getBoundingClientRect(),
           trail: [{ t: event.timeStamp, x: remaining.x, y: remaining.y }]
         };
+        closedPointer = null;
         return;
       }
       pinch = null;
@@ -661,6 +705,10 @@ function lastName(person) {
       var coasting = false;
       if (wasDrag) {
         view.dragged = wasDrag.moved;
+        if (!wasDrag.moved && wasDrag.target && wasDrag.target.closest) {
+          var tapped = wasDrag.target.closest(".card, .wedge-group");
+          if (tapped) tapped.click();
+        }
         if (wasDrag.moved) {
           var trail = wasDrag.trail;
           var last = trail[trail.length - 1];
@@ -698,9 +746,22 @@ function lastName(person) {
         drag = null;
       }
       if (!coasting && view === treeView) placeGenLabels();
+      closedPointer = null;
     }
     viewport.addEventListener("pointerup", endGesture);
     viewport.addEventListener("pointercancel", endGesture);
+    viewport.addEventListener("lostpointercapture", endGesture);
+    viewport.addEventListener("pointerleave", function (event) {
+      if (event.buttons === 0) endGesture(event);
+    });
+    viewport.addEventListener("pointermove", function (event) {
+      if (event.pointerType === "mouse" && event.buttons === 0 && view.pointers.has(event.pointerId)) {
+        endGesture(event);
+      }
+    });
+    window.addEventListener("blur", resetPointers);
+    document.addEventListener("pointerup", endGesture);
+    document.addEventListener("pointercancel", endGesture);
     return view;
   }
 

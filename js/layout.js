@@ -1,5 +1,5 @@
 /* Column pedigree for the Rushing–McGowan tree.
-   Ancestors sit in five lanes. Parents and Jordon form a tight group
+   Ancestors sit in lanes. Parents and Jordon form a tight group
    on the seam between the father's side and the mother's side.
    Pure data in, positions out. No DOM. */
 (function (root, factory) {
@@ -28,7 +28,7 @@
     "5th great-grandparents",
   ];
 
-  var LANE_ORDER = ["rushing", "branscomb", "rathjens", "mcgowan", "solis"];
+  var LANE_ORDER = ["rushing", "wood", "branscomb", "rathjens", "mcgowan", "solis"];
 
   function index(data) {
     var byId = {};
@@ -118,6 +118,8 @@
     if (person.line === "leahy" || person.line === "tynan" || person.line === "hanley" || person.line === "oreilly") return "mcgowan";
     if (person.line === "barrios" || person.line === "hernandez" || person.line === "montemayor") return "solis";
     if (person.line === "poe" || person.line === "middleton" || person.line === "lockhart" || person.line === "taylor" || person.line === "lambert") return "branscomb";
+    if (person.line === "wood" || person.line === "berry" || person.line === "jones" || person.line === "vaughn") return "wood";
+    if (person.line === "craig" || person.line === "brooks" || person.line === "mccrary" || person.line === "murphy") return "rushing";
     if (LANE_ORDER.indexOf(person.line) !== -1) return person.line;
     return "branscomb";
   }
@@ -195,16 +197,23 @@
           return graph.gen[id] === g && laneFor(byId[id]) === lane;
         });
         if (!directs.length) return;
-        directs.sort(function (a, b) {
-          var ua = graph.parentsOf[graph.subject] && null;
-          var link = null;
+        function coupleScore(id) {
+          var best = 1000;
           data.unions.forEach(function (u) {
-            var ids = u.partners || [];
-            if (ids.indexOf(a) !== -1 && ids.indexOf(b) !== -1) link = u;
+            var partnerIndex = (u.partners || []).indexOf(id);
+            if (partnerIndex === -1) return;
+            (u.children || []).forEach(function (child) {
+              if (!graph.direct[child.id] || graph.gen[child.id] !== g - 1) return;
+              var lower = rows[lane][g - 1];
+              var childIndex = lower ? lower.directs.indexOf(child.id) : 0;
+              if (childIndex < 0) childIndex = 40;
+              var score = childIndex * 10 + partnerIndex;
+              if (score < best) best = score;
+            });
           });
-          if (!link) return 0;
-          return link.partners.indexOf(a) - link.partners.indexOf(b);
-        });
+          return best;
+        }
+        directs.sort(function (a, b) { return coupleScore(a) - coupleScore(b); });
         var stack = [];
         directs.forEach(function (id) {
           stackIds(graph, id).forEach(function (sid) {
@@ -356,7 +365,7 @@
       if (!mother) mother = gen1[1];
       var fs = sizeOf(father, "direct");
       var ms = sizeOf(mother, "direct");
-      var paternalLanes = ["rushing", "branscomb", "rathjens"].filter(function (l) { return laneLeft[l] != null; });
+      var paternalLanes = ["rushing", "wood", "branscomb", "rathjens"].filter(function (l) { return laneLeft[l] != null; });
       var seam = paternalLanes.length ? laneLeft[paternalLanes[paternalLanes.length - 1]] + laneW[paternalLanes[paternalLanes.length - 1]] + LANE_GAP / 2 : lanesRight / 2;
       var pairW = fs.w + 28 + ms.w;
       var fatherX = seam - pairW / 2;

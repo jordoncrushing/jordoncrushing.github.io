@@ -3,7 +3,7 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Sharon’s parents are confirmed in a 1974 local history, and her Branscomb line runs back to the man who founded the town of Branscomb. Jordon’s mother’s family reaches El Paso, Texas, and San Francisco. Charlie Thomas Rushing is confirmed, and both leads for his parents are ruled out.",
+    "summary": "Charlie’s parents are probably Rueben Paris Rushing and Aileen (Wood) Rushing of Illinois, both of whom died in Northern California. Rueben’s parents, Thomas Sylvester Rushing and Alice (Craig) Rushing of Pinckneyville, are confirmed. Sharon’s parents are confirmed in a 1974 local history, and her Branscomb line runs back to the man who founded the town of Branscomb. Joleen is Charlie’s sister, not Sharon’s.",
     "privacy": "Anyone with no death date who could still be alive is stored and shown as a name and a relationship only. No birth date, birth year, county, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
@@ -11,7 +11,47 @@
     {
       "id": "rushing",
       "name": "Rushing",
-      "blurb": "Charlie Thomas Rushing. His parents are still unknown."
+      "blurb": "Charlie, then Rueben and the Pinckneyville Rushings. His parents are likely, not confirmed."
+    },
+    {
+      "id": "wood",
+      "name": "Wood",
+      "blurb": "Aileen’s family, in Tuscola, Illinois."
+    },
+    {
+      "id": "craig",
+      "name": "Craig",
+      "blurb": "Alice Hamilton Craig, Rueben’s mother."
+    },
+    {
+      "id": "brooks",
+      "name": "Brooks",
+      "blurb": "Mary E. “Mollie” Brooks, later Ragland."
+    },
+    {
+      "id": "berry",
+      "name": "Berry",
+      "blurb": "Dora Berry, Charles Wood’s mother."
+    },
+    {
+      "id": "jones",
+      "name": "Jones",
+      "blurb": "Eva Blanche Jones and her father Anson."
+    },
+    {
+      "id": "vaughn",
+      "name": "Vaughn",
+      "blurb": "Nancy Ellen Vaughn, Eva’s mother."
+    },
+    {
+      "id": "mccrary",
+      "name": "McCrary",
+      "blurb": "Ellen Jane McCrary, a possible mother of Alice."
+    },
+    {
+      "id": "murphy",
+      "name": "Murphy",
+      "blurb": "Mary Caroline Murphy, John W. Rushing’s wife."
     },
     {
       "id": "branscomb",
@@ -266,21 +306,24 @@
       "relation": "Father's father",
       "birth": {
         "date": "18 Apr 1939",
-        "note": "The California Birth Index has no Thomas, Charles, or Charlie Rushing born in 1939, so he was probably born outside California. His Social Security number was issued in California."
+        "note": "The date is from the Social Security Death Index. He is not in the California Birth Index for 1939, and his Social Security number was issued in California. A matching child, Charles T in 1940 and Thomas in 1950, is in the Illinois censuses with Rueben and Aileen Rushing. No Illinois birth certificate was found, so the place is the census match, not a birth record.",
+        "place": "Illinois"
       },
       "death": {
         "date": "13 Feb 2008",
         "place": "Stockton, San Joaquin County, California",
         "note": "He was 68. The Social Security Death Index marks the death “P”, meaning a death certificate was seen. Last residence California, ZIP 95203 (Stockton). FamilySearch’s copy of the SSDI lists the last residence as San Joaquin County."
       },
-      "story": "Father of Brent and Bart, and husband of Sharon, who was born a Branscomb and later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents and birthplace are still unknown.",
+      "story": "Father of Brent and Bart, and husband of Sharon, who was born a Branscomb and later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents are probably Rueben Paris “Joe” Rushing and Aileen W. (Wood) Rushing of Illinois. That link is likely, and strong, not confirmed: no document names the Stockton Charlie as their son.",
       "facts": [
         "Aliases include Charlie Thomas Rushing, Tom T Rushing, Charlie T, Charles T, and Thomas.",
+        "Why Rueben and Aileen are the likely parents: the 1940 child is Charles T Rushing and the 1950 child is Thomas, age 10, which fits a birth on 18 Apr 1939. Joleen, whom Jordon confirms is a Rushing, is in the same household. Both parents later died in Northern California, Rueben in Sonoma County and Aileen in Sacramento, while Charlie lived and died in Stockton. “Charlie” probably honors his maternal grandfather, Charlie A. Wood.",
+        "What is still missing is a record that names the Stockton Charlie as their son, such as his obituary, an Illinois birth record, or a Social Security application.",
         "The people-search listing “Tom Charlie Rushing, Age 68 (Deceased)”, Stockton, mentions past locations in San Jose, Daly City, and Lemoore. Brent, Bart, and Sharon are not listed. The one relative it names is Jeannette Caldwell. Her relationship is not stated.",
         "No Stockton obituary turned up on Legacy.com, Echovita, Dignity Memorial, or obituariesonthenet. The Stockton Record returned a payment-required error, and Tributearchive returned 403.",
         "Find a Grave has no Charlie or Thomas Rushing among the Stockton city, Stockton Rural, or Cherokee Memorial Park (Lodi) memorials. Park View Cemetery in Manteca has four Rushings — Antonio Walter, Eugene Allen, Mary Elizabeth, and William John — and none is a Charlie or Thomas.",
         "The VA Gravesite Locator and the BIRLS update file (deaths 2020–2023) have no Charlie Thomas. The main BIRLS file would not download. No NUMIDENT entry exists for him. That file likely only runs through deaths in 2007, and he died in 2008.",
-        "A different Thomas Charles Rushing in the California Birth Index was ruled out. Charles A. Rushing, born 25 Oct 1924 in Alameda County, mother’s maiden name Cook, was also ruled out. An SSDI entry for a Charles Rushing born that day died in April 1981, with no place given.",
+        "A different Thomas Charles Rushing in the California Birth Index was ruled out. Charles A. Rushing, born 25 Oct 1924 in Alameda County, mother’s maiden name Cook, was also ruled out.",
         "The Houston census lead is ruled out: Thomas Charles Rushing, son of Raymond Dural Rushing and Leola Kennedy, died in 2000.",
         "The Louisiana lead is ruled out: Charlie Rushing, son of Adger and Minnie M. Rushing of Bossier Parish, died on 16 Jul 1940 in Benton."
       ],
@@ -318,7 +361,9 @@
         "fs-dolores-2",
         "fs-houston",
         "fs-louisiana",
-        "fs-louisiana-death"
+        "fs-louisiana-death",
+        "fs-1940-leroy",
+        "fs-1950-thomas"
       ],
       "textCitations": [
         "Confirmed by Jordon",
@@ -340,7 +385,7 @@
       "confidence": "confirmed",
       "role": "Paternal grandmother",
       "relation": "Father's mother",
-      "story": "Jordon’s paternal grandmother. Her maiden name is Branscomb, and she later used Adkins. Kate Mayo’s local history lists her as the daughter of Everett and Elizabeth Branscomb and as Mrs. Thomas Rushing. Her brother Ernie was confirmed by Jordon. A sister, Joleen, was named by the family and is not supported as a full sister by that history or by Ernie’s blog.",
+      "story": "Jordon’s paternal grandmother. Her maiden name is Branscomb, and she later used Adkins. Kate Mayo’s local history lists her as the daughter of Everett and Elizabeth Branscomb and as Mrs. Thomas Rushing. Her brother Ernie was confirmed by Jordon. Joleen is Charlie’s sister, so she is Sharon’s sister-in-law, not her sister.",
       "namedBy": "Jordon",
       "inTree": true
     },
@@ -488,23 +533,21 @@
       "inTree": true
     },
     {
-      "id": "joleen-branscomb",
-      "name": "Joleen Branscomb",
-      "shortName": "Joleen Branscomb",
+      "id": "joleen-rushing",
+      "name": "Joleen Rushing",
+      "shortName": "Joleen Rushing",
       "aka": [
-        "Jolene Branscomb"
+        "Jolene"
       ],
       "living": true,
-      "line": "branscomb",
-      "confidence": "not-supported",
-      "role": "Named, not supported",
-      "relation": "Named as Sharon’s sister; not supported as a full sister",
-      "siblingOf": [
-        "sharon-branscomb"
-      ],
-      "story": "Named by Jordon. Kate Mayo’s history lists only two children for Everett and Elsie, Sharon and Ernest. Ernie’s blog speaks of one sister. She is not a documented full sister. She could be a half-sister, a cousin, or a married or nickname form of another name.",
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "Great-aunt",
+      "relation": "Charlie’s sister; Brent and Bart’s aunt",
+      "story": "Charlie’s sister, and an aunt of Brent and Bart.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "fanName": "Joleen"
     },
     {
       "id": "everett-branscomb",
@@ -1929,6 +1972,538 @@
         "sorted-manuel"
       ],
       "inTree": true
+    },
+    {
+      "id": "rueben-paris-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "Draft card, 16 Oct 1940, Le Roy, Illinois: born 1 Jan 1917 in Pinckneyville. No street address is kept here.",
+        "Army enlistment at East St. Louis, 25 Apr 1942. A Social Security-derived entry says he entered 2 May 1942 and was released 27 Jan 1946. Branch Ordnance, grade Technician 5th Grade, married, two years of high school.",
+        "Civilian occupation code 753 means semiskilled linemen and servicemen for telegraph, telephone, and power. That matches the telephone-company job in 1950.",
+        "The 1920 census of Swanwick lists Ruben P, age 2, son of Thomas S and Alice H. The 1930 census of Pinckneyville lists Joe P, age 11, in the same family.",
+        "No obituary text was found. A Sonoma County obituary would be the record most likely to name Charlie."
+      ],
+      "sources": [
+        "fs-1940-leroy",
+        "fs-1950-rueben",
+        "fs-cadeath-rueben",
+        "fs-draft-rueben",
+        "fs-enlist-rueben",
+        "fs-fg-rueben",
+        "fg-rueben",
+        "sbn-aileen",
+        "sbn-rueben",
+        "nara-occ-753",
+        "fs-1920-swanwick",
+        "fs-1930-pinckneyville"
+      ],
+      "textCitations": [],
+      "name": "Rueben Paris “Joe” Rushing",
+      "shortName": "Rueben Paris Rushing",
+      "fanName": "Rueben P.",
+      "aka": [
+        "Ruben Paris Rushing",
+        "Joe Rushing",
+        "Ruben P. Rushing",
+        "Joe P. Rushing"
+      ],
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "Great-grandfather",
+      "relation": "Charlie’s probable father",
+      "notable": "WWII Army, Ordnance",
+      "birth": {
+        "date": "1 Jan 1917 or 1 Jan 1919",
+        "place": "Pinckneyville, Perry County, Illinois",
+        "note": "The birth year is unresolved. The 16 Oct 1940 draft card, the enlistment record, and the censuses give 1 Jan 1917. The California Death Index and Find a Grave give 1 Jan 1919."
+      },
+      "death": {
+        "date": "22 Jan 1990",
+        "place": "Sonoma County, California",
+        "note": "Buried at Mueller Hill Cemetery, Pinckneyville, Illinois. The veteran marker uses the nickname Joe. Mother’s maiden name Craig."
+      },
+      "story": "Probably Charlie’s father, and Aileen (Wood) Rushing’s husband. The link is likely and strong, not confirmed. In 1940 he, Aileen, and a child Charles T Rushing were in Le Roy, McLean County, Illinois. On 10 Apr 1950 he was in Cerro Gordo Township, Piatt County, Illinois, age 31, a manager at a telephone company, with Aileen, a son Thomas, and a daughter Joleen. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
+    },
+    {
+      "id": "aileen-wood-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "NUMIDENT names her parents as Charlie A. Wood and Eva B. Jones, and her birthplace as Tuscola, Illinois.",
+        "The 1920 census of Tuscola Township lists Aileen Wood, age 5, with her father Charles and her mother Blanche E, and a brother Charles."
+      ],
+      "sources": [
+        "fs-ssdi-aileen",
+        "fs-numident-aileen",
+        "fs-fg-aileen",
+        "fg-aileen",
+        "fs-1940-aileen",
+        "fs-1950-aileen",
+        "fs-1920-tuscola",
+        "sbn-aileen"
+      ],
+      "textCitations": [],
+      "name": "Aileen W. (Wood) Rushing",
+      "shortName": "Aileen (Wood) Rushing",
+      "fanName": "Aileen W.",
+      "aka": [
+        "Aileen Wood",
+        "Aileen W. Rushing"
+      ],
+      "line": "wood",
+      "confidence": "likely",
+      "role": "Great-grandmother",
+      "relation": "Charlie’s probable mother",
+      "birth": {
+        "date": "16 Jul 1914",
+        "place": "Tuscola, Douglas County, Illinois"
+      },
+      "death": {
+        "date": "6 Nov 1998",
+        "place": "Sacramento, California",
+        "note": "A Find a Grave index entry places her at Tuscola Township Cemetery."
+      },
+      "story": "Probably Charlie’s mother. A Social Security-derived record names her parents as Charlie A. Wood and Eva B. Jones. In 1940 she is in Le Roy with Rueben and the child Charles T. In 1950 she is 34, in Piatt County, with Rueben, Thomas, and their daughter Joleen. The link from this household to the Stockton Charlie is likely, not confirmed. No obituary text was found."
+    },
+    {
+      "id": "thomas-sylvester-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "The 1920 census says his father was born in Illinois and his mother in Missouri. The 1900 census and Find a Grave both say his mother Mollie was born in Illinois, so the 1920 birthplace is the outlier.",
+        "The 1900 census confirms him in the household of his widowed mother, Mollie (Brooks) Rushing, born in Illinois. Find a Grave names his father as J.T. Rushing. That father link is likely."
+      ],
+      "sources": [
+        "fs-1920-swanwick",
+        "fs-1930-pinckneyville",
+        "fs-1900-mollie",
+        "fg-thomas",
+        "fg-rueben",
+        "ancestry-thomas-search"
+      ],
+      "textCitations": [
+        "Find a Grave memorial 38651925"
+      ],
+      "name": "Thomas Sylvester Rushing",
+      "shortName": "Thomas Sylvester Rushing",
+      "fanName": "Thomas S.",
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "2nd great-grandfather",
+      "relation": "Rueben’s father",
+      "birth": {
+        "date": "28 Mar 1881"
+      },
+      "death": {
+        "date": "26 Apr 1959",
+        "place": "Pinckneyville, Perry County, Illinois",
+        "note": "Buried at Mueller Hill Cemetery, Pinckneyville."
+      },
+      "story": "Rueben’s father, confirmed. The 1920 census of Swanwick, Perry County, lists Ruben P Rushing, age 2, in the household of Thomas S and Alice H, with siblings Thomas A, John A, Edward L, Nellie E, and Bessie A. The 1930 census of Pinckneyville lists Joe P, age 11, in the same family. Find a Grave names Ruben Paris “Joe” as a child of Thomas and Alice. Those siblings are named only on this card. No death dates were found for them, so they are not drawn separately."
+    },
+    {
+      "id": "alice-craig-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fs-1920-swanwick",
+        "fs-1930-pinckneyville",
+        "fs-cadeath-rueben",
+        "fg-alice"
+      ],
+      "textCitations": [],
+      "name": "Alice Hamilton (Craig) Rushing",
+      "shortName": "Alice (Craig) Rushing",
+      "fanName": "Alice H.",
+      "aka": [
+        "Alice Hamilton Craig"
+      ],
+      "line": "craig",
+      "confidence": "confirmed",
+      "role": "2nd great-grandmother",
+      "relation": "Rueben’s mother",
+      "birth": {
+        "date": "3 Apr 1884"
+      },
+      "death": {
+        "date": "19 Apr 1947",
+        "place": "Du Quoin, Illinois",
+        "note": "Buried at Mueller Hill Cemetery, Pinckneyville. The California Death Index gives Rueben’s mother’s maiden name as Craig."
+      },
+      "story": "Rueben’s mother, confirmed by the 1920 and 1930 censuses, the maiden-name match, and the Find a Grave memorial. The memorial names her parents as Alexander Craig and Ellen Jane “Nellie” (McCrary) Craig. That further link was not checked and is only possible."
+    },
+    {
+      "id": "jt-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "Other children in Mollie’s 1900 household, not drawn: Joseph A, Martha J, Sidney A, Enoch R, Walter S, Lena M, and Reuben E. No death dates were found for them.",
+        "Other children in John and Mary’s censuses, not drawn: Enoch, Robert, and Sarah Ann. Sarah Ann married John Henry Miller in 1883."
+      ],
+      "sources": [
+        "fg-jt",
+        "fg-thomas",
+        "fs-1900-mollie",
+        "fs-1860-john",
+        "fs-1870-john",
+        "fs-sarah-marriage"
+      ],
+      "textCitations": [],
+      "name": "Joel Thomas “J.T.” Rushing",
+      "shortName": "J.T. Rushing",
+      "fanName": "J.T.",
+      "aka": [
+        "Joseph Thomas Rushing",
+        "Joel/Joseph Thomas Rushing"
+      ],
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Thomas Sylvester’s probable father",
+      "birth": {
+        "date": "12 Oct 1858",
+        "place": "Perry County, Illinois"
+      },
+      "death": {
+        "date": "4 Nov 1897",
+        "place": "Perry County, Illinois",
+        "note": "Buried at Swanwick Bethel Cemetery."
+      },
+      "story": "Probably Thomas Sylvester’s father, and Mollie’s husband. The 1900 census confirms Thomas in Mollie’s household. J.T. had already died, so Find a Grave is what names him as the father. That father link is likely. The 1860 census lists a Joel, age 1, in the home of John W. and Mary Rushing, and the 1870 census lists a Thomas, age 11, in the same home. Joel, born about 1859, fits a birth on 12 Oct 1858, and Thomas fits Joel Thomas going by his middle name. His sister Sarah Ann’s 1883 marriage names her parents as John W. Rushing and Mary Murphy."
+    },
+    {
+      "id": "mary-brooks-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "The other children in the 1900 household were Joseph A, Martha J, Sidney A, Enoch R, Walter S, Lena M, and Reuben E. They are named only here."
+      ],
+      "sources": [
+        "fg-mollie",
+        "fs-1900-mollie",
+        "fs-1920-swanwick"
+      ],
+      "textCitations": [],
+      "name": "Mary E. “Mollie” (Brooks) Rushing",
+      "shortName": "Mary E. (Brooks) Rushing",
+      "fanName": "Mollie",
+      "aka": [
+        "Mollie Brooks",
+        "Mary E. Ragland"
+      ],
+      "line": "brooks",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Thomas Sylvester’s probable mother",
+      "birth": {
+        "date": "Dec 1861 or 24 Dec 1862",
+        "place": "Illinois",
+        "note": "The 1900 census says December 1861. Find a Grave says 24 Dec 1862. Both say Illinois. The 1920 census said Thomas’s mother was born in Missouri. That entry is the outlier."
+      },
+      "death": {
+        "date": "8 Aug 1938",
+        "note": "Later Ragland. Buried at Swanwick Bethel Cemetery."
+      },
+      "story": "Thomas Sylvester’s mother, later Ragland. The 1900 census of Swanwick precinct lists Mollie Rushing, head, age 39, born December 1861 in Illinois, widowed, with eight children born and eight living. Thomas S, 19, born March 1881, is in that household, which matches his Find a Grave birth. That mother-and-son link is confirmed. J.T. as her husband, and as Thomas’s father, is likely. Her own parents were born in Tennessee. Find a Grave names them only as possibly Marshall Brooks and Nancy (Quillman) Brooks, so they are not drawn."
+    },
+    {
+      "id": "alexander-craig",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-alice"
+      ],
+      "textCitations": [],
+      "name": "Alexander Craig",
+      "shortName": "Alexander Craig",
+      "fanName": "Alexander",
+      "line": "craig",
+      "confidence": "possible",
+      "role": "3rd great-grandfather",
+      "relation": "Alice’s possible father",
+      "story": "Named on Alice’s Find a Grave memorial as her father. Dates were not checked, so none are given."
+    },
+    {
+      "id": "ellen-mccrary-craig",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-alice"
+      ],
+      "textCitations": [],
+      "name": "Ellen Jane “Nellie” (McCrary) Craig",
+      "shortName": "Ellen Jane (McCrary) Craig",
+      "fanName": "Ellen Jane",
+      "aka": [
+        "Nellie McCrary"
+      ],
+      "line": "mccrary",
+      "confidence": "possible",
+      "role": "3rd great-grandmother",
+      "relation": "Alice’s possible mother",
+      "story": "Named on Alice’s Find a Grave memorial as her mother. Dates were not checked, so none are given."
+    },
+    {
+      "id": "john-w-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "The 1860 household is in township 4 south, range 4 west, Perry County. Joel, about age 1, fits J.T., born 12 Oct 1858.",
+        "The memorial gives a marriage to Mary C. Murphy on 18 Jan 1844. That date is on the memorial, not a marriage record found here. Their daughter Sarah Ann’s 1883 marriage names the parents as John W. Rushing and Mary Murphy."
+      ],
+      "sources": [
+        "fs-1860-john",
+        "fs-1870-john",
+        "fs-1880-john",
+        "fs-sarah-marriage",
+        "fs-fg-john",
+        "fg-john",
+        "grand-cote-1883",
+        "fs-cw-john",
+        "ilgen-65th"
+      ],
+      "textCitations": [],
+      "name": "Pvt. John W. Rushing",
+      "shortName": "John W. Rushing",
+      "fanName": "John W.",
+      "aka": [
+        "John W. Rushing"
+      ],
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "4th great-grandfather",
+      "relation": "J.T.’s probable father",
+      "notable": "Grand Cote Baptist Church",
+      "birth": {
+        "date": "4 Aug 1824",
+        "place": "Bedford County, Tennessee",
+        "note": "The 1880 census says he was born in Tennessee, his father in South Carolina, and his mother in Tennessee. Find a Grave names his parents as Joel Rushing and Susanna (Haile). That generation was not checked, so they are not drawn."
+      },
+      "death": {
+        "date": "15 Nov 1895",
+        "place": "Jackson County, Illinois",
+        "note": "Buried at Swanwick Bethel Cemetery. He was a farmer at Grand Cote."
+      },
+      "story": "Probably J.T.’s father. The 1860 census of Perry County lists John W, 36, born in Tennessee, with Mary, Enoch, and Joel, age 1. The 1870 census lists John, Mary, Robert, Thomas, age 11, and Sarah. The 1880 census of Grand Cote lists John W, farmer, 56, with Mary and Sarah A. An 1883 county history says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing. Find a Grave calls him Pvt. and says he served in Company E of the 65th Illinois Infantry. That service is only a lead. A different John W. Rushing, who died in 1884 at Rock Island, is not this man."
+    },
+    {
+      "id": "mary-murphy-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fs-1860-john",
+        "fs-1870-john",
+        "fs-1880-john",
+        "fs-sarah-marriage",
+        "fg-john"
+      ],
+      "textCitations": [],
+      "name": "Mary Caroline (Murphy) Rushing",
+      "shortName": "Mary Caroline (Murphy) Rushing",
+      "fanName": "Mary C.",
+      "aka": [
+        "Mary C. Murphy",
+        "Mary Caroline Murphy"
+      ],
+      "line": "murphy",
+      "confidence": "likely",
+      "role": "4th great-grandmother",
+      "relation": "J.T.’s probable mother",
+      "birth": {
+        "date": "1827",
+        "place": "Illinois"
+      },
+      "death": {
+        "date": "1906"
+      },
+      "story": "Probably J.T.’s mother. The 1860, 1870, and 1880 censuses list her with John W. Rushing. The 1883 marriage of their daughter Sarah Ann to John Henry Miller names her parents as John W. Rushing and Mary Murphy, which supports Murphy as the maiden name."
+    },
+    {
+      "id": "charles-andrew-wood",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "The Douglas County birth index lists Charles Andrew Wood, born 18 Sep 1885 in Tuscola, father Charles Wood, mother Dora Berry."
+      ],
+      "sources": [
+        "fs-1920-tuscola",
+        "fs-marry-wood",
+        "fs-marry-eva",
+        "fg-charles-wood",
+        "douglas-births",
+        "fs-numident-aileen"
+      ],
+      "textCitations": [],
+      "name": "Charles Andrew “Charlie” Wood",
+      "shortName": "Charles Andrew Wood",
+      "fanName": "Charles A.",
+      "aka": [
+        "Charlie A. Wood",
+        "Charles Wood"
+      ],
+      "line": "wood",
+      "confidence": "likely",
+      "role": "2nd great-grandfather",
+      "relation": "Aileen’s probable father",
+      "birth": {
+        "date": "18 Sep 1885",
+        "place": "Tuscola, Douglas County, Illinois"
+      },
+      "death": {
+        "date": "6 Feb 1955",
+        "place": "Tuscola, Douglas County, Illinois"
+      },
+      "story": "Probably Aileen’s father. The 1920 census of Tuscola Township lists him with Blanche E and their children Aileen and Charles. He and Eva Blanche Jones married in November 1911 in Douglas County. After Eva died, Find a Grave says he married Dovie Blanch Birch in 1925. Aileen had two half-siblings, Erma “Jean” and James Samuel. Their dates were not found, so they are named here only and are not drawn."
+    },
+    {
+      "id": "eva-jones-wood",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-eva",
+        "fs-numident-eva",
+        "fs-illinois-eva",
+        "fs-marry-eva",
+        "fs-1920-tuscola"
+      ],
+      "textCitations": [],
+      "name": "Eva Blanche (Jones) Wood",
+      "shortName": "Eva Blanche (Jones) Wood",
+      "fanName": "Eva Blanche",
+      "aka": [
+        "Blanche E. Wood",
+        "Eva Blanch Jones"
+      ],
+      "line": "jones",
+      "confidence": "likely",
+      "role": "2nd great-grandmother",
+      "relation": "Aileen’s probable mother",
+      "birth": {
+        "date": "30 May 1890",
+        "place": "Greenville, Bond County, Illinois"
+      },
+      "death": {
+        "date": "3 May 1924",
+        "place": "Mattoon, Coles County, Illinois",
+        "note": "She was 33. Find a Grave cites the Illinois Deaths index."
+      },
+      "story": "Probably Aileen’s mother. Her Social Security-derived record lists her spouse as Charlie A. Wood and a child, Aileen Wood Rushing. Find a Grave lists her mother as Nancy Ellen (Vaughn) Jones, and Nancy’s memorial names Anson L. (Lucius) Jones as her husband. Siblings listed there are Ruth Faye, Owen Hugh, Arkell R, and Gladys. They are not drawn."
+    },
+    {
+      "id": "charles-wood-sr",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "douglas-births",
+        "fg-charles-wood"
+      ],
+      "textCitations": [],
+      "name": "Charles Andrew Wood Sr.",
+      "shortName": "Charles Andrew Wood Sr.",
+      "fanName": "Charles Wood",
+      "line": "wood",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Charles Andrew Wood’s probable father",
+      "birth": {
+        "date": "1857"
+      },
+      "death": {
+        "date": "1903"
+      },
+      "story": "The Douglas County birth index and Find a Grave name him, with Dora Berry, as the parents of Charles Andrew Wood, born 18 Sep 1885 in Tuscola."
+    },
+    {
+      "id": "dora-berry-wood",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "douglas-births",
+        "fg-charles-wood"
+      ],
+      "textCitations": [],
+      "name": "Dora M. (Berry) Wood",
+      "shortName": "Dora (Berry) Wood",
+      "fanName": "Dora M.",
+      "aka": [
+        "Dora Berry"
+      ],
+      "line": "berry",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Charles Andrew Wood’s probable mother",
+      "birth": {
+        "date": "1855"
+      },
+      "death": {
+        "date": "1922"
+      },
+      "story": "Named with Charles Wood as the mother of Charles Andrew Wood in the Douglas County birth index and on Find a Grave."
+    },
+    {
+      "id": "anson-jones",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-nancy",
+        "fg-eva"
+      ],
+      "textCitations": [],
+      "name": "Anson L. (Lucius) Jones",
+      "shortName": "Anson L. Jones",
+      "fanName": "Anson L.",
+      "aka": [
+        "Anson Lucius Jones"
+      ],
+      "line": "jones",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Eva’s probable father",
+      "birth": {
+        "date": "about 1860"
+      },
+      "death": {
+        "date": "1933"
+      },
+      "story": "Nancy Ellen Jones’s Find a Grave memorial transcribes her Illinois death-index entry and names her husband as Anson L. (Lucius) Jones."
+    },
+    {
+      "id": "nancy-vaughn-jones",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-nancy",
+        "fg-eva"
+      ],
+      "textCitations": [],
+      "name": "Nancy Ellen (Vaughn) Jones",
+      "shortName": "Nancy Ellen (Vaughn) Jones",
+      "fanName": "Nancy Ellen",
+      "aka": [
+        "Nancy Ellen Vaughn"
+      ],
+      "line": "vaughn",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Eva’s probable mother",
+      "birth": {
+        "date": "1860"
+      },
+      "death": {
+        "date": "1932",
+        "place": "Bond County, Illinois"
+      },
+      "story": "Find a Grave for Eva lists Nancy Ellen (Vaughn) Jones as Eva’s mother. Nancy’s memorial transcribes the Illinois death index and names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Those parents were not checked further and are not drawn."
     }
   ],
   "unions": [
@@ -2426,24 +3001,172 @@
       ],
       "confidence": "lead",
       "note": "Lead only. A naming pattern, not a documented parent link. Jesus remains confirmed as named from the obituaries and the El Paso birth entries of his children."
+    },
+    {
+      "id": "u-rueben-aileen",
+      "partners": [
+        "rueben-paris-rushing",
+        "aileen-wood-rushing"
+      ],
+      "children": [
+        {
+          "id": "charlie-thomas-rushing",
+          "confidence": "likely"
+        },
+        {
+          "id": "joleen-rushing",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely, and strong, not confirmed. The 1940 census in Le Roy and the 1950 census in Piatt County place Charles T / Thomas and a daughter, Joleen, with Rueben and Aileen. Jordon confirms Joleen is a Rushing. Both parents died in Northern California. No record yet names the Stockton Charlie as their son. Find a Grave’s 1938 marriage date is a user entry, not a marriage record."
+    },
+    {
+      "id": "u-thomas-alice",
+      "partners": [
+        "thomas-sylvester-rushing",
+        "alice-craig-rushing"
+      ],
+      "children": [
+        {
+          "id": "rueben-paris-rushing",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Confirmed. Two censuses, Rueben’s mother’s maiden name Craig, and the Find a Grave memorial agree."
+    },
+    {
+      "id": "u-jt-mary",
+      "partners": [
+        "jt-rushing",
+        "mary-brooks-rushing"
+      ],
+      "children": [
+        {
+          "id": "thomas-sylvester-rushing",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely for J.T. as the father. The 1900 census confirms Thomas in the household of his widowed mother, Mollie, born in Illinois. The 1920 census said his mother was born in Missouri. That entry is the outlier."
+    },
+    {
+      "id": "u-alexander-ellen",
+      "partners": [
+        "alexander-craig",
+        "ellen-mccrary-craig"
+      ],
+      "children": [
+        {
+          "id": "alice-craig-rushing",
+          "confidence": "possible"
+        }
+      ],
+      "confidence": "possible",
+      "note": "Possible. Named on Alice’s memorial. Dates were not checked."
+    },
+    {
+      "id": "u-john-mary",
+      "partners": [
+        "john-w-rushing",
+        "mary-murphy-rushing"
+      ],
+      "children": [
+        {
+          "id": "jt-rushing",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. The 1860 census lists Joel, age 1, and the 1870 census lists Thomas, age 11, in the home of John and Mary. Sarah Ann’s 1883 marriage names the parents as John W. Rushing and Mary Murphy. The Civil War roster is a separate lead and does not prove this parent link."
+    },
+    {
+      "id": "u-charles-eva",
+      "partners": [
+        "charles-andrew-wood",
+        "eva-jones-wood"
+      ],
+      "children": [
+        {
+          "id": "aileen-wood-rushing",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. The 1920 census, the November 1911 Douglas County marriage, and Eva’s NUMIDENT entry, which names the child Aileen Wood Rushing, agree.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "November 1911, Douglas County, Illinois. Separate index entries for the groom and the bride."
+        }
+      ]
+    },
+    {
+      "id": "u-charles-dora",
+      "partners": [
+        "charles-wood-sr",
+        "dora-berry-wood"
+      ],
+      "children": [
+        {
+          "id": "charles-andrew-wood",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. The Douglas County birth index and Find a Grave name Charles Wood and Dora Berry as the parents of Charles Andrew Wood."
+    },
+    {
+      "id": "u-anson-nancy",
+      "partners": [
+        "anson-jones",
+        "nancy-vaughn-jones"
+      ],
+      "children": [
+        {
+          "id": "eva-jones-wood",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. Nancy’s memorial transcribes the Illinois death index and names Anson L. (Lucius) Jones as her husband. Eva’s memorial names Nancy as her mother."
     }
   ],
   "story": [
     "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Germany, managed the Rancho Primero ranch, and ran a service station.",
-    "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California."
+    "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California.",
+    "Jordon’s grandfather Charlie’s family were probably Illinois people. Rueben Rushing, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen Wood came from Tuscola. His Rushing ancestors lived in Perry County for at least three generations before him, and one of them, John W. Rushing, was born in Tennessee in 1824. They lived in Le Roy in 1940 and in Piatt County in 1950, and both ended up in Northern California."
   ],
   "questions": [
-    "Does the family know where Grandpa Charlie was born, or who his parents were? The Houston lead (Raymond and Leola) and the Louisiana lead (Adger and Minnie) are both ruled out.",
+    "Do the names Rueben and Aileen Rushing, Le Roy or Piatt County, Illinois, Pinckneyville, or Tuscola ring a bell? Did Grandpa Charlie ever say he grew up in Illinois, or mention a sister Joleen?",
     "Does anyone know who Dolores is? A 1971 San Francisco marriage record lists a Charlie T Rushing, born 1939, marrying Dolores R. Erasmy.",
     "Does anyone know who Jeannette Caldwell is? She is the only relative on the Stockton people-search listing for Tom Charlie Rushing, and she could be a daughter from a later marriage. Do Brent or Bart have Charlie’s obituary?",
-    "Who is Joleen? Ernie’s blog and the 1974 book list only Sharon and Ernie as Everett and Elsie’s children. Is she a half-sister, a cousin, or a different name?",
+    "Joleen is Charlie’s sister, which makes her Brent’s aunt. Could Brent or Bart say how the family knows her, and whether she can say what Rueben did in the war, including whether he ever took photographs?",
     "Which grandfather did Brent mean when he said one was a photographer in a war? Which war, and was it Everett Branscomb, Bill Rathjens, Charlie’s father, or someone on Renee’s side?",
     "Who told the family about the Dalton brothers, and which side of the family did they say the link came from?"
   ],
   "gaps": [
     {
-      "title": "Charlie’s parents and birthplace",
-      "text": "Both known leads are ruled out. No NUMIDENT entry exists (he died in 2008), and no 1940 census match or obituary was found. A signed-in search of the 1940 and 1950 censuses for a Charles or Thomas Rushing born in 1939 is the next step."
+      "title": "Charlie’s link to Rueben and Aileen",
+      "text": "The match is likely, and strong, not proven. A record naming Charlie Thomas Rushing of Stockton as their son, such as his obituary, an Illinois birth record, or a Social Security application, would prove it."
+    },
+    {
+      "title": "Obituaries for Rueben and Aileen",
+      "text": "No obituary text was found for Rueben, who died in 1990 in Sonoma County, or for Aileen, who died in 1998 in Sacramento. Those newspapers are not free online. An obituary would be likely to name Charlie, Joleen, and their parents."
+    },
+    {
+      "title": "Rueben’s Army unit",
+      "text": "Only the enlistment record is online: Ordnance, Technician 5th Grade. His unit, discharge papers, and any photography work would need a NARA request or a signed-in FamilySearch search. Many personnel files from that era were lost in the 1973 fire at the St. Louis records center."
+    },
+    {
+      "title": "Earlier Rushing and Wood generations",
+      "text": "J.T. as the son of John W. Rushing and Mary Murphy is likely, from the 1860 and 1870 censuses and the 1883 marriage of his sister Sarah. Service in Company E of the 65th Illinois Infantry is a lead only. Find a Grave names John W.’s parents as Joel Rushing and Susanna (Haile). That generation was not checked. Alexander Craig and Ellen Jane McCrary are possible, and their dates were not checked. The Wood, Berry, Jones, and Vaughn generations stop where the birth index and the memorials stop."
+    },
+    {
+      "title": "Not found",
+      "text": "The Rueben and Aileen marriage record, and Charlie’s Illinois birth record, were not found. Find a Grave’s 1938 marriage date is a user entry."
     },
     {
       "title": "Charlie’s obituary",
@@ -2452,10 +3175,6 @@
     {
       "title": "Charlie and Sharon’s marriage record",
       "text": "Their divorce is documented, but no marriage record was found. It was probably before 1960 or outside California. Mayo in 1974 calls Sharon “Mrs. Thomas Rushing”, so they were married by then."
-    },
-    {
-      "title": "Joleen",
-      "text": "Not found in any index, and not listed as a sibling in the 1974 book or on Ernie’s blog. The family is the one who can say who she is."
     },
     {
       "title": "A 1986 obituary naming “Elsie Branscomb, Garberville” as a sister",
@@ -3114,6 +3833,408 @@
       "site": "Oklahoma Historical Society",
       "title": "Dalton family, Encyclopedia of Oklahoma History and Culture",
       "url": "https://www.okhistory.org/publications/enc/entry?entry=DA006"
+    },
+    {
+      "id": "fs-1940-leroy",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1940 census, Le Roy, McLean County, Illinois: Rueben, Aileen, and child Charles T Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KWRX-MJ7"
+    },
+    {
+      "id": "fs-1940-aileen",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "1940 census, Le Roy, Illinois: Aileen Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KWRX-MJW"
+    },
+    {
+      "id": "fs-1950-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1950 census, Piatt County, Illinois: Rueben Rushing, 31, telephone-company manager",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6X1J-9YJZ"
+    },
+    {
+      "id": "fs-1950-aileen",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "1950 census: Aileen Rushing, 34",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6X1J-9YJ8"
+    },
+    {
+      "id": "fs-1950-thomas",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1950 census: Thomas Rushing, 10, born Illinois",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6X1J-9YJH"
+    },
+    {
+      "id": "fs-cadeath-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Rueben Paris Rushing, died 22 Jan 1990, Sonoma; mother Craig",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VGY3-YNP"
+    },
+    {
+      "id": "fs-fg-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Find a Grave index: Rueben Rushing, Mueller Hill Cemetery, Pinckneyville, Illinois",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVGK-FZGX"
+    },
+    {
+      "id": "fs-draft-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "WWII draft card, 16 Oct 1940, Le Roy, Illinois: Rueben Rushing, born 1 Jan 1917, Pinckneyville",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QPZZ-VWV2"
+    },
+    {
+      "id": "fs-enlist-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "WWII Army enlistment, 25 Apr 1942, East St. Louis: Rueben Rushing, Ordnance",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K8G4-2V1"
+    },
+    {
+      "id": "fs-ssdi-aileen",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "Social Security Death Index: Aileen W. Rushing, 16 Jul 1914 – 6 Nov 1998, Sacramento",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:J18L-9PG"
+    },
+    {
+      "id": "fs-numident-aileen",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "NUMIDENT: Aileen W. Rushing, born Tuscola, Illinois; parents Charlie A. Wood and Eva B. Jones",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KQQ-HZGP"
+    },
+    {
+      "id": "fs-fg-aileen",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "Find a Grave index: Aileen Rushing, Tuscola Township Cemetery",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVLF-TH2H"
+    },
+    {
+      "id": "sbn-aileen",
+      "lines": [
+        "wood",
+        "rushing"
+      ],
+      "site": "SortedByName",
+      "title": "Aileen W. Rushing (Wood), born 16 Jul 1914, Tuscola; parents Charlie A. Wood and Eva B. Jones",
+      "url": "https://sortedbyname.com/letter_r/rushing/index_3.html"
+    },
+    {
+      "id": "sbn-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "SortedByName",
+      "title": "Rueben P. Rushing: Army 2 May 1942 – 27 Jan 1946; Ordnance, Technician 5th Grade, occupation code 753",
+      "url": "https://sortedbyname.com/letter_r/rushing/index_254.html"
+    },
+    {
+      "id": "nara-occ-753",
+      "lines": [
+        "rushing"
+      ],
+      "site": "National Archives",
+      "title": "World War II Army Enlistment Records: civilian occupation code 753, telephone linemen and servicemen",
+      "url": "https://aad.archives.gov/aad/popup-codelist.jsp?c_id=24986&cl_id=3323&dt=893"
+    },
+    {
+      "id": "ancestry-thomas-search",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Ancestry",
+      "title": "Thomas Rushing family-tree search (Thomas Sylvester Rushing and Alice Hamilton Craig). A search page, not a specific record. Lead only.",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=thomas&lastName=rushing"
+    },
+    {
+      "id": "fg-rueben",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Ruben Paris “Joe” Rushing, parents Thomas and Alice. The 1938 marriage date on the memorial is a user entry.",
+      "url": "https://www.findagrave.com/memorial/123010535/ruben-paris-rushing"
+    },
+    {
+      "id": "fg-thomas",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Thomas Sylvester Rushing (1881–1959), parents J.T. Rushing and Mary (Brooks)",
+      "url": "https://www.findagrave.com/memorial/38651925/thomas-sylvester-rushing"
+    },
+    {
+      "id": "fg-alice",
+      "lines": [
+        "craig"
+      ],
+      "site": "Find a Grave",
+      "title": "Alice Hamilton (Craig) Rushing (1884–1947), daughter of Alexander Craig and Ellen Jane (McCrary)",
+      "url": "https://www.findagrave.com/memorial/38651939/alice-hamilton-rushing"
+    },
+    {
+      "id": "fg-jt",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Joel/Joseph Thomas “J.T.” Rushing (1858–1897). The biography names John W. Rushing and Mary (Murphy); that generation was not checked.",
+      "url": "https://www.findagrave.com/memorial/37635076/joeljoseph_thomas-rushing"
+    },
+    {
+      "id": "fg-mollie",
+      "lines": [
+        "brooks"
+      ],
+      "site": "Find a Grave",
+      "title": "Mary E. “Mollie” (Brooks) Ragland (1862–1938)",
+      "url": "https://www.findagrave.com/memorial/37634464/mary_e-ragland"
+    },
+    {
+      "id": "fg-aileen",
+      "lines": [
+        "wood"
+      ],
+      "site": "Find a Grave",
+      "title": "Aileen Wood Rushing (1914–1998), daughter of Charlie A. Wood and Eva (Jones) Wood",
+      "url": "https://www.findagrave.com/memorial/99549138/aileen-rushing"
+    },
+    {
+      "id": "fg-charles-wood",
+      "lines": [
+        "wood"
+      ],
+      "site": "Find a Grave",
+      "title": "Charles Andrew “Charlie” Wood (1885–1955), parents Charles and Dora (Berry)",
+      "url": "https://www.findagrave.com/memorial/99548733/charles_andrew-wood"
+    },
+    {
+      "id": "fg-eva",
+      "lines": [
+        "jones"
+      ],
+      "site": "Find a Grave",
+      "title": "Eva Blanch (Jones) Wood (1890–1924), died in Mattoon",
+      "url": "https://www.findagrave.com/memorial/99548854/eva_blanch-wood"
+    },
+    {
+      "id": "fg-nancy",
+      "lines": [
+        "vaughn",
+        "jones"
+      ],
+      "site": "Find a Grave",
+      "title": "Nancy Ellen (Vaughn) Jones (1860–1932), with the Illinois death-index transcription naming her husband Anson L. Jones",
+      "url": "https://www.findagrave.com/memorial/276058479/nancy_ellen-jones"
+    },
+    {
+      "id": "douglas-births",
+      "lines": [
+        "wood",
+        "berry"
+      ],
+      "site": "Douglas County ILGenWeb",
+      "title": "Douglas County birth index, W: Charles Andrew Wood, born 18 Sep 1885, Tuscola, father Charles, mother Dora Berry",
+      "url": "https://douglas.illinoisgenweb.org/births/birthsw.htm"
+    },
+    {
+      "id": "fs-1920-swanwick",
+      "lines": [
+        "rushing",
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "1920 census, Swanwick, Perry County, Illinois: Ruben P Rushing, age 2, in the household of Thomas S and Alice H",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MJC4-QXP"
+    },
+    {
+      "id": "fs-1930-pinckneyville",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1930 census, Pinckneyville: Thomas S, Alice H, and Joe P",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XS15-VHW"
+    },
+    {
+      "id": "fs-1920-tuscola",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "1920 census, Tuscola Township, Douglas County: Aileen Wood, age 5, with Charles and Blanche E",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MJSX-SFL"
+    },
+    {
+      "id": "fs-marry-wood",
+      "lines": [
+        "wood"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage, November 1911, Douglas County: Charles A. Wood",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-F59F"
+    },
+    {
+      "id": "fs-marry-eva",
+      "lines": [
+        "jones"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage, November 1911, Douglas County: Eva Blanche Jones",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-F59P"
+    },
+    {
+      "id": "fs-numident-eva",
+      "lines": [
+        "jones"
+      ],
+      "site": "FamilySearch",
+      "title": "NUMIDENT: Eva B. Jones, spouse Charlie A. Wood, child Aileen Wood Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KQQ-HZGY"
+    },
+    {
+      "id": "fs-illinois-eva",
+      "lines": [
+        "jones"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois Deaths 1916–1948: Eva Blanche Wood, wife of Charles A. Wood",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NQV2-57L"
+    },
+    {
+      "id": "fs-1900-mollie",
+      "lines": [
+        "brooks",
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1900 census, Swanwick precinct, Perry County, Illinois: Mollie Rushing, head, widowed, with Thomas S, 19, and seven other children",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSHS-N6D"
+    },
+    {
+      "id": "fs-1860-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1860 census, Perry County: John W Rushing, 36, born Tennessee, Mary, 33, Enoch, 8, and Joel, 1",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXH8-SGW"
+    },
+    {
+      "id": "fs-1870-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1870 census, Perry County: John, 47, born Tennessee, Mary, 43, Robert, 18, Thomas, 11, and Sarah, 5",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M6H5-5PJ"
+    },
+    {
+      "id": "fs-1880-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1880 census, Grand Cote precinct, Perry County: John W, 56, born Tennessee, father born South Carolina, mother born Tennessee, with Mary and Sarah A",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXKQ-YGM"
+    },
+    {
+      "id": "fs-sarah-marriage",
+      "lines": [
+        "rushing",
+        "murphy"
+      ],
+      "site": "FamilySearch",
+      "title": "1883 marriage of Sarah Ann Rushing and John Henry Miller, naming her parents John W. Rushing and Mary Murphy",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-DP8M"
+    },
+    {
+      "id": "fs-fg-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Find a Grave index: Pvt. John W. Rushing, 4 Aug 1824 – 15 Nov 1895, Swanwick Bethel Cemetery",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVGZ-JT5J"
+    },
+    {
+      "id": "fs-cw-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Civil War, possible match only: John Rushing, private, Company E, 65th Illinois Infantry. No residence or middle initial.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FSY7-S43"
+    },
+    {
+      "id": "fg-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Pvt. John W. Rushing (1824–1895), Bedford County, Tennessee. The memorial text says Company E, 65th Illinois Infantry. That service is a lead only.",
+      "url": "https://www.findagrave.com/memorial/117933417/john-w-rushing"
+    },
+    {
+      "id": "ilgen-65th",
+      "lines": [
+        "rushing"
+      ],
+      "site": "IllinoisGenWeb",
+      "title": "Roster of Company E, 65th (Consolidated) Illinois Infantry: Rushing, John, private, mustered 23 Mar 1865, mustered out 13 Jul 1865. No residence is given.",
+      "url": "https://history.illinoisgenweb.org/civilwar/r100/065C-e-in.html"
+    },
+    {
+      "id": "il-muster",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Illinois State Archives",
+      "title": "Illinois Civil War Muster and Descriptive Rolls Database",
+      "url": "https://apps.ilsos.gov/isaveterans/civilMusterSearch.do"
+    },
+    {
+      "id": "grand-cote-1883",
+      "lines": [
+        "rushing"
+      ],
+      "site": "LDSGenealogy",
+      "title": "Combined History of Randolph, Monroe and Perry Counties (1883): Grand Cote Baptist Church, founded in 1861 with “John W. Rushing and wife,” and deacon J. W. Rushing",
+      "url": "https://ldsgenealogy.com/IL/books/Combined-history-of-Randolph-Monroe-and-Perry-counties-Illinois-With-illustrations-descriptive-of-their-scenery-and-biographical-sketches-of-some-of-their-prominent-men-and-pioneers-part-69.htm"
     }
   ],
   "notables": [
@@ -3182,18 +4303,36 @@
       "title": "Military, documented",
       "confidence": "likely",
       "text": "The Laytonville cemetery list marks Benjamin Leroy Branscomb “U.S. Army, WW II”. This is the only documented Branscomb service found here."
+    },
+    {
+      "personId": "rueben-paris-rushing",
+      "title": "Military, documented",
+      "confidence": "likely",
+      "text": "Second World War Army enlistment at East St. Louis on 25 Apr 1942. A Social Security-derived entry says he entered 2 May 1942 and was released 27 Jan 1946. Branch Ordnance, grade Technician 5th Grade. His civilian occupation code, 753, is telephone linemen and servicemen, which matches his 1950 job. He is Charlie’s probable father."
+    },
+    {
+      "personId": "john-w-rushing",
+      "title": "Military, lead only",
+      "confidence": "lead",
+      "text": "Find a Grave calls him Pvt. and its memorial text says he served as a private in Company E of the 65th Illinois Infantry, the Scotch Regiment. A roster of Company E of the 65th (Consolidated) Illinois Infantry lists Rushing, John, private, mustered 23 Mar 1865 and mustered out 13 Jul 1865, with no residence. The index-card file lists a Rushing, John, private. No pension record was found, and the roster gives no middle initial or residence to tie that John to the Perry County farmer. A John W. Rushing who died in 1884 at Rock Island is a different man. Verdict: a lead only. Possible, and unproven."
+    },
+    {
+      "personId": "john-w-rushing",
+      "title": "Church",
+      "confidence": "likely",
+      "text": "An 1883 history of Randolph, Monroe, and Perry counties says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing."
     }
   ],
   "legends": [
     {
       "title": "A grandfather who was a photographer in one of the wars",
-      "confidence": "no-evidence",
-      "text": "Brent told the family this. No evidence has been found. Everett, born in 1920, is the best age fit for the Second World War, but no enlistment, draft card, headstone application, or newspaper mention of his service turned up. He was a truck driver for a sawmill in 1950, and the cemetery list gives him no military marker. Bill Rathjens, born in 1888, served in the German army as a young man, according to Ernie, so not as a United States photographer. A United States World War I draft registration for Bill is reported by a commenter. Charlie Rushing’s father is unknown. Verdict: no evidence found."
+      "confidence": "unproven",
+      "text": "Brent told the family this. Rueben is now the best candidate for a Second World War grandfather, but his enlistment record shows Ordnance and a telephone-lineman background, not the Signal Corps or photography, and no newspaper, county history, or Signal Corps photo-unit mention of him was found. The enlistment file records only his entry assignment, so a later transfer cannot be ruled out, and many Army personnel files from that era were lost in the 1973 St. Louis fire. Everett Branscomb has no service record either, and Bill Rathjens served in the German army. Verdict: unproven. The record we have points away from photography."
     },
     {
       "title": "Related to the Dalton brothers and the Youngers",
       "confidence": "no-evidence",
-      "text": "The Daltons’ parents were James Lewis Dalton, born in Kentucky, and Adeline Lee Younger, a half-sister of the Younger brothers’ father. Every ancestor name found so far was checked, including Branscomb, Taylor, Pierce, Poe, Lambert, Middleton, Lockhart, Rathjens, Biesalski, McGowan, Tynan, Leahy, Hanley, Solis, Hernandez, Barrios, and Montemayor. None is Dalton or Younger. The unknown lines — Charlie’s parents, Jesus Solis’s parents, and Benjamin Taylor’s wife’s family — could still hold a link. Verdict: no evidence found. Not proven."
+      "text": "The Daltons’ parents were James Lewis Dalton, born in Kentucky, and Adeline Lee Younger, a half-sister of the Younger brothers’ father. Every ancestor surname found so far was checked, including Rushing, Craig, Brooks, Murphy, Haile, Wood, Berry, Jones, Vaughn, Branscomb, Taylor, Pierce, Poe, Lambert, Middleton, Lockhart, Rathjens, Biesalski, McGowan, Tynan, Leahy, Hanley, Solis, Hernandez, Barrios, and Montemayor. None is Dalton or Younger. The 1920 census said Thomas Sylvester’s mother was born in Missouri, but the 1900 census shows Mollie was born in Illinois, so that lead falls away. Her own parents were born in Tennessee. Verdict: no evidence found. Not proven."
     },
     {
       "title": "Zarilda Poe linked to a famous Poe family",

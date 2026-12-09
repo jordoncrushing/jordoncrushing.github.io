@@ -46,6 +46,8 @@
   --line-lambert: #8a6840;
   --line-taylor: #4f5e38;
   --line-hanley: #5c6e78;
+  --line-luby: #4a6070;
+  --line-power: #5a6874;
   --line-oreilly: #3e5a48;
   --line-montemayor: #8d5344;
   --line-wood: #8a5a32;
@@ -106,6 +108,8 @@
   --line-lambert: #e2c49a;
   --line-taylor: #c5d4a8;
   --line-hanley: #c5d4de;
+  --line-luby: #c5d0dc;
+  --line-power: #c8d2d8;
   --line-oreilly: #b7d4c4;
   --line-montemayor: #e2b8aa;
   --line-wood: #e2b888;
@@ -346,6 +350,8 @@ a { color: var(--gold-ink); }
 .card[data-line="lambert"] { --line: var(--line-lambert); }
 .card[data-line="taylor"] { --line: var(--line-taylor); }
 .card[data-line="hanley"] { --line: var(--line-hanley); }
+.card[data-line="luby"] { --line: var(--line-luby); }
+.card[data-line="power"] { --line: var(--line-power); }
 .card[data-line="oreilly"] { --line: var(--line-oreilly); }
 .card[data-line="montemayor"] { --line: var(--line-montemayor); }
 .card[data-line="wood"] { --line: var(--line-wood); }
@@ -614,6 +620,8 @@ a { color: var(--gold-ink); }
 .wedge-group.line-lambert .wedge { fill: var(--line-lambert); }
 .wedge-group.line-taylor .wedge { fill: var(--line-taylor); }
 .wedge-group.line-hanley .wedge { fill: var(--line-hanley); }
+.wedge-group.line-luby .wedge { fill: var(--line-luby); }
+.wedge-group.line-power .wedge { fill: var(--line-power); }
 .wedge-group.line-oreilly .wedge { fill: var(--line-oreilly); }
 .wedge-group.line-montemayor .wedge { fill: var(--line-montemayor); }
 .wedge-group.line-wood .wedge { fill: var(--line-wood); }

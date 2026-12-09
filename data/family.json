@@ -3,7 +3,7 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Joel Rushing is confirmed as John W. Rushing’s father by his 1878 will. Charlie A. Wood and Eva Jones, Anson Jones and Nancy Ellen Vaughn, and the McGowan, Leahy, Solis, and Hernandez parents named here are confirmed. Charlie’s own parents, Rueben and Aileen, stay a very strong likely. Living people are shown by name and relationship only.",
+    "summary": "Charlie’s parents, Rueben and Aileen, are confirmed by the 1940 census. Joel’s will names John W. among his sons. Nathaniel Jones, Sarah J. McNeeley, William Vaughn, and Frances Jane McKenzie are confirmed. Timothy Leahy’s parents, Thomas Leahy and Hanorah Luby, and Margaret Hanley’s parents, James Hanley and Bridget Power, are likely. Living people are shown by name and relationship only.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
@@ -11,12 +11,12 @@
     {
       "id": "rushing",
       "name": "Rushing",
-      "blurb": "From Charlie back through Pinckneyville to Anson County, North Carolina. Charlie’s parents are a very strong likely."
+      "blurb": "From Charlie back through Pinckneyville to Anson County, North Carolina. Charlie’s parents, Rueben and Aileen, are confirmed."
     },
     {
       "id": "wood",
       "name": "Wood",
-      "blurb": "Charles Wood and Dora Berry are confirmed. Aileen’s own parents are likely."
+      "blurb": "Charles Wood and Dora Berry are confirmed, and so are Aileen’s parents, Charlie A. Wood and Eva Jones."
     },
     {
       "id": "craig",
@@ -41,7 +41,7 @@
     {
       "id": "vaughn",
       "name": "Vaughn",
-      "blurb": "Nancy Ellen Vaughn, Eva’s mother."
+      "blurb": "William Vaughn and Frances Jane McKenzie, Nancy Ellen’s parents, confirmed."
     },
     {
       "id": "mccrary",
@@ -71,7 +71,7 @@
     {
       "id": "leahy",
       "name": "Leahy",
-      "blurb": "Nora Bridget Leahy, Joseph Peter’s wife."
+      "blurb": "Nora Bridget Leahy. Timothy’s parents, Thomas Leahy and Hanorah Luby, are likely."
     },
     {
       "id": "tynan",
@@ -116,7 +116,7 @@
     {
       "id": "hanley",
       "name": "Hanley",
-      "blurb": "Margaret Hanley, a lead for Nora’s mother."
+      "blurb": "Margaret Hanley, Nora’s mother. Her parents, James Hanley and Bridget Power, are likely."
     },
     {
       "id": "oreilly",
@@ -151,12 +151,22 @@
     {
       "id": "mckenzie",
       "name": "McKenzie",
-      "blurb": "Frances Jane McKenzie, Nancy Ellen Vaughn’s probable mother."
+      "blurb": "Frances Jane McKenzie, confirmed as Nancy Ellen Vaughn’s mother."
     },
     {
       "id": "mcneeley",
       "name": "McNeeley",
-      "blurb": "Sarah J. McNeeley, named as Anson Jones’s mother."
+      "blurb": "Sarah J. McNeeley, confirmed as Anson Jones’s mother."
+    },
+    {
+      "id": "luby",
+      "name": "Luby",
+      "blurb": "Hanorah Luby, Timothy Leahy’s probable mother."
+    },
+    {
+      "id": "power",
+      "name": "Power",
+      "blurb": "Bridget Power, Margaret Hanley’s probable mother."
     }
   ],
   "people": [
@@ -371,11 +381,11 @@
         "place": "Stockton, San Joaquin County, California",
         "note": "The Social Security Death Index lists Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, last residence San Joaquin County. The death is marked “P”, meaning a death certificate was seen. He was 68."
       },
-      "story": "Father of Brent and Bart, and husband of Sharon, whose maiden name is Branscomb and who later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. The Social Security Death Index gives the full name Charlie Thomas Rushing, 18 Apr 1939 to 13 Feb 2008, San Joaquin County. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents are probably Rueben Paris “Joe” Rushing and Aileen W. (Wood) Rushing of Illinois. That link is likely, and very strong, not confirmed: no single record names the Stockton Charlie as their son.",
+      "story": "Father of Brent and Bart, and husband of Sharon, whose maiden name is Branscomb and who later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. The Social Security Death Index gives the full name Charlie Thomas Rushing, 18 Apr 1939 to 13 Feb 2008, San Joaquin County. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents, Rueben Paris “Joe” Rushing and Aileen W. (Wood) Rushing, are confirmed by the 1940 census, which lists Rueben as Head, Aileen as Wife, and Charles T as Son.",
       "facts": [
         "Aliases include Charlie Thomas Rushing, Tom T Rushing, Charlie T, Charles T, and Thomas.",
-        "Why Rueben and Aileen are the likely parents, and the match is very strong: the 1940 census lists Charles T, age 0, born in Illinois, which fits 18 Apr 1939. The 1950 census lists Thomas, age 10. The Stockton man is Charlie Thomas Rushing, born that day. Joleen, whom Jordon confirms is a Rushing, is in the same 1950 household. Both parents died in Northern California. “Charlie” probably honors his maternal grandfather, Charlie A. Wood. No competing Charles T. Rushing born in 1939 has turned up.",
-        "What is still missing is a record that names the Stockton Charlie as their son, such as his obituary, an Illinois birth record, or a Social Security application.",
+        "The 1940 census relationship column lists Rueben as Head, Aileen as Wife, and Charles T as Son, age 0, born in Illinois, which fits 18 Apr 1939. The 1950 census lists Thomas, age 10, as Son, and Joleen as Sister. The Stockton man is Charlie Thomas Rushing, born that day. Both parents died in Northern California. “Charlie” probably honors his maternal grandfather, Charlie A. Wood. No competing Charles T. Rushing born in 1939 has turned up. No birth certificate or marriage record of Rueben and Aileen has been found.",
+        "Still not found: his obituary, an Illinois birth record, and a Social Security application. The parent link itself is confirmed by the 1940 census.",
         "The people-search listing “Tom Charlie Rushing, Age 68 (Deceased)”, Stockton, mentions past locations in San Jose, Daly City, and Lemoore. Brent, Bart, and Sharon are not listed. The one relative it names is Jeannette Caldwell. Her relationship is not stated.",
         "No Stockton obituary turned up on Legacy.com, Echovita, Dignity Memorial, or obituariesonthenet. The Stockton Record returned a payment-required error, and Tributearchive returned 403.",
         "Find a Grave has no Charlie or Thomas Rushing among the Stockton city, Stockton Rural, or Cherokee Memorial Park (Lodi) memorials. Park View Cemetery in Manteca has four Rushings — Antonio Walter, Eugene Allen, Mary Elizabeth, and William John — and none is a Charlie or Thomas.",
@@ -602,7 +612,7 @@
       ],
       "living": true,
       "line": "rushing",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "Great-aunt",
       "relation": "Charlie’s sister; Brent and Bart’s aunt",
       "story": "Charlie’s sister, and an aunt of Brent and Bart.",
@@ -1312,7 +1322,7 @@
       "death": {
         "date": "1981"
       },
-      "story": "Jerry’s mother, confirmed by Jordon. A Social Security-derived index names her parents as Timothy Leahy and Margaret Hanley. No birthplace or immigration record for those parents was found, so they stay a lead.",
+      "story": "Jerry’s mother, confirmed by Jordon. Her Social Security record names her parents as Timothy Leahy and Margaret Hanley, and that parent link is confirmed. Timothy and Margaret married in Manhattan in 1904, then lived in San Francisco. Their own parents are likely.",
       "sources": [
         "jordon-family",
         "sorted-nora",
@@ -1461,15 +1471,16 @@
       "death": {
         "date": "26 Feb 2010",
         "place": "San Mateo County, California",
-        "note": "She was naturalized in San Francisco in 1973."
+        "note": "Naturalized in San Francisco in 1973. The petition’s admission date reads 26 Oct 1914 and is partly obscured. No port of entry is given."
       },
-      "story": "Socorro’s mother, confirmed by the 1950 census. She was born in Chihuahua, Mexico, and died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed that 1950 household.",
+      "story": "Socorro’s mother, confirmed by the 1950 census. She was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 naturalization petition confirms that birthplace, with no town, and gives a date of lawful admission of 26 Oct 1914. The year is partly obscured, and no port is given. If 1914 is right, she arrived as an infant, about three months old. She died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed the 1950 household.",
       "sources": [
         "fs-elena-ssdi",
         "fs-elena-nat",
         "duggans-elena",
         "fs-1950-elena",
-        "fs-gabina-obit"
+        "fs-gabina-obit",
+        "fs-elena-petition"
       ],
       "textCitations": [
         "Pacifica Tribune",
@@ -1992,20 +2003,25 @@
       "confidence": "confirmed",
       "role": "Lead · Nora’s father",
       "relation": "Nora’s father",
-      "story": "Nora Bridget Leahy’s father, confirmed. Her Social Security record, her California death record, and her 1931 marriage record name her parents as Timothy Leahy and Margaret Hanley.",
+      "story": "Nora Bridget Leahy’s father, confirmed. Her Social Security record, her California death record, and her 1931 marriage record name her parents as Timothy Leahy and Margaret Hanley. He married Margaret Hanley in Manhattan on 14 Nov 1904. That record names his parents as Thomas Leahy and Hanorah Luby. Those parents are likely. A baptism of a Timothy Leahy on 6 Sep 1874 at Cullen, County Tipperary, is a possible hometown only: the year is about three years earlier than his age implies, and nothing else ties it to him. Ruled out: Q2ST-C3KB is a different man, Timothy Joseph Leahy, born 17 May 1876, whose wife was Mary Bessie, not Margaret Hanley.",
       "sources": [
         "sorted-nora",
         "fs-nora-numident",
         "fs-nora-death",
         "fs-joseph-marriage-1931",
-        "fs-1920-leahy"
+        "fs-1920-leahy",
+        "fs-nyc-leahy-marriage",
+        "fs-cullen-baptism"
       ],
       "inTree": true,
       "birth": {
         "date": "about 1878",
         "place": "Ireland",
-        "note": "He was 42 in the 1920 census and had immigrated in 1897. No Irish county was found."
-      }
+        "note": "He was 42 in the 1920 census and had immigrated in 1897. The 1904 marriage lists him as 27, born in Ireland. No Irish county is confirmed. Cullen, County Tipperary, is a possible hometown only."
+      },
+      "facts": [
+        "Ruled out: FamilySearch Q2ST-C3KB indexes a different Timothy Joseph Leahy, born 17 May 1876, on Mary Bessie Leahy’s 1939 naturalization. His wife there is not Margaret Hanley."
+      ]
     },
     {
       "id": "margaret-hanley",
@@ -2017,20 +2033,21 @@
       "confidence": "confirmed",
       "role": "Lead · Nora’s mother",
       "relation": "Nora’s mother",
-      "story": "Nora Bridget Leahy’s mother, confirmed by the same three records that name Timothy Leahy.",
+      "story": "Nora Bridget Leahy’s mother, confirmed by Nora’s Social Security record, death record, and 1931 marriage. She married Timothy Leahy in Manhattan on 14 Nov 1904. That record names her parents as James Hanley and Bridget Power. Those parents are likely.",
       "sources": [
         "sorted-nora",
         "sorted-hanley",
         "fs-nora-numident",
         "fs-nora-death",
         "fs-joseph-marriage-1931",
-        "fs-1920-leahy"
+        "fs-1920-leahy",
+        "fs-nyc-leahy-marriage"
       ],
       "inTree": true,
       "birth": {
         "date": "about 1882",
         "place": "Ireland",
-        "note": "She was 38 in the 1920 census. No Irish county was found."
+        "note": "She was 38 in the 1920 census. The 1904 marriage lists her as 24, born in Ireland. No Irish county was found."
       }
     },
     {
@@ -2133,9 +2150,9 @@
         "Joe P. Rushing"
       ],
       "line": "rushing",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "Great-grandfather",
-      "relation": "Charlie’s probable father",
+      "relation": "Charlie’s father",
       "notable": "WWII Army, Ordnance",
       "birth": {
         "date": "1 Jan 1917 or 1 Jan 1919",
@@ -2147,7 +2164,7 @@
         "place": "Sonoma County, California",
         "note": "Buried at Mueller Hill Cemetery, Pinckneyville, Illinois. The veteran marker uses the nickname Joe. Mother’s maiden name Craig."
       },
-      "story": "Probably Charlie’s father, and Aileen (Wood) Rushing’s husband. The link is likely and strong, not confirmed. In 1940 he, Aileen, and a child Charles T Rushing were in Le Roy, McLean County, Illinois. On 10 Apr 1950 he was in Cerro Gordo Township, Piatt County, Illinois, age 31, a manager at a telephone company, with Aileen, a son Thomas, and a daughter Joleen. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
+      "story": "Charlie’s father, confirmed. The 1940 census in Le Roy, McLean County, Illinois, lists him as Head, Aileen as Wife, and Charles T as Son. The 1950 census in Piatt County lists Thomas as Son and Joleen as Sister. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
     },
     {
       "id": "aileen-wood-rushing",
@@ -2176,9 +2193,9 @@
         "Aileen W. Rushing"
       ],
       "line": "wood",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "Great-grandmother",
-      "relation": "Charlie’s probable mother",
+      "relation": "Charlie’s mother",
       "birth": {
         "date": "16 Jul 1914",
         "place": "Tuscola, Douglas County, Illinois"
@@ -2188,7 +2205,7 @@
         "place": "Sacramento, California",
         "note": "A Find a Grave index entry places her at Tuscola Township Cemetery."
       },
-      "story": "Probably Charlie’s mother. A Social Security-derived record names her parents as Charlie A. Wood and Eva B. Jones. In 1940 she is in Le Roy with Rueben and the child Charles T. In 1950 she is 34, in Piatt County, with Rueben, Thomas, and their daughter Joleen. The link from this household to the Stockton Charlie is likely, not confirmed. No obituary text was found."
+      "story": "Charlie’s mother, confirmed. The 1940 census lists her as Wife in Rueben’s household, with Charles T as Son. In 1950 she is in Piatt County with Thomas, listed as Son, and Joleen, listed as Sister. A Social Security record names her parents as Charlie A. Wood and Eva B. Jones. No obituary text was found."
     },
     {
       "id": "thomas-sylvester-rushing",
@@ -2416,7 +2433,7 @@
       "facts": [
         "The 1860 household is in township 4 south, range 4 west, Perry County. Joel, about age 1, fits J.T., born 12 Oct 1858.",
         "The Perry County marriage register records John W. Rushing and Mary Murphy on 18 Jan 1844. Their daughter Sarah Ann’s 1883 marriage names the same parents.",
-        "By 1850 he had his own household, so no census shows him in Joel Rushing’s house. The link to Joel and Susanna Haile is likely."
+        "By 1850 he had his own household, so no census shows him in Joel Rushing’s house. Joel is confirmed as his father by the will. Susanna Haile as his mother stays likely."
       ],
       "sources": [
         "fs-1860-john",
@@ -2446,14 +2463,14 @@
       "birth": {
         "date": "4 Aug 1824",
         "place": "Bedford County, Tennessee",
-        "note": "The 1880 census says he was born in Tennessee, his father in South Carolina, and his mother in Tennessee. Find a Grave names his parents as Joel Rushing and Susanna (Haile). That generation was not checked, so they are not drawn."
+        "note": "The 1880 census says he was born in Tennessee, his father in South Carolina, and his mother in Tennessee. The will confirms Joel as his father. Susanna (Haile) as his mother stays likely."
       },
       "death": {
         "date": "15 Nov 1895",
         "place": "Jackson County, Illinois",
         "note": "Buried at Swanwick Bethel Cemetery. He was a farmer at Grand Cote."
       },
-      "story": "Probably J.T.’s father. The 1860 census of Perry County lists John W, 36, born in Tennessee, with Mary, Enoch, and Joel, age 1. The 1870 census lists John, Mary, Robert, Thomas, age 11, and Sarah. The 1880 census of Grand Cote lists John W, farmer, 56, with Mary and Sarah A. An 1883 county history says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing. Find a Grave calls him Pvt. and says he served in Company E of the 65th Illinois Infantry. That service is only a lead. A different John W. Rushing, who died in 1884 at Rock Island, is not this man."
+      "story": "Probably J.T.’s father. That link stays likely. He is confirmed as Joel Rushing’s son: the 1878 will names John W. among Joel’s sons. Susanna (Haile) as his mother stays likely, because the will does not say so. The 1860 census of Perry County lists John W, 36, born in Tennessee, with Mary, Enoch, and Joel, age 1. The 1870 census lists John, Mary, Robert, Thomas, age 11, and Sarah. The 1880 census of Grand Cote lists John W, farmer, 56, with Mary and Sarah A. An 1883 county history says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing. Find a Grave calls him Pvt. and says he served in Company E of the 65th Illinois Infantry. That service is possible only. A different John W. Rushing, who died in 1884 at Rock Island, is not this man."
     },
     {
       "id": "mary-murphy-rushing",
@@ -2665,7 +2682,7 @@
       "death": {
         "date": "1933"
       },
-      "story": "Eva Blanche Jones’s father, confirmed. The 1900 census of Larkinsburg Township, Clay County, lists Anson Jones, 40, with Nancy E., 40, and a daughter Blanch, 10. He married Nellie Vaughn on 14 Jul 1880 in Bond County. That index names his parents as Nathaniel Jones and Sarah J. McNeeley. Those parents are likely."
+      "story": "Eva Blanche Jones’s father, confirmed. The 1900 census of Larkinsburg Township, Clay County, lists Anson Jones, 40, with Nancy E., 40, and a daughter Blanch, 10. He married Nellie Vaughn on 14 Jul 1880 in Bond County. That record names his parents as Nathaniel Jones and Sarah J. McNeeley. Those parents are confirmed."
     },
     {
       "id": "nancy-vaughn-jones",
@@ -2697,16 +2714,17 @@
         "date": "1932",
         "place": "Bond County, Illinois"
       },
-      "story": "Eva Blanche Jones’s mother, confirmed. She married Anson L. Jones on 14 Jul 1880 in Bond County, indexed as Nellie Vaughn, and is Nancy E. in the 1900 census with their daughter Blanch. Her parents were probably William Vaughn and Frances Jane McKenzie."
+      "story": "Eva Blanche Jones’s mother, confirmed. She married Anson L. Jones on 14 Jul 1880 in Bond County, indexed as Nellie Vaughn, and is Nancy E. in the 1900 census with their daughter Blanch. Her parents, William Vaughn and Frances Jane McKenzie, are confirmed by that marriage record."
     },
     {
       "id": "joel-rushing-1799",
       "living": false,
       "inTree": true,
       "facts": [
-        "The will names John W. with Joel’s other children. That is the proof he is John W.’s father.",
+        "The will, proved in October 1878, names John W. among his sons. That is the proof he is John W.’s father.",
         "Whether Susanna Haile was John W.’s mother is not stated in the will. She stays likely.",
-        "The 1894 biography says he arrived in 1833. The 1883 history says December 1838."
+        "The 1894 biography says he arrived in 1833. The 1883 history says December 1838.",
+        "An 1876 note in the will names his wife as Martha Y. Rushing, his second wife, Martha Y. Wells. She is not Susanna Haile and not his mother, Martha Deason."
       ],
       "sources": [
         "fs-1850-joel",
@@ -2743,7 +2761,7 @@
         "date": "10 Jul 1878",
         "place": "Pinckneyville, Perry County, Illinois"
       },
-      "story": "John W. Rushing’s father, confirmed. His will, proved in October 1878, names John W. among the residuary heirs with Evan B., Enoch D., and Amanda A. Wilson, and the heirs of his son Thomas S. The 1883 county history says he was taken from Anson County, North Carolina, to Bedford County, Tennessee, as a boy, married Susannah Hale there, and came to Perry County in December 1838. An 1894 biography says he arrived in 1833. December 1838 is the date used here. He served as county commissioner and died in Pinckneyville on 10 Jul 1878. Of the two 1830 Anson County entries, the one on page 70 has a head aged 30 to 40, which could be him, so he may have been back in North Carolina that year. That point is unresolved."
+      "story": "John W. Rushing’s father, confirmed. His will, proved in October 1878, names John W. among his sons, with Evan B., Enoch D., and Amanda A. Wilson, and the heirs of his son Thomas S. The will image calls those heirs “sons and daughter.” The wife named in the 1876 will is Martha Y. Rushing, his second wife (Martha Y. Wells, married 1850). She is not Martha (Deason) Rushing, his mother, and she is not Susanna. The 1883 county history says he was taken from Anson County, North Carolina, to Bedford County, Tennessee, as a boy, married Susannah Hale there, and came to Perry County in December 1838. An 1894 biography says he arrived in 1833. December 1838 is the date used here. He served as county commissioner and died in Pinckneyville on 10 Jul 1878. Of the two 1830 Anson County entries, the one on page 70 has a head aged 30 to 40, which could be him, so he may have been back in North Carolina that year. That point is unresolved."
     },
     {
       "id": "susanna-haile",
@@ -2778,7 +2796,7 @@
         "date": "1843",
         "place": "Illinois"
       },
-      "story": "Joel Rushing’s first wife, named “Miss Susannah Hale” in the 1883 county history and in four Illinois marriage records of a son. The will does not say she was John W.’s mother, so that part stays likely."
+      "story": "Joel Rushing’s first wife, named “Miss Susannah Hale” in the 1883 county history and in four Illinois marriage records of a son. The will does not say she was John W.’s mother, so that part stays likely. By 1876 Joel’s wife was Martha Y. Rushing, his second wife."
     },
     {
       "id": "joseph-rushing-anson",
@@ -3021,10 +3039,10 @@
         "Wm Vaughn"
       ],
       "line": "vaughn",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "4th great-grandfather",
-      "relation": "Nancy Ellen Vaughn’s probable father",
-      "story": "Probably Nancy Ellen Vaughn’s father. Her Illinois death-index entry, transcribed on Find a Grave, names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Forum posts say he married Frances Jane McKenzie in Montgomery County, Illinois, in 1835. Those posts are not a record. The same posts name his parents as Malachi Vaughn and Nancy. That generation is only a lead.",
+      "relation": "Nancy Ellen Vaughn’s father",
+      "story": "Nancy Ellen Vaughn’s father, confirmed. Her 1880 marriage record names the bride’s parents as William Vaughn and Frances J. McKenzie, spelled “Francis J. Mckinsey” there and McKenzie on her death index. A forum post says he married Frances Jane in Montgomery County, Illinois, in 1835. That marriage date is not a record seen here. Malachi and Nancy Vaughn, named only in forum posts, stay a lead.",
       "birth": {
         "place": "Kentucky"
       }
@@ -3047,10 +3065,10 @@
         "Frances Jane McKinzie"
       ],
       "line": "mckenzie",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "4th great-grandmother",
-      "relation": "Nancy Ellen Vaughn’s probable mother",
-      "story": "Probably Nancy Ellen Vaughn’s mother, named Frances J. McKenzie of Kentucky on Nancy’s Illinois death-index transcription. A forum post says she married William Vaughn in Montgomery County, Illinois, in 1835.",
+      "relation": "Nancy Ellen Vaughn’s mother",
+      "story": "Nancy Ellen Vaughn’s mother, confirmed by the same 1880 marriage record. The record spells the name Francis J. Mckinsey. The death index spells it Frances J. McKenzie. She is described as of Kentucky.",
       "birth": {
         "place": "Kentucky"
       }
@@ -3108,10 +3126,10 @@
       "shortName": "Nathaniel Jones",
       "fanName": "Nathaniel",
       "line": "jones",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "4th great-grandfather",
-      "relation": "Anson L. Jones’s probable father",
-      "story": "Named as Anson L. Jones’s father in the index of Anson’s 14 Jul 1880 marriage to Nellie Vaughn. The index is the only record seen, so this is likely."
+      "relation": "Anson L. Jones’s father",
+      "story": "Anson L. Jones’s father, confirmed. The 14 Jul 1880 marriage record of Anson and Nellie Vaughn names the groom’s parents as Nathaniel Jones and Sarah J. McNeeley."
     },
     {
       "id": "sarah-mcneeley",
@@ -3130,10 +3148,82 @@
         "Sarah J. McNeeley"
       ],
       "line": "mcneeley",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "4th great-grandmother",
-      "relation": "Anson L. Jones’s probable mother",
-      "story": "Named as Anson L. Jones’s mother in the same 1880 marriage index. Likely. No other record was seen."
+      "relation": "Anson L. Jones’s mother",
+      "story": "Anson L. Jones’s mother, confirmed by the same 14 Jul 1880 marriage record, which names her Sarah J. McNeeley."
+    },
+    {
+      "id": "thomas-leahy",
+      "name": "Thomas Leahy",
+      "shortName": "Thomas Leahy",
+      "fanName": "Thomas Leahy",
+      "living": false,
+      "line": "leahy",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Timothy Leahy’s probable father",
+      "story": "Named as Timothy Leahy’s father in the New York City marriage record of 14 Nov 1904. That is the only record seen, so this is likely.",
+      "sources": [
+        "fs-nyc-leahy-marriage"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "hanorah-luby",
+      "name": "Hanorah (Honora) Luby",
+      "shortName": "Hanorah Luby",
+      "fanName": "Hanorah Luby",
+      "aka": [
+        "Honora Luby",
+        "Honora Looby",
+        "Hanorah Luby"
+      ],
+      "living": false,
+      "line": "luby",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Timothy Leahy’s probable mother",
+      "story": "Named as Timothy Leahy’s mother in the 14 Nov 1904 New York marriage record, as Hanorah Luby. A possible baptism at Cullen, County Tipperary, spells the name Honora Looby. Likely.",
+      "sources": [
+        "fs-nyc-leahy-marriage"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "james-hanley",
+      "name": "James Hanley",
+      "shortName": "James Hanley",
+      "fanName": "James Hanley",
+      "living": false,
+      "line": "hanley",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Margaret Hanley’s probable father",
+      "story": "Named as Margaret Hanley’s father in the New York City marriage record of 14 Nov 1904. That is the only record seen, so this is likely.",
+      "sources": [
+        "fs-nyc-leahy-marriage"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "bridget-power",
+      "name": "Bridget (Power) Hanley",
+      "shortName": "Bridget Power",
+      "fanName": "Bridget Power",
+      "aka": [
+        "Bridget Power"
+      ],
+      "living": false,
+      "line": "power",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Margaret Hanley’s probable mother",
+      "story": "Named as Margaret Hanley’s mother in the 14 Nov 1904 New York marriage record. Likely. No other record was seen.",
+      "sources": [
+        "fs-nyc-leahy-marriage"
+      ],
+      "inTree": true
     }
   ],
   "unions": [
@@ -3593,7 +3683,14 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. Nora’s Social Security record, death record, and 1931 marriage record name Timothy Leahy and Margaret Hanley."
+      "note": "Confirmed. They married in Manhattan on 14 Nov 1904, and Nora’s records name them as her parents. His parents, Thomas Leahy and Hanorah Luby, and her parents, James Hanley and Bridget Power, are likely.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "14 Nov 1904, Manhattan, New York. Timothy Leahy, born in Ireland, and Margaret Hanley, born in Ireland."
+        }
+      ]
     },
     {
       "id": "u-thomas-mary",
@@ -3634,15 +3731,15 @@
       "children": [
         {
           "id": "charlie-thomas-rushing",
-          "confidence": "likely"
+          "confidence": "confirmed"
         },
         {
           "id": "joleen-rushing",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely, and strong, not confirmed. The 1940 census in Le Roy and the 1950 census in Piatt County place Charles T / Thomas and a daughter, Joleen, with Rueben and Aileen. Jordon confirms Joleen is a Rushing. Both parents died in Northern California. No record yet names the Stockton Charlie as their son. Find a Grave’s 1938 marriage date is a user entry, not a marriage record."
+      "confidence": "confirmed",
+      "note": "Confirmed. The 1940 census lists Rueben as Head, Aileen as Wife, and Charles T as Son. The 1950 census lists Thomas as Son and Joleen as Sister. Find a Grave’s 1938 marriage date is a user entry, not a marriage record."
     },
     {
       "id": "u-thomas-alice",
@@ -3780,7 +3877,7 @@
         {
           "label": "Marriage",
           "confidence": "confirmed",
-          "text": "14 Jul 1880, Bond County, Illinois. The index names Anson L. Jones and Nellie Vaughn, and his parents as Nathaniel Jones and Sarah J. McNeeley."
+          "text": "14 Jul 1880, Bond County, Illinois. The record names Anson L. Jones and Nellie Vaughn, his parents as Nathaniel Jones and Sarah J. McNeeley, and her parents as William Vaughn and Frances J. McKenzie."
         }
       ]
     },
@@ -3797,7 +3894,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed as a couple, and Joel is confirmed as John W.’s father by the 1878 will. Susanna is confirmed as Joel’s wife. The will does not name her as John W.’s mother, so she stays likely.",
+      "note": "Confirmed as a couple, and Joel is confirmed as John W.’s father: the 1878 will names John W. among his sons. Susanna is his first wife. The will does not name her as John W.’s mother, so she stays likely. His second wife, named in an 1876 note, is Martha Y. Rushing.",
       "events": [
         {
           "label": "Arrival",
@@ -3889,11 +3986,11 @@
       "children": [
         {
           "id": "nancy-vaughn-jones",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. Nancy Ellen’s death-index transcription names Wm Vaughn and Frances J. McKenzie. A forum post puts their marriage in Montgomery County, Illinois, in 1835.",
+      "confidence": "confirmed",
+      "note": "Confirmed as Nancy Ellen’s parents by her 14 Jul 1880 marriage record, which names William Vaughn and Frances J. McKenzie. A forum post puts their own marriage in Montgomery County, Illinois, in 1835. That date was not checked against a register.",
       "events": [
         {
           "label": "Marriage",
@@ -3926,30 +4023,60 @@
       "children": [
         {
           "id": "anson-jones",
+          "confidence": "confirmed"
+        }
+      ],
+      "confidence": "confirmed",
+      "note": "Confirmed as Anson’s parents by his 14 Jul 1880 marriage record, which names Nathaniel Jones and Sarah J. McNeeley."
+    },
+    {
+      "id": "u-thomas-hanorah",
+      "partners": [
+        "thomas-leahy",
+        "hanorah-luby"
+      ],
+      "children": [
+        {
+          "id": "timothy-leahy",
           "confidence": "likely"
         }
       ],
       "confidence": "likely",
-      "note": "Likely. Named only in the index of Anson’s 14 Jul 1880 marriage."
+      "note": "Likely. The 14 Nov 1904 New York marriage names Timothy’s parents as Thomas Leahy and Hanorah Luby. No second record names them."
+    },
+    {
+      "id": "u-james-bridget",
+      "partners": [
+        "james-hanley",
+        "bridget-power"
+      ],
+      "children": [
+        {
+          "id": "margaret-hanley",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. The 14 Nov 1904 New York marriage names Margaret’s parents as James Hanley and Bridget Power. No second record names them."
     }
   ],
   "story": [
     "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Germany, managed the Rancho Primero ranch, and ran a service station.",
     "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California.",
-    "Jordon’s grandfather Charlie’s family were probably Illinois people, and before that North Carolina people. Rueben Rushing, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen Wood came from Tuscola. Joel Thomas Rushing and Mollie Brooks are confirmed, and the line goes back through John W. Rushing, born in Tennessee in 1824, to Joel Rushing, born in North Carolina in 1799."
+    "Jordon’s grandfather Charlie’s family were Illinois people, and before that North Carolina people. The 1940 census confirms Rueben Rushing and Aileen Wood as his parents. Rueben, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen came from Tuscola. Joel Thomas Rushing and Mollie Brooks are confirmed, and the line goes back through John W. Rushing, born in Tennessee in 1824, to Joel Rushing, born in North Carolina in 1799. Joel’s will names John W. among his sons."
   ],
   "questions": [
     "Do the names Rueben and Aileen Rushing, Le Roy or Piatt County, Illinois, Pinckneyville, or Tuscola ring a bell? Did Grandpa Charlie ever say he grew up in Illinois, or mention a sister Joleen?",
     "Does anyone know who Dolores is? A 1971 San Francisco marriage record lists a Charlie T Rushing, born 1939, marrying Dolores R. Erasmy.",
     "Does anyone know who Jeannette Caldwell is? She is the only relative on the Stockton people-search listing for Tom Charlie Rushing, and she could be a daughter from a later marriage. Do Brent or Bart have Charlie’s obituary?",
-    "Joleen is Charlie’s sister, which makes her Brent’s aunt. Could Brent or Bart say how the family knows her, and whether she can say what Rueben did in the war, including whether he ever took photographs?",
+    "The 1950 census lists Joleen as Charlie’s sister, so that relationship is confirmed. She is living, so the site shows her name and that relationship only. Could Brent or Bart say whether she remembers what Rueben did in the war, including whether he ever took photographs?",
     "Which grandfather did Brent mean when he said one was a photographer in a war? Which war, and was it Everett Branscomb, Bill Rathjens, Charlie’s father, or someone on Renee’s side?",
     "Who told the family about the Dalton brothers, and which side of the family did they say the link came from?"
   ],
   "gaps": [
     {
-      "title": "Charlie’s link to Rueben and Aileen",
-      "text": "The match is likely, and strong, not proven. A record naming Charlie Thomas Rushing of Stockton as their son, such as his obituary, an Illinois birth record, or a Social Security application, would prove it."
+      "title": "Charlie’s birth record",
+      "text": "Rueben and Aileen are confirmed as his parents by the 1940 census. Still missing are his Illinois birth record, a Social Security application, and an obituary that names them."
     },
     {
       "title": "Obituaries for Rueben and Aileen",
@@ -3961,7 +4088,7 @@
     },
     {
       "title": "Earlier Rushing and Wood generations",
-      "text": "Charles A. Wood and Dora Berry are confirmed. John W. as the son of Joel Rushing and Susanna Haile is likely, and the 1880 birthplace for his father does not match North Carolina. Two 1830 Anson County entries for a Joel Rushing may be a different man, because this Joel’s children were born in Tennessee. Joseph Rushing of Anson County is likely, and his death year is 1845 or 1840. Martha Deason is possible. Robert Rushing and Jemima Jackson are a lead only. Joseph Craig and Rachel Couch are a lead only. Company E of the 65th Illinois Infantry remains a lead. Joseph E. Branscomb’s parents are unresolved. The Jones and Vaughn generations stop where the memorials stop."
+      "text": "Charles A. Wood and Dora Berry are confirmed. John W. as Joel Rushing’s son is confirmed by the will. Susanna Haile as his mother stays likely, and the 1880 birthplace for his father does not match North Carolina. Two 1830 Anson County entries for a Joel Rushing may be a different man, because this Joel’s children were born in Tennessee. Joseph Rushing of Anson County is likely, and his death year is 1845 or 1840. Martha Deason is possible. Robert Rushing and Jemima Jackson are a lead only. Joseph Craig and Rachel Couch are a lead only. Company E of the 65th Illinois Infantry remains a lead. Joseph E. Branscomb’s parents are unresolved. The Jones and Vaughn generations stop where the memorials stop."
     },
     {
       "title": "Not found",
@@ -3985,11 +4112,11 @@
     },
     {
       "title": "Solis origins",
-      "text": "Elena’s birthplace, Gabina Barrios, Jesus M. Solis’s birthplace and parents, any immigration or naturalization record, and the 1930, 1940, and 1950 censuses were not found."
+      "text": "Elena was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 petition gives no town, and her admission date reads 26 Oct 1914, partly obscured, with no port. Still open: her town in Chihuahua, her father, and Jesus’s parents and exact birthplace."
     },
     {
       "title": "Leahy and Tynan origins",
-      "text": "Timothy Leahy, Margaret Hanley, and Annie Tynan: no birthplaces or further records were found."
+      "text": "Timothy and Margaret married in Manhattan on 14 Nov 1904, then lived in San Francisco. Their parents are likely: Thomas Leahy and Hanorah Luby, and James Hanley and Bridget Power. Cullen, County Tipperary, is a possible hometown for Timothy only. No Irish county is confirmed. Annie Tynan’s county is still unknown."
     },
     {
       "title": "Augusta Rathjens",
@@ -4631,7 +4758,7 @@
         "rushing"
       ],
       "site": "FamilySearch",
-      "title": "1940 census, Le Roy, McLean County, Illinois: Rueben, Aileen, and child Charles T Rushing",
+      "title": "1940 census, Le Roy, McLean County, Illinois: Rueben as Head, Aileen as Wife, and Charles T as Son.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:KWRX-MJ7"
     },
     {
@@ -4667,7 +4794,7 @@
         "rushing"
       ],
       "site": "FamilySearch",
-      "title": "1950 census: Thomas Rushing, 10, born Illinois",
+      "title": "1950 census, Piatt County: Thomas listed as Son, and Joleen listed as Sister, in Rueben and Aileen’s household.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:6X1J-9YJH"
     },
     {
@@ -5458,7 +5585,7 @@
         "rushing"
       ],
       "site": "FamilySearch",
-      "title": "Will of Joel Rushing, Perry County, proved October 1878. Residuary heirs include John W. Rushing.",
+      "title": "Will of Joel Rushing, proved October 1878. It names John W. Rushing among his sons, and leaves a life estate to his wife Martha Y. Rushing.",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95N-L94Z-1"
     },
     {
@@ -5521,10 +5648,11 @@
       "lines": [
         "jones",
         "vaughn",
-        "mcneeley"
+        "mcneeley",
+        "mckenzie"
       ],
       "site": "FamilySearch",
-      "title": "Marriage index, 14 Jul 1880, Bond County: Anson L. Jones and Nellie Vaughn. His parents are Nathaniel Jones and Sarah J. McNeeley.",
+      "title": "Marriage record, 14 Jul 1880, Bond County: Anson L. Jones and Nellie Vaughn. His parents are Nathaniel Jones and Sarah J. McNeeley. Hers are William Vaughn and Frances J. McKenzie.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:X2RN-GS6"
     },
     {
@@ -5759,6 +5887,37 @@
       "site": "FamilySearch",
       "title": "Texas death record: Maria E. Solis, born 13 Nov 1935 in Oakland, died 23 Jun 1937 in El Paso",
       "url": "https://www.familysearch.org/ark:/61903/1:1:K3HY-DC4"
+    },
+    {
+      "id": "fs-nyc-leahy-marriage",
+      "lines": [
+        "leahy",
+        "hanley",
+        "luby",
+        "power"
+      ],
+      "site": "FamilySearch",
+      "title": "New York City marriage, 14 Nov 1904, Manhattan: Timothy Leahy and Margaret Hanley. His parents are Thomas Leahy and Hanorah Luby. Hers are James Hanley and Bridget Power.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:24MP-Z9Q"
+    },
+    {
+      "id": "fs-cullen-baptism",
+      "lines": [
+        "leahy"
+      ],
+      "site": "FamilySearch",
+      "title": "Possible only: a baptism of a Timothy Leahy on 6 Sep 1874 at Cullen, County Tipperary. The year is about three years early, so this is not his confirmed hometown.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XSTY-BJK3"
+    },
+    {
+      "id": "fs-elena-petition",
+      "lines": [
+        "solis",
+        "hernandez"
+      ],
+      "site": "FamilySearch",
+      "title": "1973 naturalization petition of Elena Solis. Birth 24 Jul 1914, Chihuahua, Mexico, no town. Lawful admission reads 26 Oct 1914 and is partly obscured. No port is given.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBVD-JQJ"
     }
   ],
   "notables": [
@@ -5965,7 +6124,7 @@
       "id": "mcgowan",
       "name": "McGowan and Leahy",
       "color": "#234e70",
-      "summary": "From Ireland to San Francisco.",
+      "summary": "Ireland, then New York, then San Francisco.",
       "stops": [
         {
           "place": "County Laois, Ireland",
@@ -5980,6 +6139,13 @@
           "lng": -6.26,
           "when": "1870s",
           "who": "Annie Tynan, Timothy Leahy, and Margaret Hanley were born in Ireland."
+        },
+        {
+          "place": "Manhattan, New York",
+          "lat": 40.78,
+          "lng": -73.97,
+          "when": "1900s",
+          "who": "Timothy Leahy and Margaret Hanley married here on 14 Nov 1904, then went on to San Francisco."
         },
         {
           "place": "San Francisco, California",

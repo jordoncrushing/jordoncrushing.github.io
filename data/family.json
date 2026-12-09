@@ -3,7 +3,7 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Charlie Thomas Rushing is confirmed by the Social Security Death Index. His parents, Rueben and Aileen Rushing, are a very strong likely. From Rueben back, Thomas and Alice, Joel Thomas Rushing and Mollie Brooks, and Alexander and Ellen Craig are confirmed. The line then runs, as a likely or a lead, to Joel Rushing of North Carolina and Joseph Rushing of Anson County. Sharon is shown by name and relationship only.",
+    "summary": "Charlie Thomas Rushing is confirmed by the Social Security Death Index. His parents, Rueben and Aileen Rushing, are a very strong likely. Thomas and Alice, Joel Thomas and Mollie, Alexander and Ellen Craig, and Charles Wood and Dora Berry are confirmed. Joel Rushing of North Carolina stays likely, with a caution that the 1830 Anson County entries may be a different man. Sharon is shown by name and relationship only.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
@@ -16,7 +16,7 @@
     {
       "id": "wood",
       "name": "Wood",
-      "blurb": "Aileen’s family, in Tuscola, Illinois."
+      "blurb": "Charles Wood and Dora Berry are confirmed. Aileen’s own parents are likely."
     },
     {
       "id": "craig",
@@ -2133,7 +2133,8 @@
         "fs-cadeath-rueben",
         "fg-alice",
         "fs-1900-alice-craig",
-        "fs-thomas-alice-marriage"
+        "fs-thomas-alice-marriage",
+        "fs-alice-death"
       ],
       "textCitations": [],
       "name": "Alice Hamilton (Craig) Rushing",
@@ -2151,10 +2152,10 @@
       },
       "death": {
         "date": "19 Apr 1947",
-        "place": "Du Quoin, Illinois",
-        "note": "Buried at Mueller Hill Cemetery, Pinckneyville. The California Death Index gives Rueben’s mother’s maiden name as Craig."
+        "place": "Du Quoin, Perry County, Illinois",
+        "note": "She was 63. Her Illinois death record names her father as Alex Craig, her mother as Nellie J. McCrary, and her spouse as Thomas S. Rushing. Buried at Mueller Hill Cemetery, Pinckneyville."
       },
-      "story": "Rueben’s mother, confirmed by the 1920 and 1930 censuses, the maiden-name match, and the Find a Grave memorial. Her parents are Alexander Craig and Ellen Jane McCrary, confirmed by the 1900 census and their marriage. She married Thomas S. Rushing on 4 Jul 1902."
+      "story": "Rueben’s mother, confirmed. The 1920 and 1930 censuses, Rueben’s mother’s maiden name, and Find a Grave agree. Her Illinois death record, for a death on 19 Apr 1947 in Du Quoin, names her father Alex Craig, her mother Nellie J. McCrary, and her spouse Thomas S. Rushing. That is a second proof of her parents, beside the 1900 census and their marriage. She married Thomas on 4 Jul 1902."
     },
     {
       "id": "jt-rushing",
@@ -2249,7 +2250,8 @@
         "fs-craig-mccrary-2",
         "fs-thomas-alice-marriage",
         "fs-fg-alice",
-        "fg-alice"
+        "fg-alice",
+        "fs-alice-death"
       ],
       "textCitations": [],
       "name": "Alexander Craig",
@@ -2259,7 +2261,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandfather",
       "relation": "Alice’s father",
-      "story": "Alice’s father, confirmed. The 1900 census of Beaucoup precinct lists Alexander Craig, born May 1844 in Illinois, wife Ellen, and daughter Alice, born April 1884. He married Ellen J. McCrary in 1883. Alice H. Craig married Thomas S. Rushing on 4 Jul 1902. An earlier wife, Clarissa McNeill, married in 1868, was the mother of Alice’s half-sister Harriet. Clarissa is not drawn. WikiTree names his parents as Joseph Craig and Rachel Couch. The Kentucky birthplaces fit, and that link is only a lead.",
+      "story": "Alice’s father, confirmed. The 1900 census of Beaucoup precinct lists Alexander Craig, born May 1844 in Illinois, wife Ellen, and daughter Alice, born April 1884. He married Ellen J. McCrary in 1883. Alice H. Craig married Thomas S. Rushing on 4 Jul 1902. An earlier wife, Clarissa McNeill, married in 1868, was the mother of Alice’s half-sister Harriet. Clarissa is not drawn. WikiTree names his parents as Joseph Craig and Rachel Couch. The Kentucky birthplaces fit, and that link is only a lead. Alice’s 1947 Illinois death record names her parents as Alex Craig and Nellie J. McCrary.",
       "birth": {
         "date": "17 May 1844",
         "place": "Winkle, Perry County, Illinois",
@@ -2279,7 +2281,8 @@
         "fs-1900-craig",
         "fs-1900-alice-craig",
         "fs-craig-mccrary",
-        "fs-craig-mccrary-2"
+        "fs-craig-mccrary-2",
+        "fs-alice-death"
       ],
       "textCitations": [],
       "name": "Ellen Jane “Nellie” (McCrary) Craig",
@@ -2292,7 +2295,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandmother",
       "relation": "Alice’s mother",
-      "story": "Alice’s mother, confirmed. She married Alexander Craig in 1883, and Alice was born in April 1884. The 1900 census lists her in his household with Alice and Alice’s sisters Rena, Ella, Maud, Estar, and Jane. Those sisters are not drawn.",
+      "story": "Alice’s mother, confirmed. She married Alexander Craig in 1883, and Alice was born in April 1884. The 1900 census lists her in his household with Alice and Alice’s sisters Rena, Ella, Maud, Estar, and Jane. Those sisters are not drawn. Alice’s 1947 Illinois death record names her parents as Alex Craig and Nellie J. McCrary.",
       "birth": {
         "date": "1863",
         "place": "Perry County, Illinois"
@@ -2386,7 +2389,8 @@
       "living": false,
       "inTree": true,
       "facts": [
-        "The Douglas County birth index lists Charles Andrew Wood, born 18 Sep 1885 in Tuscola, father Charles Wood, mother Dora Berry."
+        "The Douglas County birth index lists Charles Andrew Wood, born 18 Sep 1885 in Tuscola, father Charles Wood, mother Dora Berry.",
+        "His parents, Charles A. Wood and Dora Berry, are confirmed by the birth index, the 1880 and 1900 censuses, and his father’s Illinois death record."
       ],
       "sources": [
         "fs-1920-tuscola",
@@ -2394,7 +2398,10 @@
         "fs-marry-eva",
         "fg-charles-wood",
         "douglas-births",
-        "fs-numident-aileen"
+        "fs-numident-aileen",
+        "fs-1880-tuscola-wood",
+        "fs-1900-tuscola-wood",
+        "fs-death-charles-wood"
       ],
       "textCitations": [],
       "name": "Charles Andrew “Charlie” Wood",
@@ -2410,7 +2417,8 @@
       "relation": "Aileen’s probable father",
       "birth": {
         "date": "18 Sep 1885",
-        "place": "Tuscola, Douglas County, Illinois"
+        "place": "Tuscola, Douglas County, Illinois",
+        "note": "The Douglas County birth index and Find a Grave say 18 Sep 1885. The 1900 census says September 1886. The birth index is the date used here."
       },
       "death": {
         "date": "6 Feb 1955",
@@ -2457,26 +2465,34 @@
       "id": "charles-wood-sr",
       "living": false,
       "inTree": true,
-      "facts": [],
+      "facts": [
+        "In 1880 the household also includes Margaret, age 2, and an unnamed infant of one month. In 1900 it includes Maggie, 22, Cordelia, 20, Charlie, 14, and Samuel, 11. Those siblings are named only here.",
+        "The 1900 census says Charlie was born in September 1886. The birth index and Find a Grave say 18 Sep 1885."
+      ],
       "sources": [
         "douglas-births",
-        "fg-charles-wood"
+        "fg-charles-wood",
+        "fs-1880-tuscola-wood",
+        "fs-1900-tuscola-wood",
+        "fs-death-charles-wood"
       ],
       "textCitations": [],
       "name": "Charles Andrew Wood Sr.",
       "shortName": "Charles Andrew Wood Sr.",
       "fanName": "Charles Wood",
       "line": "wood",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandfather",
-      "relation": "Charles Andrew Wood’s probable father",
+      "relation": "Charles Andrew Wood’s father",
       "birth": {
-        "date": "1857"
+        "date": "May 1857",
+        "place": "Illinois",
+        "note": "The 1900 census says May 1857, and that his parents were born in Kentucky."
       },
       "death": {
         "date": "1903"
       },
-      "story": "The Douglas County birth index and Find a Grave name him, with Dora Berry, as the parents of Charles Andrew Wood, born 18 Sep 1885 in Tuscola."
+      "story": "Father of Charles Andrew Wood, confirmed. The Douglas County birth index names the father Charles Wood and the mother Dora Berry for the son born 18 Sep 1885 in Tuscola. The 1880 census of Tuscola lists Charles Wood, 23, a laborer born in Illinois, with wife Dora, 24. The 1900 census lists C. A. Wood, 43, born May 1857, married 23 years, with Dora and a son Charlie. An Illinois death record names Charles A. Wood’s spouse as Dora Berry."
     },
     {
       "id": "dora-berry-wood",
@@ -2485,7 +2501,10 @@
       "facts": [],
       "sources": [
         "douglas-births",
-        "fg-charles-wood"
+        "fg-charles-wood",
+        "fs-1880-tuscola-wood",
+        "fs-1900-tuscola-wood",
+        "fs-death-charles-wood"
       ],
       "textCitations": [],
       "name": "Dora M. (Berry) Wood",
@@ -2495,16 +2514,16 @@
         "Dora Berry"
       ],
       "line": "berry",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandmother",
-      "relation": "Charles Andrew Wood’s probable mother",
+      "relation": "Charles Andrew Wood’s mother",
       "birth": {
         "date": "1855"
       },
       "death": {
         "date": "1922"
       },
-      "story": "Named with Charles Wood as the mother of Charles Andrew Wood in the Douglas County birth index and on Find a Grave."
+      "story": "Mother of Charles Andrew Wood, confirmed. The birth index, the 1880 and 1900 Tuscola censuses, and an Illinois death record that names Charles A. Wood’s spouse as Dora Berry agree. She was 24 in 1880 and 43 in 1900. Find a Grave gives 1855–1922."
     },
     {
       "id": "anson-jones",
@@ -2569,7 +2588,8 @@
       "inTree": true,
       "facts": [
         "Children in the 1850 household, not drawn: Enoch D, Amanda A, Joel P, and Thomas S.",
-        "The 1894 biography says his father was Joseph Rushing, born in North Carolina, who died in Tennessee."
+        "The 1894 biography says his father was Joseph Rushing, born in North Carolina, who died in Tennessee.",
+        "Caution: the 1830 Anson County census has two men named Joel Rushing, while this Joel’s children were being born in Tennessee. Do not treat those entries as this household."
       ],
       "sources": [
         "fs-1850-joel",
@@ -2577,7 +2597,11 @@
         "fs-1860-joel",
         "fs-1870-joel",
         "bio-1894",
-        "genealogy-trails-1855"
+        "genealogy-trails-1855",
+        "fs-1830-anson-joel-1",
+        "fs-1830-anson-joel-2",
+        "fs-1840-perry-joel",
+        "fs-1840-henry-joel"
       ],
       "textCitations": [],
       "name": "Joel Rushing",
@@ -2596,7 +2620,7 @@
         "date": "10 Jul 1878",
         "place": "Pinckneyville, Perry County, Illinois"
       },
-      "story": "Probably John W. Rushing’s father. The 1850 census of Perry County lists Joel Rushing, 51, born in North Carolina, with Enoch D, Amanda A, Joel P, and Thomas S. He is in the 1855 state census and the 1860 and 1870 censuses, born in North Carolina each time. An 1894 county biography of his son Evan B. says Joel was born in North Carolina on 26 Dec 1799, came from Bedford County, Tennessee, to Perry County in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878. John W. is likely his son. By 1850 John had his own household, so no census puts them together. The 1880 census says John W.’s father was born in South Carolina and his mother in Tennessee, which does not match this North Carolina birth, and that conflict stays in the likely rating."
+      "story": "Probably John W. Rushing’s father. The 1850 census of Perry County lists Joel Rushing, 51, born in North Carolina, with Enoch D, Amanda A, Joel P, and Thomas S. He is in the 1855 state census and the 1860 and 1870 censuses, born in North Carolina each time. An 1894 county biography of his son Evan B. says Joel was born in North Carolina on 26 Dec 1799, came from Bedford County, Tennessee, to Perry County in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878. John W. is likely his son. By 1850 John had his own household, so no census puts them together. The 1880 census says John W.’s father was born in South Carolina and his mother in Tennessee, which does not match this North Carolina birth, and that conflict stays in the likely rating. A Joel Rushing is in Perry County in 1840, which fits the move to Illinois in 1833. Two Joel Rushing entries in Anson County, North Carolina, in 1830 may be a different man: his children were born in Tennessee from about 1824 to 1837. A Joel Rushing in Henry County, Tennessee, in 1840 is a different man, Joel Travis."
     },
     {
       "id": "susanna-haile",
@@ -2606,7 +2630,10 @@
       "sources": [
         "fs-haile-marriage",
         "werelate-joel-susanna",
-        "perry-marriages"
+        "perry-marriages",
+        "fs-haile-marriage-2",
+        "fs-haile-marriage-3",
+        "fs-haile-marriage-4"
       ],
       "textCitations": [],
       "name": "Susanna (Haile) Rushing",
@@ -2627,16 +2654,20 @@
         "date": "1843",
         "place": "Illinois"
       },
-      "story": "Probably Joel Rushing’s first wife and John W.’s mother. An Illinois county marriage record for one of Joel’s sons names the parents as Joel Rushing and Susanna Haile. The Perry County register also records Joel Rushing and Mrs. Martha Wells on 25 Nov 1850, after Susanna’s death."
+      "story": "Probably Joel Rushing’s first wife and John W.’s mother. Four Illinois marriage records for one of Joel’s sons name the parents as Joel Rushing and Susanna Haile. No Tennessee marriage of Joel and Susanna has been found. The Perry County register records Joel Rushing and Mrs. Martha Wells on 25 Nov 1850, after Susanna’s death."
     },
     {
       "id": "joseph-rushing-anson",
       "living": false,
       "inTree": true,
-      "facts": [],
+      "facts": [
+        "Caution: 1845 and 1840 are both given for his death. Neither record printed here is a will or a death certificate."
+      ],
       "sources": [
         "bio-1894",
-        "anson-historical"
+        "anson-historical",
+        "fs-1800-anson-joseph",
+        "fs-1810-anson-joseph"
       ],
       "textCitations": [],
       "name": "Joseph Rushing",
@@ -2651,11 +2682,11 @@
         "place": "Anson County, North Carolina"
       },
       "death": {
-        "date": "1845",
+        "date": "1845 or 1840",
         "place": "Bedford County, Tennessee",
-        "note": "The Anson County Historical Society says he and Martha are buried at Enon Cemetery, Bedford County. That burial is from their account."
+        "note": "The Anson County Historical Society says he died in 1845. A FamilySearch tree says 1840. Both put the death in Bedford County, Tennessee. The historical society says he and Martha are buried at Enon Cemetery. That burial is from their account."
       },
-      "story": "Probably Joel Rushing’s father. The 1894 biography says Joel’s father was Joseph Rushing, born in North Carolina, who died in Tennessee. The Anson County Historical Society, citing Find a Grave and a Deason researcher, gives a birth about 1774 in Anson County, a move to Bedford County, Tennessee, about 1812, and a death there in 1845. His wife is given as Martha Deason. That wife is only possible. WikiTree’s unsourced import names his parents as Robert Rushing and Jemima Jackson. That generation is a lead only."
+      "story": "Probably Joel Rushing’s father. The 1894 biography says Joel’s father was Joseph Rushing, born in North Carolina, who died in Tennessee. The Anson County Historical Society gives a birth about 1774 in Anson County, a move to Bedford County, Tennessee, about 1812, and a death there in 1845, with wife Martha Deason. Martha is only possible. The 1800 census of the Fayetteville district and the 1810 census list a Joseph Rushing in Anson County. The index gives name, place, and page only, and no will has been found, so those censuses fit an Anson County Joseph but do not name Joel as his son. The death year is unresolved: 1845 in the historical society’s account, and 1840 in the FamilySearch tree. WikiTree’s unsourced import names his parents as Robert Rushing and Jemima Jackson. That generation is a lead only."
     },
     {
       "id": "martha-deason",
@@ -3401,11 +3432,11 @@
       "children": [
         {
           "id": "charles-andrew-wood",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. The Douglas County birth index and Find a Grave name Charles Wood and Dora Berry as the parents of Charles Andrew Wood."
+      "confidence": "confirmed",
+      "note": "Confirmed. The Douglas County birth index, the 1880 and 1900 Tuscola censuses, and the Illinois death record naming spouse Dora Berry agree."
     },
     {
       "id": "u-anson-nancy",
@@ -3511,7 +3542,7 @@
     },
     {
       "title": "Earlier Rushing and Wood generations",
-      "text": "John W. as the son of Joel Rushing and Susanna Haile is likely, and the 1880 birthplace for his father does not match North Carolina. Joseph Rushing of Anson County is likely. Martha Deason is possible. Robert Rushing and Jemima Jackson are a lead only, and William Rushing and Mary Lively are not drawn. Joseph Craig and Rachel Couch are a lead only. Company E of the 65th Illinois Infantry remains a lead. Joseph E. Branscomb’s parents are unresolved. The Wood, Berry, Jones, and Vaughn generations stop where the birth index and the memorials stop."
+      "text": "Charles A. Wood and Dora Berry are confirmed. John W. as the son of Joel Rushing and Susanna Haile is likely, and the 1880 birthplace for his father does not match North Carolina. Two 1830 Anson County entries for a Joel Rushing may be a different man, because this Joel’s children were born in Tennessee. Joseph Rushing of Anson County is likely, and his death year is 1845 or 1840. Martha Deason is possible. Robert Rushing and Jemima Jackson are a lead only. Joseph Craig and Rachel Couch are a lead only. Company E of the 65th Illinois Infantry remains a lead. Joseph E. Branscomb’s parents are unresolved. The Jones and Vaughn generations stop where the memorials stop."
     },
     {
       "title": "Not found",
@@ -4787,6 +4818,130 @@
       "site": "Missouri Law Enforcement Memorial",
       "title": "Sheriff Joseph E. Branscomb, DeKalb County, end of watch 31 Jul 1865, gunfire",
       "url": "https://missourimemorial.com/roll/dekalbco/"
+    },
+    {
+      "id": "fs-alice-death",
+      "lines": [
+        "craig",
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois death record: Alice Craig Rushing, died 19 Apr 1947 in Du Quoin; father Alex Craig, mother Nellie J. McCrary, spouse Thomas S. Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:N7M7-7B5"
+    },
+    {
+      "id": "fs-1830-anson-joel-1",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1830 census, Anson County, North Carolina, page 70: a Joel Rushing. His children were born in Tennessee, so this may be a different man.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XH5M-XD1"
+    },
+    {
+      "id": "fs-1830-anson-joel-2",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1830 census, Anson County, North Carolina, page 103: a second Joel Rushing. This may be a different man.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XH5M-FH6"
+    },
+    {
+      "id": "fs-1840-perry-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1840 census, Perry County, Illinois, page 84: Joel Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XHBD-FMK"
+    },
+    {
+      "id": "fs-1840-henry-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1840 census, Henry County, Tennessee: a different Joel Rushing, Joel Travis, 1810–1892. Not this family.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XHY6-957"
+    },
+    {
+      "id": "fs-haile-marriage-2",
+      "lines": [
+        "haile",
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois marriage record of a son of Joel Rushing and Susanna Haile",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-DTT7"
+    },
+    {
+      "id": "fs-haile-marriage-3",
+      "lines": [
+        "haile",
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois marriage record of a son of Joel Rushing and Susanna Haile, third entry",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HSVC-KJN2"
+    },
+    {
+      "id": "fs-haile-marriage-4",
+      "lines": [
+        "haile",
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois marriage record of a son of Joel Rushing and Susanna Haile, fourth entry",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HSVC-KJ6Z"
+    },
+    {
+      "id": "fs-1800-anson-joseph",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1800 census, Anson County, North Carolina, Fayetteville district, page 220: Joseph Rushing. Name, place, and page only.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XHR8-FJH"
+    },
+    {
+      "id": "fs-1810-anson-joseph",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1810 census, Anson County, North Carolina, page 11: Joseph Rushing. Name, place, and page only.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XHLM-F8N"
+    },
+    {
+      "id": "fs-1880-tuscola-wood",
+      "lines": [
+        "wood",
+        "berry"
+      ],
+      "site": "FamilySearch",
+      "title": "1880 census, Tuscola, Douglas County: Charles Wood, 23, and Dora, 24",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXJ8-DNQ"
+    },
+    {
+      "id": "fs-1900-tuscola-wood",
+      "lines": [
+        "wood",
+        "berry"
+      ],
+      "site": "FamilySearch",
+      "title": "1900 census, Tuscola, Douglas County: C. A. Wood, born May 1857, with Dora and son Charlie",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MS7P-NB5"
+    },
+    {
+      "id": "fs-death-charles-wood",
+      "lines": [
+        "wood",
+        "berry"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois death record: Charles A. Wood, spouse Dora Berry",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:N3DH-2YB"
     }
   ],
   "notables": [

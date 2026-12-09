@@ -3,15 +3,15 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Charlie’s parents are probably Rueben Paris Rushing and Aileen (Wood) Rushing of Illinois, both of whom died in Northern California. Rueben’s parents, Thomas Sylvester Rushing and Alice (Craig) Rushing of Pinckneyville, are confirmed. Sharon’s parents are confirmed in a 1974 local history, and her Branscomb line runs back to the man who founded the town of Branscomb. Joleen is Charlie’s sister, not Sharon’s.",
-    "privacy": "Anyone with no death date who could still be alive is stored and shown as a name and a relationship only. No birth date, birth year, county, address, or record link is kept on that person.",
+    "summary": "Charlie Thomas Rushing is confirmed by the Social Security Death Index. His parents, Rueben and Aileen Rushing, are a very strong likely. From Rueben back, Thomas and Alice, Joel Thomas Rushing and Mollie Brooks, and Alexander and Ellen Craig are confirmed. The line then runs, as a likely or a lead, to Joel Rushing of North Carolina and Joseph Rushing of Anson County. Sharon is shown by name and relationship only.",
+    "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
   "lines": [
     {
       "id": "rushing",
       "name": "Rushing",
-      "blurb": "Charlie, then Rueben and the Pinckneyville Rushings. His parents are likely, not confirmed."
+      "blurb": "From Charlie back through Pinckneyville to Anson County, North Carolina. Charlie’s parents are a very strong likely."
     },
     {
       "id": "wood",
@@ -21,7 +21,7 @@
     {
       "id": "craig",
       "name": "Craig",
-      "blurb": "Alice Hamilton Craig, Rueben’s mother."
+      "blurb": "Alexander Craig and Ellen McCrary, Alice’s parents, confirmed."
     },
     {
       "id": "brooks",
@@ -127,6 +127,26 @@
       "id": "montemayor",
       "name": "Montemayor",
       "blurb": "A lead only, for Jesus Solis’s possible mother."
+    },
+    {
+      "id": "haile",
+      "name": "Haile",
+      "blurb": "Susanna Haile, Joel Rushing’s probable wife."
+    },
+    {
+      "id": "deason",
+      "name": "Deason",
+      "blurb": "Martha Deason, a possible wife of Joseph Rushing."
+    },
+    {
+      "id": "jackson",
+      "name": "Jackson",
+      "blurb": "Jemima Jackson, a lead only."
+    },
+    {
+      "id": "couch",
+      "name": "Couch",
+      "blurb": "Rachel Couch, a lead only."
     }
   ],
   "people": [
@@ -306,18 +326,18 @@
       "relation": "Father's father",
       "birth": {
         "date": "18 Apr 1939",
-        "note": "The date is from the Social Security Death Index. He is not in the California Birth Index for 1939, and his Social Security number was issued in California. A matching child, Charles T in 1940 and Thomas in 1950, is in the Illinois censuses with Rueben and Aileen Rushing. No Illinois birth certificate was found, so the place is the census match, not a birth record.",
+        "note": "The Social Security Death Index gives the full name Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, last residence San Joaquin County. He is not in the California Birth Index for 1939. The 1940 census, taken 1 Apr 1940, lists Charles T Rushing, son, age 0, born in Illinois, with Rueben and Aileen in Le Roy. Age 0 on that date means a birth between April 1939 and March 1940, which fits 18 Apr 1939. No Illinois birth certificate was found, so the place is the census match.",
         "place": "Illinois"
       },
       "death": {
         "date": "13 Feb 2008",
         "place": "Stockton, San Joaquin County, California",
-        "note": "He was 68. The Social Security Death Index marks the death “P”, meaning a death certificate was seen. Last residence California, ZIP 95203 (Stockton). FamilySearch’s copy of the SSDI lists the last residence as San Joaquin County."
+        "note": "The Social Security Death Index lists Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, last residence San Joaquin County. The death is marked “P”, meaning a death certificate was seen. He was 68."
       },
-      "story": "Father of Brent and Bart, and husband of Sharon, who was born a Branscomb and later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents are probably Rueben Paris “Joe” Rushing and Aileen W. (Wood) Rushing of Illinois. That link is likely, and strong, not confirmed: no document names the Stockton Charlie as their son.",
+      "story": "Father of Brent and Bart, and husband of Sharon, whose maiden name is Branscomb and who later used Adkins. Jordon confirmed on 8 Dec 2026 that this is his grandfather. The Social Security Death Index gives the full name Charlie Thomas Rushing, 18 Apr 1939 to 13 Feb 2008, San Joaquin County. A public-records collection lists him in Stockton from about 1989 to 2007, also under Tom, Charlie T, and Thomas. His parents are probably Rueben Paris “Joe” Rushing and Aileen W. (Wood) Rushing of Illinois. That link is likely, and very strong, not confirmed: no single record names the Stockton Charlie as their son.",
       "facts": [
         "Aliases include Charlie Thomas Rushing, Tom T Rushing, Charlie T, Charles T, and Thomas.",
-        "Why Rueben and Aileen are the likely parents: the 1940 child is Charles T Rushing and the 1950 child is Thomas, age 10, which fits a birth on 18 Apr 1939. Joleen, whom Jordon confirms is a Rushing, is in the same household. Both parents later died in Northern California, Rueben in Sonoma County and Aileen in Sacramento, while Charlie lived and died in Stockton. “Charlie” probably honors his maternal grandfather, Charlie A. Wood.",
+        "Why Rueben and Aileen are the likely parents, and the match is very strong: the 1940 census lists Charles T, age 0, born in Illinois, which fits 18 Apr 1939. The 1950 census lists Thomas, age 10. The Stockton man is Charlie Thomas Rushing, born that day. Joleen, whom Jordon confirms is a Rushing, is in the same 1950 household. Both parents died in Northern California. “Charlie” probably honors his maternal grandfather, Charlie A. Wood. No competing Charles T. Rushing born in 1939 has turned up.",
         "What is still missing is a record that names the Stockton Charlie as their son, such as his obituary, an Illinois birth record, or a Social Security application.",
         "The people-search listing “Tom Charlie Rushing, Age 68 (Deceased)”, Stockton, mentions past locations in San Jose, Daly City, and Lemoore. Brent, Bart, and Sharon are not listed. The one relative it names is Jeannette Caldwell. Her relationship is not stated.",
         "No Stockton obituary turned up on Legacy.com, Echovita, Dignity Memorial, or obituariesonthenet. The Stockton Record returned a payment-required error, and Tributearchive returned 403.",
@@ -345,7 +365,6 @@
         }
       ],
       "sources": [
-        "fs-divorce-charlie",
         "fs-ssdi",
         "fs-public-records",
         "archive-ssdi",
@@ -385,7 +404,7 @@
       "confidence": "confirmed",
       "role": "Paternal grandmother",
       "relation": "Father's mother",
-      "story": "Jordon’s paternal grandmother. Her maiden name is Branscomb, and she later used Adkins. Kate Mayo’s local history lists her as the daughter of Everett and Elizabeth Branscomb and as Mrs. Thomas Rushing. Her brother Ernie was confirmed by Jordon. Joleen is Charlie’s sister, so she is Sharon’s sister-in-law, not her sister.",
+      "story": "Jordon’s paternal grandmother. Her maiden name is Branscomb, and she later used Adkins. She is the daughter of Everett and Elizabeth Branscomb, and Charlie’s wife. Her brother is Ernie. Joleen is Charlie’s sister, so she is Sharon’s sister-in-law.",
       "namedBy": "Jordon",
       "inTree": true
     },
@@ -901,33 +920,34 @@
     },
     {
       "id": "joseph-e-branscomb",
-      "name": "Joseph E. Branscomb",
+      "name": "Sheriff Joseph E. Branscomb",
       "shortName": "Joseph E. Branscomb",
       "fanName": "Joseph E.",
       "living": false,
       "line": "branscomb",
-      "confidence": "possible",
+      "confidence": "likely",
       "role": "5th great-grandfather",
-      "relation": "Possible father of Benjamin Franklin",
+      "relation": "Benjamin Franklin’s probable father",
       "birth": {
         "place": "Henry County, Virginia",
-        "note": "The family story says he came from Virginia by way of Ohio, Illinois, Iowa, and Missouri."
+        "note": "The 1914 county history gives the birthplace. A birth year from a family blog is not used."
       },
       "death": {
-        "date": "1865",
-        "place": "Missouri",
-        "note": "The 1914 history says he was assassinated in Missouri a few days before Lincoln’s assassination."
+        "date": "31 Jul 1865",
+        "place": "DeKalb County, Missouri",
+        "note": "The Missouri Law Enforcement Memorial lists Sheriff Joseph E. Branscomb, end of watch 31 Jul 1865, killed by gunfire."
       },
-      "story": "Named in the 1914 county history as Benjamin Franklin Branscomb’s father. The history says he was assassinated in Missouri a few days before Lincoln’s assassination, in 1865. Ernie’s blog, which he describes as unverified, adds that Joseph was born in 1813, married Diana Pierce in Jackson County, Ohio, about 1835, lived in Knox County, Illinois, Dubuque, Iowa in 1854, and De Kalb County, Missouri in 1856, where he was sheriff, and that a rival story puts the killing in Grass Valley, California. Those extras stay unverified.",
+      "story": "Probably Benjamin Franklin Branscomb’s father. The 1914 county history names Joseph E. Branscomb, born in Henry County, Virginia, as Benjamin’s father and says he was killed in Missouri in 1865. The Missouri Law Enforcement Memorial lists him as sheriff of DeKalb County, end of watch 31 Jul 1865, gunfire. His own parents are unresolved. One account names Edmond Branscom, and another names Benjamin J. Branscomb and Tabitha Seward. Both are leads only, so neither is drawn.",
       "sources": [
         "county-history",
-        "ernie-genealogy"
+        "ernie-genealogy",
+        "mo-memorial"
       ],
       "inTree": true,
       "facts": [
-        "Born in Henry County, Virginia, according to the 1914 history. The family story says he came from Virginia by way of Ohio, Illinois, Iowa, and Missouri.",
-        "Ernie also says Joseph was the son of an Edmond Branscom born in the late 1700s. That claim is part of the unverified blog account and is not drawn as a further generation."
-      ]
+        "Diana (Pierce) Branscomb is named with him in the 1914 history. Her identification stays possible."
+      ],
+      "notable": "Sheriff"
     },
     {
       "id": "diana-pierce",
@@ -2111,7 +2131,9 @@
         "fs-1920-swanwick",
         "fs-1930-pinckneyville",
         "fs-cadeath-rueben",
-        "fg-alice"
+        "fg-alice",
+        "fs-1900-alice-craig",
+        "fs-thomas-alice-marriage"
       ],
       "textCitations": [],
       "name": "Alice Hamilton (Craig) Rushing",
@@ -2132,15 +2154,16 @@
         "place": "Du Quoin, Illinois",
         "note": "Buried at Mueller Hill Cemetery, Pinckneyville. The California Death Index gives Rueben’s mother’s maiden name as Craig."
       },
-      "story": "Rueben’s mother, confirmed by the 1920 and 1930 censuses, the maiden-name match, and the Find a Grave memorial. The memorial names her parents as Alexander Craig and Ellen Jane “Nellie” (McCrary) Craig. That further link was not checked and is only possible."
+      "story": "Rueben’s mother, confirmed by the 1920 and 1930 censuses, the maiden-name match, and the Find a Grave memorial. Her parents are Alexander Craig and Ellen Jane McCrary, confirmed by the 1900 census and their marriage. She married Thomas S. Rushing on 4 Jul 1902."
     },
     {
       "id": "jt-rushing",
       "living": false,
       "inTree": true,
       "facts": [
-        "Other children in Mollie’s 1900 household, not drawn: Joseph A, Martha J, Sidney A, Enoch R, Walter S, Lena M, and Reuben E. No death dates were found for them.",
-        "Other children in John and Mary’s censuses, not drawn: Enoch, Robert, and Sarah Ann. Sarah Ann married John Henry Miller in 1883."
+        "The Illinois marriage record is 21 Oct 1879, Perry County, Joel T. Rushing and Mollie Brooks.",
+        "Other children in Mollie’s 1900 household, not drawn: Joseph A, Martha J, Sidney A, Enoch R, Walter S, Lena M, and Reuben E.",
+        "The 1860 census lists Joel, age 1, and the 1870 census lists Thomas, age 11, in the home of John W. and Mary. That parent link is likely."
       ],
       "sources": [
         "fg-jt",
@@ -2148,7 +2171,11 @@
         "fs-1900-mollie",
         "fs-1860-john",
         "fs-1870-john",
-        "fs-sarah-marriage"
+        "fs-sarah-marriage",
+        "fs-jt-mollie-marriage",
+        "fs-1880-joel",
+        "sbn-jt-mollie",
+        "il-marriage-index"
       ],
       "textCitations": [],
       "name": "Joel Thomas “J.T.” Rushing",
@@ -2159,9 +2186,9 @@
         "Joel/Joseph Thomas Rushing"
       ],
       "line": "rushing",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandfather",
-      "relation": "Thomas Sylvester’s probable father",
+      "relation": "Thomas Sylvester’s father",
       "birth": {
         "date": "12 Oct 1858",
         "place": "Perry County, Illinois"
@@ -2171,7 +2198,7 @@
         "place": "Perry County, Illinois",
         "note": "Buried at Swanwick Bethel Cemetery."
       },
-      "story": "Probably Thomas Sylvester’s father, and Mollie’s husband. The 1900 census confirms Thomas in Mollie’s household. J.T. had already died, so Find a Grave is what names him as the father. That father link is likely. The 1860 census lists a Joel, age 1, in the home of John W. and Mary Rushing, and the 1870 census lists a Thomas, age 11, in the same home. Joel, born about 1859, fits a birth on 12 Oct 1858, and Thomas fits Joel Thomas going by his middle name. His sister Sarah Ann’s 1883 marriage names her parents as John W. Rushing and Mary Murphy."
+      "story": "Thomas Sylvester’s father, confirmed. He married Mollie Brooks on 21 Oct 1879 in Perry County. The 1880 census of Grand Cote lists Joel, 21, born in Illinois, father born in Tennessee and mother born in Illinois, with wife Mary E, 18. The 1900 census lists their son Thomas S in Mollie’s household, and Walter Rushing’s Social Security application names his parents as Joel T. Rushing and Mary E. Brooks. Thomas was born 17 months after the wedding. His own parents, John W. Rushing and Mary Murphy, are likely."
     },
     {
       "id": "mary-brooks-rushing",
@@ -2183,7 +2210,9 @@
       "sources": [
         "fg-mollie",
         "fs-1900-mollie",
-        "fs-1920-swanwick"
+        "fs-1920-swanwick",
+        "fs-jt-mollie-marriage",
+        "sbn-jt-mollie"
       ],
       "textCitations": [],
       "name": "Mary E. “Mollie” (Brooks) Rushing",
@@ -2194,9 +2223,9 @@
         "Mary E. Ragland"
       ],
       "line": "brooks",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandmother",
-      "relation": "Thomas Sylvester’s probable mother",
+      "relation": "Thomas Sylvester’s mother",
       "birth": {
         "date": "Dec 1861 or 24 Dec 1862",
         "place": "Illinois",
@@ -2206,7 +2235,7 @@
         "date": "8 Aug 1938",
         "note": "Later Ragland. Buried at Swanwick Bethel Cemetery."
       },
-      "story": "Thomas Sylvester’s mother, later Ragland. The 1900 census of Swanwick precinct lists Mollie Rushing, head, age 39, born December 1861 in Illinois, widowed, with eight children born and eight living. Thomas S, 19, born March 1881, is in that household, which matches his Find a Grave birth. That mother-and-son link is confirmed. J.T. as her husband, and as Thomas’s father, is likely. Her own parents were born in Tennessee. Find a Grave names them only as possibly Marshall Brooks and Nancy (Quillman) Brooks, so they are not drawn."
+      "story": "Thomas Sylvester’s mother, confirmed, later Ragland. She married Joel Thomas Rushing on 21 Oct 1879. The 1900 census of Swanwick precinct lists her as a widowed head, born in Illinois, with son Thomas S, 19, born March 1881. Walter Rushing’s Social Security application names Mary E. Brooks as his mother. The 1920 census said Thomas’s mother was born in Missouri. The 1900 census and Find a Grave say Illinois, so that 1920 entry is the outlier. Her own parents were born in Tennessee. Find a Grave names them only as possibly Marshall Brooks and Nancy (Quillman) Brooks, so they are not drawn."
     },
     {
       "id": "alexander-craig",
@@ -2214,6 +2243,12 @@
       "inTree": true,
       "facts": [],
       "sources": [
+        "fs-1900-craig",
+        "fs-1900-alice-craig",
+        "fs-craig-mccrary",
+        "fs-craig-mccrary-2",
+        "fs-thomas-alice-marriage",
+        "fs-fg-alice",
         "fg-alice"
       ],
       "textCitations": [],
@@ -2221,10 +2256,19 @@
       "shortName": "Alexander Craig",
       "fanName": "Alexander",
       "line": "craig",
-      "confidence": "possible",
+      "confidence": "confirmed",
       "role": "3rd great-grandfather",
-      "relation": "Alice’s possible father",
-      "story": "Named on Alice’s Find a Grave memorial as her father. Dates were not checked, so none are given."
+      "relation": "Alice’s father",
+      "story": "Alice’s father, confirmed. The 1900 census of Beaucoup precinct lists Alexander Craig, born May 1844 in Illinois, wife Ellen, and daughter Alice, born April 1884. He married Ellen J. McCrary in 1883. Alice H. Craig married Thomas S. Rushing on 4 Jul 1902. An earlier wife, Clarissa McNeill, married in 1868, was the mother of Alice’s half-sister Harriet. Clarissa is not drawn. WikiTree names his parents as Joseph Craig and Rachel Couch. The Kentucky birthplaces fit, and that link is only a lead.",
+      "birth": {
+        "date": "17 May 1844",
+        "place": "Winkle, Perry County, Illinois",
+        "note": "The 1900 census says he was born in May 1844 in Illinois, and that his parents were born in Kentucky."
+      },
+      "death": {
+        "date": "16 Aug 1923",
+        "place": "Swanwick, Perry County, Illinois"
+      }
     },
     {
       "id": "ellen-mccrary-craig",
@@ -2232,7 +2276,10 @@
       "inTree": true,
       "facts": [],
       "sources": [
-        "fg-alice"
+        "fs-1900-craig",
+        "fs-1900-alice-craig",
+        "fs-craig-mccrary",
+        "fs-craig-mccrary-2"
       ],
       "textCitations": [],
       "name": "Ellen Jane “Nellie” (McCrary) Craig",
@@ -2242,10 +2289,18 @@
         "Nellie McCrary"
       ],
       "line": "mccrary",
-      "confidence": "possible",
+      "confidence": "confirmed",
       "role": "3rd great-grandmother",
-      "relation": "Alice’s possible mother",
-      "story": "Named on Alice’s Find a Grave memorial as her mother. Dates were not checked, so none are given."
+      "relation": "Alice’s mother",
+      "story": "Alice’s mother, confirmed. She married Alexander Craig in 1883, and Alice was born in April 1884. The 1900 census lists her in his household with Alice and Alice’s sisters Rena, Ella, Maud, Estar, and Jane. Those sisters are not drawn.",
+      "birth": {
+        "date": "1863",
+        "place": "Perry County, Illinois"
+      },
+      "death": {
+        "date": "1945",
+        "place": "Perry County, Illinois"
+      }
     },
     {
       "id": "john-w-rushing",
@@ -2253,7 +2308,8 @@
       "inTree": true,
       "facts": [
         "The 1860 household is in township 4 south, range 4 west, Perry County. Joel, about age 1, fits J.T., born 12 Oct 1858.",
-        "The memorial gives a marriage to Mary C. Murphy on 18 Jan 1844. That date is on the memorial, not a marriage record found here. Their daughter Sarah Ann’s 1883 marriage names the parents as John W. Rushing and Mary Murphy."
+        "The Perry County marriage register records John W. Rushing and Mary Murphy on 18 Jan 1844. Their daughter Sarah Ann’s 1883 marriage names the same parents.",
+        "By 1850 he had his own household, so no census shows him in Joel Rushing’s house. The link to Joel and Susanna Haile is likely."
       ],
       "sources": [
         "fs-1860-john",
@@ -2264,7 +2320,9 @@
         "fg-john",
         "grand-cote-1883",
         "fs-cw-john",
-        "ilgen-65th"
+        "ilgen-65th",
+        "perry-marriages",
+        "fs-1850-john"
       ],
       "textCitations": [],
       "name": "Pvt. John W. Rushing",
@@ -2504,6 +2562,223 @@
         "place": "Bond County, Illinois"
       },
       "story": "Find a Grave for Eva lists Nancy Ellen (Vaughn) Jones as Eva’s mother. Nancy’s memorial transcribes the Illinois death index and names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Those parents were not checked further and are not drawn."
+    },
+    {
+      "id": "joel-rushing-1799",
+      "living": false,
+      "inTree": true,
+      "facts": [
+        "Children in the 1850 household, not drawn: Enoch D, Amanda A, Joel P, and Thomas S.",
+        "The 1894 biography says his father was Joseph Rushing, born in North Carolina, who died in Tennessee."
+      ],
+      "sources": [
+        "fs-1850-joel",
+        "fs-1855-joel",
+        "fs-1860-joel",
+        "fs-1870-joel",
+        "bio-1894",
+        "genealogy-trails-1855"
+      ],
+      "textCitations": [],
+      "name": "Joel Rushing",
+      "shortName": "Joel Rushing",
+      "fanName": "Joel",
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "5th great-grandfather",
+      "relation": "John W.’s probable father",
+      "notable": "County commissioner",
+      "birth": {
+        "date": "26 Dec 1799",
+        "place": "North Carolina"
+      },
+      "death": {
+        "date": "10 Jul 1878",
+        "place": "Pinckneyville, Perry County, Illinois"
+      },
+      "story": "Probably John W. Rushing’s father. The 1850 census of Perry County lists Joel Rushing, 51, born in North Carolina, with Enoch D, Amanda A, Joel P, and Thomas S. He is in the 1855 state census and the 1860 and 1870 censuses, born in North Carolina each time. An 1894 county biography of his son Evan B. says Joel was born in North Carolina on 26 Dec 1799, came from Bedford County, Tennessee, to Perry County in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878. John W. is likely his son. By 1850 John had his own household, so no census puts them together. The 1880 census says John W.’s father was born in South Carolina and his mother in Tennessee, which does not match this North Carolina birth, and that conflict stays in the likely rating."
+    },
+    {
+      "id": "susanna-haile",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fs-haile-marriage",
+        "werelate-joel-susanna",
+        "perry-marriages"
+      ],
+      "textCitations": [],
+      "name": "Susanna (Haile) Rushing",
+      "shortName": "Susanna (Haile) Rushing",
+      "fanName": "Susanna",
+      "aka": [
+        "Susanna Haile"
+      ],
+      "line": "haile",
+      "confidence": "likely",
+      "role": "5th great-grandmother",
+      "relation": "John W.’s probable mother",
+      "birth": {
+        "date": "about 1800",
+        "place": "Tennessee"
+      },
+      "death": {
+        "date": "1843",
+        "place": "Illinois"
+      },
+      "story": "Probably Joel Rushing’s first wife and John W.’s mother. An Illinois county marriage record for one of Joel’s sons names the parents as Joel Rushing and Susanna Haile. The Perry County register also records Joel Rushing and Mrs. Martha Wells on 25 Nov 1850, after Susanna’s death."
+    },
+    {
+      "id": "joseph-rushing-anson",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "bio-1894",
+        "anson-historical"
+      ],
+      "textCitations": [],
+      "name": "Joseph Rushing",
+      "shortName": "Joseph Rushing",
+      "fanName": "Joseph",
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "6th great-grandfather",
+      "relation": "Joel’s probable father",
+      "birth": {
+        "date": "about 1774",
+        "place": "Anson County, North Carolina"
+      },
+      "death": {
+        "date": "1845",
+        "place": "Bedford County, Tennessee",
+        "note": "The Anson County Historical Society says he and Martha are buried at Enon Cemetery, Bedford County. That burial is from their account."
+      },
+      "story": "Probably Joel Rushing’s father. The 1894 biography says Joel’s father was Joseph Rushing, born in North Carolina, who died in Tennessee. The Anson County Historical Society, citing Find a Grave and a Deason researcher, gives a birth about 1774 in Anson County, a move to Bedford County, Tennessee, about 1812, and a death there in 1845. His wife is given as Martha Deason. That wife is only possible. WikiTree’s unsourced import names his parents as Robert Rushing and Jemima Jackson. That generation is a lead only."
+    },
+    {
+      "id": "martha-deason",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "anson-historical"
+      ],
+      "textCitations": [],
+      "name": "Martha (Deason) Rushing",
+      "shortName": "Martha (Deason) Rushing",
+      "fanName": "Martha",
+      "aka": [
+        "Martha Deason"
+      ],
+      "line": "deason",
+      "confidence": "possible",
+      "role": "6th great-grandmother",
+      "relation": "Joel’s possible mother",
+      "birth": {
+        "place": "Anson County, North Carolina"
+      },
+      "story": "Named by the Anson County Historical Society, citing Find a Grave and a Deason researcher, as Joseph Rushing’s wife. Possible, not confirmed."
+    },
+    {
+      "id": "robert-rushing",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "wikitree-rushing"
+      ],
+      "textCitations": [],
+      "name": "Robert Rushing",
+      "shortName": "Robert Rushing",
+      "fanName": "Robert",
+      "line": "rushing",
+      "confidence": "lead",
+      "role": "7th great-grandfather",
+      "relation": "Lead only: Joseph’s father",
+      "birth": {
+        "date": "about 1754"
+      },
+      "death": {
+        "date": "1836",
+        "place": "Anson County, North Carolina"
+      },
+      "story": "A lead only. WikiTree’s unsourced import names him, with Jemima Jackson, as Joseph Rushing’s parents. The same import names his parents as William Rushing and Mary Lively. Those two were not checked, so they are not drawn."
+    },
+    {
+      "id": "jemima-jackson",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "wikitree-rushing"
+      ],
+      "textCitations": [],
+      "name": "Jemima (Jackson) Rushing",
+      "shortName": "Jemima (Jackson) Rushing",
+      "fanName": "Jemima",
+      "aka": [
+        "Jemima Jackson"
+      ],
+      "line": "jackson",
+      "confidence": "lead",
+      "role": "7th great-grandmother",
+      "relation": "Lead only: Joseph’s mother",
+      "story": "Named with Robert Rushing in the same unsourced WikiTree import. A lead only."
+    },
+    {
+      "id": "joseph-craig",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "wikitree-craig"
+      ],
+      "textCitations": [],
+      "name": "Joseph Craig",
+      "shortName": "Joseph Craig",
+      "fanName": "Joseph Craig",
+      "line": "craig",
+      "confidence": "lead",
+      "role": "4th great-grandfather",
+      "relation": "Lead only: Alexander’s father",
+      "birth": {
+        "date": "1811",
+        "place": "Woodford County, Kentucky"
+      },
+      "death": {
+        "date": "1891"
+      },
+      "story": "A lead only. WikiTree names him, with Rachel Couch, as Alexander Craig’s parents. The 1900 census says Alexander’s parents were born in Kentucky, which fits a Kentucky birth, and nothing further was checked."
+    },
+    {
+      "id": "rachel-couch",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "wikitree-craig"
+      ],
+      "textCitations": [],
+      "name": "Rachel (Couch) Craig",
+      "shortName": "Rachel (Couch) Craig",
+      "fanName": "Rachel",
+      "aka": [
+        "Rachel Couch"
+      ],
+      "line": "couch",
+      "confidence": "lead",
+      "role": "4th great-grandmother",
+      "relation": "Lead only: Alexander’s mother",
+      "birth": {
+        "date": "1821"
+      },
+      "death": {
+        "date": "1845",
+        "place": "Randolph County, Illinois"
+      },
+      "story": "Named with Joseph Craig in the same WikiTree account. A lead only. The dates are the tree’s dates and were not checked."
     }
   ],
   "unions": [
@@ -2551,14 +2826,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "The California Divorce Index proves Charlie and Sharon were married. No marriage record was found; it was probably before 1960 or outside California. Mayo in 1974 calls Sharon “Mrs. Thomas Rushing”, so they were married by then.",
-      "events": [
-        {
-          "label": "Divorce",
-          "confidence": "confirmed",
-          "text": "December 1970, San Francisco. The index names Charlie T Rushing and ex-spouse Sharon D. Branscomb. Sharon has a matching entry in the same index."
-        }
-      ]
+      "note": "Jordon names Sharon as Charlie’s wife and as the mother of Brent and Bart. A published local history calls her Mrs. Thomas Rushing. No marriage record was found."
     },
     {
       "id": "u-jerry-lucky",
@@ -2715,11 +2983,11 @@
       "children": [
         {
           "id": "benjamin-franklin-branscomb",
-          "confidence": "possible"
+          "confidence": "likely"
         }
       ],
-      "confidence": "possible",
-      "note": "The 1914 county history names them as Benjamin’s parents. Marked possible."
+      "confidence": "likely",
+      "note": "Likely for Joseph, from the 1914 history and the Missouri memorial. Diana (Pierce) remains possible."
     },
     {
       "id": "u-bill-augusta",
@@ -3034,7 +3302,14 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. Two censuses, Rueben’s mother’s maiden name Craig, and the Find a Grave memorial agree."
+      "note": "Confirmed. Two censuses, Rueben’s mother’s maiden name Craig, and the Find a Grave memorial agree.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "4 Jul 1902. Thomas S. Rushing and Alice H. Craig."
+        }
+      ]
     },
     {
       "id": "u-jt-mary",
@@ -3045,11 +3320,18 @@
       "children": [
         {
           "id": "thomas-sylvester-rushing",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely for J.T. as the father. The 1900 census confirms Thomas in the household of his widowed mother, Mollie, born in Illinois. The 1920 census said his mother was born in Missouri. That entry is the outlier."
+      "confidence": "confirmed",
+      "note": "Confirmed. The 21 Oct 1879 marriage, the 1880 household, the 1900 census, and Walter Rushing’s Social Security application agree.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "21 Oct 1879, Perry County, Illinois. Joel T. Rushing and Mollie Brooks."
+        }
+      ]
     },
     {
       "id": "u-alexander-ellen",
@@ -3060,11 +3342,18 @@
       "children": [
         {
           "id": "alice-craig-rushing",
-          "confidence": "possible"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "possible",
-      "note": "Possible. Named on Alice’s memorial. Dates were not checked."
+      "confidence": "confirmed",
+      "note": "Confirmed. The 1900 census lists Alice in their household, and the marriage records name Alexander Craig and Ellen J. McCrary.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "confirmed",
+          "text": "1883. Alexander Craig and Ellen J. McCrary. Two index entries."
+        }
+      ]
     },
     {
       "id": "u-john-mary",
@@ -3132,12 +3421,72 @@
       ],
       "confidence": "likely",
       "note": "Likely. Nancy’s memorial transcribes the Illinois death index and names Anson L. (Lucius) Jones as her husband. Eva’s memorial names Nancy as her mother."
+    },
+    {
+      "id": "u-joel-susanna",
+      "partners": [
+        "joel-rushing-1799",
+        "susanna-haile"
+      ],
+      "children": [
+        {
+          "id": "john-w-rushing",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. A son’s marriage record names Joel Rushing and Susanna Haile. No census shows John W. in Joel’s household, and the 1880 birthplace for John W.’s father does not match North Carolina."
+    },
+    {
+      "id": "u-joseph-martha",
+      "partners": [
+        "joseph-rushing-anson",
+        "martha-deason"
+      ],
+      "children": [
+        {
+          "id": "joel-rushing-1799",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Joseph as Joel’s father is likely, from the 1894 biography. Martha Deason is only possible."
+    },
+    {
+      "id": "u-robert-jemima",
+      "partners": [
+        "robert-rushing",
+        "jemima-jackson"
+      ],
+      "children": [
+        {
+          "id": "joseph-rushing-anson",
+          "confidence": "lead"
+        }
+      ],
+      "confidence": "lead",
+      "note": "Lead only. An unsourced WikiTree import. William Rushing and Mary Lively, named there as the next generation, are not drawn."
+    },
+    {
+      "id": "u-joseph-rachel",
+      "partners": [
+        "joseph-craig",
+        "rachel-couch"
+      ],
+      "children": [
+        {
+          "id": "alexander-craig",
+          "confidence": "lead"
+        }
+      ],
+      "confidence": "lead",
+      "note": "Lead only. WikiTree names them as Alexander’s parents. The 1900 census says those parents were born in Kentucky."
     }
   ],
   "story": [
     "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Germany, managed the Rancho Primero ranch, and ran a service station.",
     "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California.",
-    "Jordon’s grandfather Charlie’s family were probably Illinois people. Rueben Rushing, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen Wood came from Tuscola. His Rushing ancestors lived in Perry County for at least three generations before him, and one of them, John W. Rushing, was born in Tennessee in 1824. They lived in Le Roy in 1940 and in Piatt County in 1950, and both ended up in Northern California."
+    "Jordon’s grandfather Charlie’s family were probably Illinois people, and before that North Carolina people. Rueben Rushing, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen Wood came from Tuscola. Joel Thomas Rushing and Mollie Brooks are confirmed, and the line goes back through John W. Rushing, born in Tennessee in 1824, to Joel Rushing, born in North Carolina in 1799."
   ],
   "questions": [
     "Do the names Rueben and Aileen Rushing, Le Roy or Piatt County, Illinois, Pinckneyville, or Tuscola ring a bell? Did Grandpa Charlie ever say he grew up in Illinois, or mention a sister Joleen?",
@@ -3162,7 +3511,7 @@
     },
     {
       "title": "Earlier Rushing and Wood generations",
-      "text": "J.T. as the son of John W. Rushing and Mary Murphy is likely, from the 1860 and 1870 censuses and the 1883 marriage of his sister Sarah. Service in Company E of the 65th Illinois Infantry is a lead only. Find a Grave names John W.’s parents as Joel Rushing and Susanna (Haile). That generation was not checked. Alexander Craig and Ellen Jane McCrary are possible, and their dates were not checked. The Wood, Berry, Jones, and Vaughn generations stop where the birth index and the memorials stop."
+      "text": "John W. as the son of Joel Rushing and Susanna Haile is likely, and the 1880 birthplace for his father does not match North Carolina. Joseph Rushing of Anson County is likely. Martha Deason is possible. Robert Rushing and Jemima Jackson are a lead only, and William Rushing and Mary Lively are not drawn. Joseph Craig and Rachel Couch are a lead only. Company E of the 65th Illinois Infantry remains a lead. Joseph E. Branscomb’s parents are unresolved. The Wood, Berry, Jones, and Vaughn generations stop where the birth index and the memorials stop."
     },
     {
       "title": "Not found",
@@ -3171,10 +3520,6 @@
     {
       "title": "Charlie’s obituary",
       "text": "The 2008 SSDI record gives the death date, but no obituary was found. The Stockton Record returned a payment-required error and Tributearchive returned 403. An obituary from about 14–20 Feb 2008 could name his parents."
-    },
-    {
-      "title": "Charlie and Sharon’s marriage record",
-      "text": "Their divorce is documented, but no marriage record was found. It was probably before 1960 or outside California. Mayo in 1974 calls Sharon “Mrs. Thomas Rushing”, so they were married by then."
     },
     {
       "title": "A 1986 obituary naming “Elsie Branscomb, Garberville” as a sister",
@@ -3199,6 +3544,10 @@
     {
       "title": "Augusta Rathjens",
       "text": "Her birthplace (Lorraine or Denmark) and death year (1953 or 1957) conflict, and her parents are unknown."
+    },
+    {
+      "title": "Charlie and Sharon’s marriage record",
+      "text": "No marriage record for Charlie and Sharon was found. It was probably before 1960 or outside California. Sharon may be living, so the research notes about that marriage are not published here."
     }
   ],
   "checked": [
@@ -3275,27 +3624,6 @@
   ],
   "sources": [
     {
-      "id": "fs-divorce-charlie",
-      "lines": [
-        "rushing",
-        "branscomb"
-      ],
-      "site": "FamilySearch",
-      "title": "California Divorce Index 1966–1984: Charlie T Rushing and ex-spouse Sharon D Branscomb, December 1970, San Francisco",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:VP5V-N9X"
-    },
-    {
-      "id": "fs-divorce-sharon",
-      "lines": [
-        "branscomb"
-      ],
-      "site": "FamilySearch",
-      "title": "California Divorce Index 1966–1984: Sharon D Branscomb’s matching record",
-      "url": "https://www.familysearch.org/ark:/61903/1:1:VP5V-N96",
-      "aboutLiving": true,
-      "note": "Listed in the bibliography because the research cited it. It is not linked from Sharon’s page."
-    },
-    {
       "id": "fs-ssdi",
       "lines": [
         "rushing"
@@ -3319,7 +3647,7 @@
         "rushing"
       ],
       "site": "Internet Archive",
-      "title": "Social Security Death Index, November 2010 file (Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, ZIP 95203)",
+      "title": "Social Security Death Index, November 2010 file: Charlie Thomas Rushing, born 18 Apr 1939, died 13 Feb 2008, San Joaquin County",
       "url": "https://archive.org/details/SocialSecurityDeathIndex"
     },
     {
@@ -3401,7 +3729,7 @@
         "branscomb"
       ],
       "site": "Mendocino County GenWeb",
-      "title": "Mendocino County 1950 census index, B (Everett, Elsie, Sharon A, Ernie, Edwin)",
+      "title": "Mendocino County 1950 census index, letter B, the Long Valley household of Everett and Elsie",
       "url": "https://www.cagenweb.org/mendocino/mci/census/1950csb.txt"
     },
     {
@@ -4235,6 +4563,230 @@
       "site": "LDSGenealogy",
       "title": "Combined History of Randolph, Monroe and Perry Counties (1883): Grand Cote Baptist Church, founded in 1861 with “John W. Rushing and wife,” and deacon J. W. Rushing",
       "url": "https://ldsgenealogy.com/IL/books/Combined-history-of-Randolph-Monroe-and-Perry-counties-Illinois-With-illustrations-descriptive-of-their-scenery-and-biographical-sketches-of-some-of-their-prominent-men-and-pioneers-part-69.htm"
+    },
+    {
+      "id": "bio-1894",
+      "lines": [
+        "rushing"
+      ],
+      "site": "My Genealogy Hound",
+      "title": "1894 Portrait and Biographical Record: Joel Rushing, born in North Carolina in 1799, county commissioner, died in Pinckneyville in 1878; his father Joseph Rushing",
+      "url": "http://www.mygenealogyhound.com/illinois-biographies/il-perry-county-biographies/r-j-rushing-genealogy-perry-county-illinois-pinckneyville-il.html"
+    },
+    {
+      "id": "fs-jt-mollie-marriage",
+      "lines": [
+        "rushing",
+        "brooks"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage: Joel T. Rushing and Mollie Brooks, 21 Oct 1879, Perry County",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28Z-GHX1"
+    },
+    {
+      "id": "fs-1880-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1880 census, Grand Cote, Perry County: Joel Rushing, 21, and wife Mary E, 18",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXKQ-YGQ"
+    },
+    {
+      "id": "sbn-jt-mollie",
+      "lines": [
+        "rushing"
+      ],
+      "site": "SortedByName",
+      "title": "Joel T. Rushing and Mollie Brooks, 21 Oct 1879; Walter Rushing’s application names Joel T. Rushing and Mary E. Brooks",
+      "url": "https://sortedbyname.com/letter_r/rushing/index_141.html"
+    },
+    {
+      "id": "il-marriage-index",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Illinois State Archives",
+      "title": "Illinois Statewide Marriage Index, 1763–1900",
+      "url": "https://www.ilsos.gov/departments/archives/databases/marriage.html"
+    },
+    {
+      "id": "perry-marriages",
+      "lines": [
+        "rushing",
+        "murphy"
+      ],
+      "site": "USGenWeb Archives",
+      "title": "Perry County marriages, 1827–1850: John W. Rushing and Mary Murphy, 18 Jan 1844; Joel Rushing and Mrs. Martha Wells, 25 Nov 1850",
+      "url": "http://files.usgwarchives.net/il/perry/vitals/marriages/permarr.txt"
+    },
+    {
+      "id": "genealogy-trails-1855",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Genealogy Trails",
+      "title": "1855 Illinois state census, Perry County, township 4 south, range 4 west: Joel, Evan B., and John W. Rushing",
+      "url": "https://genealogytrails.com/ill/perry/1855_t4sr4w.html"
+    },
+    {
+      "id": "werelate-joel-susanna",
+      "lines": [
+        "haile",
+        "rushing"
+      ],
+      "site": "WeRelate",
+      "title": "Joel Rushing and Susanna Haile, an online family tree",
+      "url": "https://www.werelate.org/wiki/Family:Joel_Rushing_and_Susanna_Haile_%281%29"
+    },
+    {
+      "id": "anson-historical",
+      "lines": [
+        "rushing",
+        "deason"
+      ],
+      "site": "Anson County Historical Society",
+      "title": "Joseph Rushing and Martha Deason; Joel Rushing born in 1799",
+      "url": "http://www.ansonhistoricalsociety.org/ansonroots.html"
+    },
+    {
+      "id": "wikitree-rushing",
+      "lines": [
+        "rushing"
+      ],
+      "site": "WikiTree",
+      "title": "Evan B. Rushing and ancestors, an unsourced import. Robert Rushing and Jemima Jackson are a lead only.",
+      "url": "https://www.wikitree.com/wiki/Rushing-2134"
+    },
+    {
+      "id": "fs-1850-john",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1850 census, Perry County: John W. Rushing, 25, born in Tennessee, with Mary",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M856-25S"
+    },
+    {
+      "id": "fs-1850-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1850 census, Perry County: Joel Rushing, 51, born in North Carolina, with Enoch D, Amanda A, Joel P, and Thomas S",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M856-JV1"
+    },
+    {
+      "id": "fs-1855-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1855 Illinois state census: Joel Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:61K7-H2M"
+    },
+    {
+      "id": "fs-1860-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1860 census: Joel Rushing, born in North Carolina",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXH8-3WL"
+    },
+    {
+      "id": "fs-1870-joel",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "1870 census: Joel Rushing, born in North Carolina",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M6H5-55K"
+    },
+    {
+      "id": "fs-haile-marriage",
+      "lines": [
+        "haile"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois county marriage of a son of Joel Rushing and Susanna Haile",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-DTRB"
+    },
+    {
+      "id": "fs-1900-craig",
+      "lines": [
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "1900 census, Beaucoup precinct, Perry County: Alexander Craig’s household",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSH9-DDZ"
+    },
+    {
+      "id": "fs-1900-alice-craig",
+      "lines": [
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "1900 census: Alice Craig, daughter, born April 1884",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSH9-DDD"
+    },
+    {
+      "id": "fs-craig-mccrary",
+      "lines": [
+        "craig",
+        "mccrary"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage: Alexander Craig and Ellen J. McCrary",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-6BFN"
+    },
+    {
+      "id": "fs-craig-mccrary-2",
+      "lines": [
+        "craig",
+        "mccrary"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage: Alexander Craig and Ellen J. McCrary, second index entry",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HSVH-6GZM"
+    },
+    {
+      "id": "fs-thomas-alice-marriage",
+      "lines": [
+        "rushing",
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage: Thomas S. Rushing and Alice H. Craig, 4 Jul 1902",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28Z-G8FM"
+    },
+    {
+      "id": "fs-fg-alice",
+      "lines": [
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "Find a Grave index: Alice H. Rushing",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVK8-NM3L"
+    },
+    {
+      "id": "wikitree-craig",
+      "lines": [
+        "craig",
+        "couch"
+      ],
+      "site": "WikiTree",
+      "title": "Alexander Craig’s parents, Joseph Craig and Rachel Couch, a lead only",
+      "url": "https://www.wikitree.com/wiki/Craig-11642"
+    },
+    {
+      "id": "mo-memorial",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Missouri Law Enforcement Memorial",
+      "title": "Sheriff Joseph E. Branscomb, DeKalb County, end of watch 31 Jul 1865, gunfire",
+      "url": "https://missourimemorial.com/roll/dekalbco/"
     }
   ],
   "notables": [
@@ -4321,6 +4873,18 @@
       "title": "Church",
       "confidence": "likely",
       "text": "An 1883 history of Randolph, Monroe, and Perry counties says Grand Cote Baptist Church was founded in 1861 with “John W. Rushing and wife,” and it lists deacon J. W. Rushing."
+    },
+    {
+      "personId": "joseph-e-branscomb",
+      "title": "Sheriff",
+      "confidence": "likely",
+      "text": "Sheriff of DeKalb County, Missouri. The Missouri Law Enforcement Memorial lists his end of watch as 31 Jul 1865, killed by gunfire. He is Benjamin Franklin Branscomb’s probable father."
+    },
+    {
+      "personId": "joel-rushing-1799",
+      "title": "County commissioner",
+      "confidence": "likely",
+      "text": "An 1894 biography says Joel Rushing, born in North Carolina in 1799, came to Perry County in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878."
     }
   ],
   "legends": [

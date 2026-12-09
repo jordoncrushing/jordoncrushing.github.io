@@ -56,6 +56,10 @@
   --line-brooks: #5a6a48;
   --line-mccrary: #6a5848;
   --line-murphy: #7a5344;
+  --line-haile: #6a5a48;
+  --line-deason: #5e5344;
+  --line-jackson: #4e5a48;
+  --line-couch: #6a5840;
   --fan-rushing: #8e3b3a;
   --fan-branscomb: #1f6a49;
   --fan-rathjens: #8d6434;
@@ -110,6 +114,10 @@
   --line-brooks: #c5d4b4;
   --line-mccrary: #d4c4b4;
   --line-murphy: #e2b4a4;
+  --line-haile: #d4c4ae;
+  --line-deason: #cfc4b0;
+  --line-jackson: #c5d0c0;
+  --line-couch: #d8c8a8;
   --fan-rushing: #a85a56;
   --fan-branscomb: #2f7a56;
   --fan-rathjens: #a07840;
@@ -332,6 +340,10 @@ a { color: var(--gold-ink); }
 .card[data-line="brooks"] { --line: var(--line-brooks); }
 .card[data-line="mccrary"] { --line: var(--line-mccrary); }
 .card[data-line="murphy"] { --line: var(--line-murphy); }
+.card[data-line="haile"] { --line: var(--line-haile); }
+.card[data-line="deason"] { --line: var(--line-deason); }
+.card[data-line="jackson"] { --line: var(--line-jackson); }
+.card[data-line="couch"] { --line: var(--line-couch); }
 .card[data-confidence="likely"] { border-style: dashed; }
 .card[data-confidence="possible"],
 .card[data-confidence="named-by-family"],
@@ -586,6 +598,12 @@ a { color: var(--gold-ink); }
 .wedge-group.line-brooks .wedge { fill: var(--line-brooks); }
 .wedge-group.line-mccrary .wedge { fill: var(--line-mccrary); }
 .wedge-group.line-murphy .wedge { fill: var(--line-murphy); }
+.wedge-group.line-haile .wedge { fill: var(--line-haile); }
+.wedge-group.line-deason .wedge { fill: var(--line-deason); }
+.wedge-group.line-jackson .wedge { fill: var(--line-jackson); }
+.wedge-group.line-couch .wedge { fill: var(--line-couch); }
+.wedge-group { cursor: pointer; }
+.wedge-group text { pointer-events: none; }
 .wedge-group.tone-lead .wedge { fill: var(--fan-lead); stroke: var(--gold); stroke-dasharray: 3 3; }
 .wedge-group.tone-possible .wedge { fill-opacity: 0.72; }
 .wedge-group.is-on .wedge { stroke: var(--gold); stroke-width: 2.5; }

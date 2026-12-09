@@ -331,7 +331,7 @@
     var inner = 78;
     var maxDepth = 1;
     wedges.forEach(function (w) { if (w.depth > maxDepth) maxDepth = w.depth; });
-    var ring = maxDepth > 6 ? 52 : 58;
+    var ring = maxDepth > 8 ? 40 : maxDepth > 6 ? 48 : 58;
     var maxR = inner + maxDepth * ring + 10;
     var size = maxR * 2 + 40;
     var stage = $("fan-stage");
@@ -362,8 +362,9 @@
       var title = svgEl("title");
       title.textContent = person.name + " — " + confLabel(person.confidence);
       g.appendChild(title);
+      g.setAttribute("aria-label", person.name + ", " + confLabel(person.confidence));
       var span = w.a1 - w.a0;
-      if (span > 8) {
+      if (span > 3.2) {
         var mid = (((w.a0 + w.a1) / 2) % 360 + 360) % 360;
         var radius = r0 + (r1 - r0) * 0.56;
         var pt = polar(cx + shift, cy + shift, radius, mid);
@@ -411,7 +412,7 @@
     svg.appendChild(sub);
     stage.appendChild(svg);
 
-    fanView = makeView($("fan-canvas"), stage, 0.35, 2.4);
+    fanView = makeView($("fan-canvas"), stage, 0.22, 3.2);
     stage.addEventListener("click", function (event) {
       if (fanView.dragged) { fanView.dragged = false; return; }
       var group = event.target.closest && event.target.closest(".wedge-group");
@@ -434,11 +435,12 @@
   function fitFanLabel(person, span, radius) {
   var arc = radius * span * Math.PI / 180;
   var options = [];
+  if (span < 18 && person.fanName) options.push(person.fanName);
   if (person.shortName) options.push(person.shortName);
   if (person.fanName) options.push(person.fanName);
   options.push(person.name);
   options.push(lastName(person));
-  var size = span > 32 ? 15 : span > 18 ? 13 : 11;
+  var size = span > 36 ? 14 : span > 20 ? 12 : span > 12 ? 10 : span > 7 ? 8 : 7;
   var i;
   for (i = 0; i < options.length; i++) {
     var label = options[i];

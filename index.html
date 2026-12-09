@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Rushing–McGowan Family Tree</title>
   <meta name="description" content="An interactive family record for Jordon Rushing: the Rushing, Branscomb, McGowan, and Solis lines, with confidence marked on every link." />
   <meta property="og:title" content="Rushing–McGowan Family Tree" />
@@ -61,6 +61,15 @@
   <main class="main" id="main">
     <section id="tree-view" class="viewport" aria-label="Ancestor tree">
       <div class="gen-jump" id="gen-jump" role="toolbar" aria-label="Jump to a generation"></div>
+      <aside class="hello" id="hello">
+        <p>This is Jordon’s family tree. Drag with one finger. Pinch with two fingers to zoom. Tap a name to read about that person.</p>
+        <p class="hello-lines">
+          <span><i class="swatch solid"></i> Solid means confirmed</span>
+          <span><i class="swatch dashed"></i> Dashed means likely</span>
+          <span><i class="swatch dotted"></i> Dotted means possible</span>
+        </p>
+        <button type="button" id="hello-dismiss">Got it</button>
+      </aside>
       <div class="canvas" id="tree-canvas">
         <div class="stage" id="tree-stage"></div>
         <div class="gen-float" id="gen-float" aria-hidden="true"></div>
@@ -68,9 +77,9 @@
       <div class="legend" id="legend">
         <h2>How to read it</h2>
         <ul>
-          <li><i class="swatch solid"></i> Confirmed, or confirmed as named</li>
-          <li><i class="swatch dashed"></i> Likely, or a lead only</li>
-          <li><i class="swatch dotted"></i> Possible, or named by the family</li>
+          <li><i class="swatch solid"></i> Solid line: confirmed. A record names this person.</li>
+          <li><i class="swatch dashed"></i> Dashed line: likely, or only a lead. Not proven yet.</li>
+          <li><i class="swatch dotted"></i> Dotted line: possible. A clue, not a proof.</li>
         </ul>
         <div class="colors" id="legend-colors"></div>
       </div>
@@ -82,7 +91,7 @@
       <div class="canvas" id="fan-canvas">
         <div class="stage" id="fan-stage"></div>
       </div>
-      <p class="fan-note">Each colored wedge is one ancestor. The angle is the depth of that line. Pinch, or use the line names, to read the outer generations.</p>
+      <p class="fan-note">Each color is one ancestor. Pinch with two fingers, or tap a name, to read the outer rings. Jordon is in the center.</p>
       <div class="zoom" id="fan-zoom"></div>
     </section>
 
@@ -103,7 +112,7 @@
   <div class="backdrop" id="backdrop" hidden></div>
   <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
     <div class="sheet-handle" aria-hidden="true"></div>
-    <button type="button" class="sheet-close" id="sheet-close" aria-label="Close">×</button>
+    <button type="button" class="sheet-close" id="sheet-close">Close</button>
     <div class="sheet-scroll" id="sheet-body"></div>
   </aside>
 

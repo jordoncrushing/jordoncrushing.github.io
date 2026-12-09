@@ -161,7 +161,10 @@
       "relation": "The person this tree is built around",
       "story": "The family record is centered on Jordon Rushing. His father is Brent L. Rushing and his mother is Renee (McGowan) Rushing. His brothers are Jesse, Joel, and Jeremey.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "jesse-rushing",
@@ -174,7 +177,10 @@
       "relation": "Brother of Jordon",
       "story": "Brother of Jordon, and a son of Brent and Renee. Birth order was not recorded.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "joel-rushing",
@@ -187,7 +193,10 @@
       "relation": "Brother of Jordon",
       "story": "Brother of Jordon, and a son of Brent and Renee. Birth order was not recorded.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "jeremey-rushing",
@@ -200,7 +209,10 @@
       "relation": "Brother of Jordon",
       "story": "Brother of Jordon, and a son of Brent and Renee. The name is spelled Jeremey, as given. Birth order was not recorded.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "brent-rushing",
@@ -213,7 +225,10 @@
       "relation": "Father of Jordon",
       "story": "Jordon's father, and a son of Charlie Thomas Rushing and Sharon (Branscomb) Adkins. Brother of Bartley (Bart) R. Rushing.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "bart-rushing",
@@ -230,7 +245,10 @@
       "relation": "Father's brother",
       "story": "Brent's brother, son of Charlie Thomas Rushing and Sharon (Branscomb) Adkins.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "renee-mcgowan",
@@ -244,9 +262,12 @@
       "confidence": "confirmed",
       "role": "Mother",
       "relation": "Mother of Jordon",
-      "story": "Jordon's mother. Her parents are Jerry McGowan and Socorro “Lucky” (Solis) McGowan. Her siblings, in the spelling the family uses, are Michelle, Evette, Denise, and Micheal.",
+      "story": "Jordon's mother. Her parents are Jerry McGowan and Socorro “Lucky” (Solis) McGowan. Her siblings are Michelle, Yvette, Denise, and Michael.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "michelle-mcgowan",
@@ -257,24 +278,27 @@
       "confidence": "confirmed",
       "role": "Maternal aunt",
       "relation": "Mother's sister",
-      "story": "Renee's sister, daughter of Jerry McGowan and Socorro “Lucky” (Solis) McGowan. Spelled as the family gave it.",
+      "story": "Renee's sister, daughter of Jerry McGowan and Socorro “Lucky” (Solis) McGowan.",
       "namedBy": "Jordon",
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ],
       "inTree": true
     },
     {
-      "id": "evette-mcgowan",
-      "name": "Evette McGowan",
-      "shortName": "Evette McGowan",
-      "aka": [
-        "Yvette McGowan"
-      ],
+      "id": "yvette-mcgowan",
+      "name": "Yvette McGowan",
+      "shortName": "Yvette McGowan",
       "living": true,
       "line": "mcgowan",
       "confidence": "confirmed",
       "role": "Maternal aunt",
       "relation": "Mother's sister",
-      "story": "Renee's sister. The family spelling is Evette; the index spelling is Yvette.",
+      "story": "Renee's sister, daughter of Jerry McGowan and Socorro “Lucky” (Solis) McGowan.",
       "namedBy": "Jordon",
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ],
       "inTree": true
     },
     {
@@ -288,22 +312,25 @@
       "relation": "Mother's sister",
       "story": "Renee's sister, daughter of Jerry McGowan and Socorro “Lucky” (Solis) McGowan.",
       "namedBy": "Jordon",
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ],
       "inTree": true
     },
     {
-      "id": "micheal-mcgowan",
-      "name": "Micheal McGowan",
-      "shortName": "Micheal McGowan",
-      "aka": [
-        "Michael McGowan"
-      ],
+      "id": "michael-mcgowan",
+      "name": "Michael McGowan",
+      "shortName": "Michael McGowan",
       "living": true,
       "line": "mcgowan",
       "confidence": "confirmed",
       "role": "Maternal uncle",
       "relation": "Mother's brother",
-      "story": "Renee's brother. The family spelling is Micheal; the index spelling is Michael.",
+      "story": "Renee's brother, son of Jerry McGowan and Socorro “Lucky” (Solis) McGowan.",
       "namedBy": "Jordon",
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ],
       "inTree": true
     },
     {
@@ -365,6 +392,7 @@
         }
       ],
       "sources": [
+        "jordon-family",
         "fs-ssdi",
         "fs-public-records",
         "archive-ssdi",
@@ -385,6 +413,7 @@
         "fs-1950-thomas"
       ],
       "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)",
         "Confirmed by Jordon",
         "PeopleWin"
       ],
@@ -406,7 +435,10 @@
       "relation": "Father's mother",
       "story": "Jordon’s paternal grandmother. Her maiden name is Branscomb, and she later used Adkins. She is the daughter of Everett and Elizabeth Branscomb, and Charlie’s wife. Her brother is Ernie. Joleen is Charlie’s sister, so she is Sharon’s sister-in-law.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "raymond-rushing",
@@ -1124,7 +1156,10 @@
       "relation": "Mother's father",
       "story": "Jordon's maternal grandfather, husband of Socorro “Lucky” (Solis) McGowan, and father of Renee and her siblings. His parents are Joseph Peter McGowan and Nora Bridget (Leahy) McGowan.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "margaret-anne-mcgowan",
@@ -1231,10 +1266,12 @@
       },
       "story": "Born in San Francisco on 15 Aug 1900, died there on 18 Oct 1967. Married Nora Bridget Leahy in San Francisco on 20 May 1931. Buried at Holy Cross Catholic Cemetery, Colma. Lived in San Francisco in 1950. A family-submitted genealogy post names his parents as Peter J. McGowan and Annie Tynan, who married in San Francisco in 1894.",
       "sources": [
+        "jordon-family",
         "fs-joseph",
         "gen-mcgowan"
       ],
       "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)",
         "Jordon",
         "FamilySearch tree summary"
       ],
@@ -1247,7 +1284,7 @@
       "fanName": "Nora Leahy",
       "living": false,
       "line": "leahy",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "Great-grandmother",
       "relation": "Jerry’s mother",
       "birth": {
@@ -1258,12 +1295,14 @@
       "death": {
         "date": "1981"
       },
-      "story": "A Social Security-derived index names her parents as Timothy Leahy and Margaret Hanley. No birthplace, dates, or immigration record for those parents was found.",
+      "story": "Jerry’s mother, confirmed by Jordon. A Social Security-derived index names her parents as Timothy Leahy and Margaret Hanley. No birthplace or immigration record for those parents was found, so they stay a lead.",
       "sources": [
+        "jordon-family",
         "sorted-nora",
         "fs-joseph"
       ],
       "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)",
         "Jordon",
         "FamilySearch tree summary"
       ],
@@ -1337,7 +1376,10 @@
       "relation": "Mother's mother",
       "story": "Jordon’s maternal grandmother, called Lucky. Her parents are named as Jesus M. Solis and Elena Hernandez Solis. Her brother Jess’s obituary lists Socorro (Jerry) McGowan among his siblings.",
       "namedBy": "Jordon",
-      "inTree": true
+      "inTree": true,
+      "textCitations": [
+        "Family knowledge, per Jordon Rushing (Dec 2026)"
+      ]
     },
     {
       "id": "jesus-solis",
@@ -2838,7 +2880,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Jordon named Brent and Renee as his parents, and Jesse, Joel, and Jeremey as his brothers. Birth order of the brothers was not recorded. No marriage date is in this research."
+      "note": "Family knowledge, per Jordon Rushing (Dec 2026). Jordon named Brent and Renee as his parents, and Jesse, Joel, and Jeremey as his brothers. Birth order of the brothers was not recorded. No marriage date is in this research."
     },
     {
       "id": "u-charlie-sharon",
@@ -2857,7 +2899,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Jordon names Sharon as Charlie’s wife and as the mother of Brent and Bart. A published local history calls her Mrs. Thomas Rushing. No marriage record was found."
+      "note": "Family knowledge, per Jordon Rushing (Dec 2026). Jordon names Sharon as Charlie’s wife and as the mother of Brent and Bart. A published local history calls her Mrs. Thomas Rushing. No marriage record was found."
     },
     {
       "id": "u-jerry-lucky",
@@ -2875,7 +2917,7 @@
           "confidence": "confirmed"
         },
         {
-          "id": "evette-mcgowan",
+          "id": "yvette-mcgowan",
           "confidence": "confirmed"
         },
         {
@@ -2883,12 +2925,12 @@
           "confidence": "confirmed"
         },
         {
-          "id": "micheal-mcgowan",
+          "id": "michael-mcgowan",
           "confidence": "confirmed"
         }
       ],
       "confidence": "confirmed",
-      "note": "Jordon named Jerry and Lucky as Renee’s parents, and Michelle, Evette, Denise, and Micheal as her siblings. Spellings are the ones the family uses. Sibling order is the order they were written down, not a confirmed birth order."
+      "note": "Family knowledge, per Jordon Rushing (Dec 2026). Jordon named Jerry and Lucky as Renee’s parents, and Michelle, Yvette, Denise, and Michael as her siblings. Sibling order is the order they were written down, not a confirmed birth order."
     },
     {
       "id": "u-everett-elsie",
@@ -3072,7 +3114,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Joseph and Nora are confirmed as Jerry’s parents. The six siblings are likely: born to a McGowan father and a Leahy mother. Their order here is the order in the research, not a confirmed birth order.",
+      "note": "Family knowledge, per Jordon Rushing (Dec 2026). Joseph and Nora are confirmed as Jerry’s parents. The six siblings are likely: born to a McGowan father and a Leahy mother. Their order here is the order in the research, not a confirmed birth order.",
       "events": [
         {
           "label": "Marriage",
@@ -3654,6 +3696,19 @@
     }
   ],
   "sources": [
+    {
+      "id": "jordon-family",
+      "lines": [
+        "rushing",
+        "branscomb",
+        "mcgowan",
+        "leahy",
+        "solis"
+      ],
+      "site": "Family",
+      "title": "Family knowledge, per Jordon Rushing (Dec 2026)",
+      "note": "Jordon’s account of his close family. Living people are named only. This is not a record link."
+    },
     {
       "id": "fs-ssdi",
       "lines": [

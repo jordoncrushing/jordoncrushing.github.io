@@ -168,16 +168,17 @@
   }
 
   function mountZoom(host, getView, onReset, onFit) {
-    function btn(label, path, fn) {
+    function control(label, word, path, fn) {
       var b = el("button", { type: "button", "aria-label": label });
       b.innerHTML = path;
+      b.appendChild(el("span", { class: "zoom-word", text: word }));
       b.addEventListener("click", fn);
       return b;
     }
-    host.appendChild(btn("Zoom in", plusIcon(), function () { zoomBy(getView(), 1.18); }));
-    host.appendChild(btn("Zoom out", minusIcon(), function () { zoomBy(getView(), 1 / 1.18); }));
-    host.appendChild(btn("Fit the whole chart", fitIcon(), onFit));
-    host.appendChild(btn("Reset view", focusIcon(), onReset));
+    host.appendChild(control("Zoom in", "+", plusIcon(), function () { zoomBy(getView(), 1.18); }));
+    host.appendChild(control("Zoom out", "−", minusIcon(), function () { zoomBy(getView(), 1 / 1.18); }));
+    host.appendChild(control("Fit the whole tree", "Fit", fitIcon(), onFit));
+    host.appendChild(control("Center on Jordon", "Jordon", focusIcon(), onReset));
     if (host.id === "tree-zoom") {
       var key = el("button", { type: "button", class: "key-btn", "aria-label": "Show the key", text: "Key" });
       key.addEventListener("click", function () { $("legend").classList.toggle("show"); });
@@ -246,7 +247,7 @@
     if (life) kids.push(el("span", { class: "card-meta", text: life }));
     var place = placeLine(person);
     if (place && pos.direct) kids.push(el("span", { class: "card-place", text: place }));
-    if (pos.direct || person.confidence === "lead" || person.confidence === "not-supported" || person.confidence === "named-by-family") {
+    if (person.confidence) {
       kids.push(el("span", { class: "badge " + person.confidence, text: confLabel(person.confidence) }));
     }
     var btn = el("button", {
@@ -561,7 +562,7 @@ function lastName(person) {
     }, { passive: false });
 
     viewport.addEventListener("dblclick", function (event) {
-      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip, .hello")) return;
       event.preventDefault();
       stopCoast();
       zoomByFactor(event.clientX, event.clientY, event.shiftKey ? 1 / 1.65 : 1.65, true);
@@ -569,6 +570,9 @@ function lastName(person) {
 
     var drag = null;
     var pinch = null;
+    var lastTap = 0;
+    var lastTapX = 0;
+    var lastTapY = 0;
 
     function pointerPositions() {
       return Array.from(view.pointers.values());
@@ -604,8 +608,14 @@ function lastName(person) {
       stage.style.transition = "none";
     }
     viewport.addEventListener("dragstart", function (event) { event.preventDefault(); });
+    viewport.addEventListener("touchmove", function (event) {
+      if (event.cancelable) event.preventDefault();
+    }, { passive: false });
+    ["gesturestart", "gesturechange", "gestureend"].forEach(function (name) {
+      viewport.addEventListener(name, function (event) { event.preventDefault(); }, { passive: false });
+    });
     viewport.addEventListener("pointerdown", function (event) {
-      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip, .hello")) return;
       event.preventDefault();
       stopCoast();
       stage.style.transition = "none";
@@ -630,6 +640,7 @@ function lastName(person) {
         ty: view.ty,
         moved: false,
         rect: rect,
+        type: event.pointerType,
         target: event.target,
         trail: [{ t: event.timeStamp, x: event.clientX, y: event.clientY }]
       };
@@ -710,6 +721,17 @@ function lastName(person) {
         if (!wasDrag.moved && wasDrag.target && wasDrag.target.closest) {
           var tapped = wasDrag.target.closest(".card, .wedge-group");
           if (tapped) tapped.click();
+          else if (wasDrag.type && wasDrag.type !== "mouse") {
+            var now = event.timeStamp || Date.now();
+            if (now - lastTap < 320 && Math.hypot((event.clientX || 0) - lastTapX, (event.clientY || 0) - lastTapY) < 36) {
+              zoomByFactor(event.clientX, event.clientY, 1.65, true);
+              lastTap = 0;
+            } else {
+              lastTap = now;
+              lastTapX = event.clientX;
+              lastTapY = event.clientY;
+            }
+          }
         }
         if (wasDrag.moved) {
           var trail = wasDrag.trail;
@@ -1050,10 +1072,13 @@ function lastName(person) {
     var section = el("section", { class: "source-group" });
     section.appendChild(el("h3", { text: title }));
     items.forEach(function (item) {
-      var a = el("a", { class: "src", href: item.url, target: "_blank", rel: "noopener noreferrer" });
+      if (item.aboutLiving) return;
+      var a = item.url
+        ? el("a", { class: "src", href: item.url, target: "_blank", rel: "noopener noreferrer" })
+        : el("div", { class: "src" });
       a.appendChild(el("span", { class: "src-site", text: item.site }));
       a.appendChild(el("span", { class: "src-title", text: item.title }));
-      if (item.aboutLiving) a.appendChild(el("span", { class: "src-note", text: item.note || "Names a living person. Not linked from their page." }));
+      if (item.note) a.appendChild(el("span", { class: "src-note", text: item.note }));
       section.appendChild(a);
     });
     return section;
@@ -1182,9 +1207,13 @@ function lastName(person) {
         if (person.namedBy && !person.living) sl.appendChild(el("div", { class: "fine", text: person.namedBy }));
         body.appendChild(sl);
       }
-    } else if (person.namedBy) {
-      body.appendChild(el("h3", { text: "Source" }));
-      body.appendChild(el("p", { class: "fine", text: "Named by " + person.namedBy + "." }));
+    } else {
+      var spoken = (person.textCitations || []).filter(function (text) { return text.indexOf("http") === -1; });
+      if (spoken.length || person.namedBy) {
+        body.appendChild(el("h3", { text: "Source" }));
+        spoken.forEach(function (text) { body.appendChild(el("p", { class: "fine", text: text })); });
+        if (!spoken.length && person.namedBy) body.appendChild(el("p", { class: "fine", text: "Named by " + person.namedBy + "." }));
+      }
     }
   }
 
@@ -1279,6 +1308,17 @@ function lastName(person) {
 
   function bindGlobal() {
     $("sheet-close").addEventListener("click", function () { closePerson(false); });
+    var hello = $("hello");
+    var helloDismiss = $("hello-dismiss");
+    if (hello && helloDismiss) {
+      try {
+        if (localStorage.getItem("rushing-hello") === "off") hello.hidden = true;
+      } catch (err) { /* storage unavailable */ }
+      helloDismiss.addEventListener("click", function () {
+        hello.hidden = true;
+        try { localStorage.setItem("rushing-hello", "off"); } catch (err2) { /* ignore */ }
+      });
+    }
     $("backdrop").addEventListener("click", function () { closePerson(false); });
     $("search-open").addEventListener("click", openSearch);
     $("theme-toggle").addEventListener("click", toggleTheme);

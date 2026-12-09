@@ -8,7 +8,7 @@
   root.FamilyLayout = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   var SIDE_W = 164;
-  var SIDE_H = 84;
+  var SIDE_H = 98;
   var SIDE_GAP = 8;
   var COUPLE_GAP = 18;
   var LANE_GAP = 36;

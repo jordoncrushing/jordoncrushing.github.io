@@ -53,6 +53,7 @@
   --line-jones: #4e5c68;
   --line-vaughn: #5c6a3e;
   --line-mckenzie: #4e5c48;
+  --line-mcneeley: #5a5044;
   --line-craig: #6e6248;
   --line-brooks: #5a6a48;
   --line-mccrary: #6a5848;
@@ -112,6 +113,7 @@
   --line-jones: #b7c4ce;
   --line-vaughn: #c5d4a4;
   --line-mckenzie: #b7c8b0;
+  --line-mcneeley: #d4c8b4;
   --line-craig: #d4c8ae;
   --line-brooks: #c5d4b4;
   --line-mccrary: #d4c4b4;
@@ -351,6 +353,7 @@ a { color: var(--gold-ink); }
 .card[data-line="jones"] { --line: var(--line-jones); }
 .card[data-line="vaughn"] { --line: var(--line-vaughn); }
 .card[data-line="mckenzie"] { --line: var(--line-mckenzie); }
+.card[data-line="mcneeley"] { --line: var(--line-mcneeley); }
 .card[data-line="craig"] { --line: var(--line-craig); }
 .card[data-line="brooks"] { --line: var(--line-brooks); }
 .card[data-line="mccrary"] { --line: var(--line-mccrary); }
@@ -618,6 +621,7 @@ a { color: var(--gold-ink); }
 .wedge-group.line-jones .wedge { fill: var(--line-jones); }
 .wedge-group.line-vaughn .wedge { fill: var(--line-vaughn); }
 .wedge-group.line-mckenzie .wedge { fill: var(--line-mckenzie); }
+.wedge-group.line-mcneeley .wedge { fill: var(--line-mcneeley); }
 .wedge-group.line-craig .wedge { fill: var(--line-craig); }
 .wedge-group.line-brooks .wedge { fill: var(--line-brooks); }
 .wedge-group.line-mccrary .wedge { fill: var(--line-mccrary); }

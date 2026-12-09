@@ -3,7 +3,7 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Charlie Thomas Rushing is confirmed by the Social Security Death Index. His parents, Rueben and Aileen, are a very strong likely. Joel Rushing and Susanna Haile are confirmed as a couple; he came to Perry County in December 1838. Robert Rushing, Martha Deason, and Robert B. Murphy are likely. Sharon is shown by name and relationship only.",
+    "summary": "Joel Rushing is confirmed as John W. Rushing’s father by his 1878 will. Charlie A. Wood and Eva Jones, Anson Jones and Nancy Ellen Vaughn, and the McGowan, Leahy, Solis, and Hernandez parents named here are confirmed. Charlie’s own parents, Rueben and Aileen, stay a very strong likely. Living people are shown by name and relationship only.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
@@ -152,6 +152,11 @@
       "id": "mckenzie",
       "name": "McKenzie",
       "blurb": "Frances Jane McKenzie, Nancy Ellen Vaughn’s probable mother."
+    },
+    {
+      "id": "mcneeley",
+      "name": "McNeeley",
+      "blurb": "Sarah J. McNeeley, named as Anson Jones’s mother."
     }
   ],
   "people": [
@@ -641,7 +646,10 @@
         "ernie-briceland",
         "ernie-lumber",
         "edwin-obit",
-        "mendocino-1950-b"
+        "mendocino-1950-b",
+        "fs-everett-birth",
+        "fs-everett-death",
+        "fs-1930-roy"
       ],
       "textCitations": [
         "CA Death Index"
@@ -837,9 +845,9 @@
       "role": "3rd great-grandfather",
       "relation": "Sharon’s great-grandfather",
       "birth": {
-        "date": "1866",
-        "place": "Sonoma County, California",
-        "note": "Mayo says 1866. An earlier census compilation said 1865."
+        "date": "August 1865",
+        "place": "California",
+        "note": "He is the constable, born in 1865. He is not Sheriff Joseph E. Branscomb, who was killed in 1865."
       },
       "death": {
         "date": "1941",
@@ -857,7 +865,8 @@
         "mendocino-marr",
         "rootsmagic",
         "mendocino-cem",
-        "county-history"
+        "county-history",
+        "fs-1900-joseph-edmond"
       ],
       "inTree": true,
       "notable": "Constable"
@@ -967,7 +976,7 @@
       "relation": "Benjamin Franklin’s probable father",
       "birth": {
         "place": "Henry County, Virginia",
-        "note": "The 1914 county history gives the birthplace. A birth year from a family blog is not used."
+        "note": "A Find a Grave index, not checked against a stone, gives 1816 as his birth. He is Benjamin Franklin’s probable father, and the grandfather of the Joseph Edmond born in 1865. His own parents are unresolved."
       },
       "death": {
         "date": "31 Jul 1865",
@@ -978,7 +987,8 @@
       "sources": [
         "county-history",
         "ernie-genealogy",
-        "mo-memorial"
+        "mo-memorial",
+        "fs-sheriff-fg"
       ],
       "inTree": true,
       "facts": [
@@ -1123,9 +1133,9 @@
       "fanName": "Augusta Rathjens",
       "living": false,
       "line": "rathjens",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "2nd great-grandmother",
-      "relation": "Likely mother of Elsie",
+      "relation": "Elsie’s mother",
       "birth": {
         "date": "30 Sep 1889",
         "place": "Outside the United States",
@@ -1140,7 +1150,9 @@
       "sources": [
         "cadeath-augusta",
         "mendocino-1950-r",
-        "ernie-bill"
+        "ernie-bill",
+        "fs-1930-rathjens",
+        "fs-rathjens-nat-1921"
       ],
       "textCitations": [
         "Cemetery index"
@@ -1320,14 +1332,14 @@
       "fanName": "Peter J.",
       "living": false,
       "line": "mcgowan",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "2nd great-grandfather",
-      "relation": "Father of Joseph Peter McGowan",
+      "relation": "Joseph Peter’s father",
       "birth": {
         "date": "about 1868",
         "place": "Queens County (now County Laois), Ireland"
       },
-      "story": "A family-submitted genealogy post gives this birthplace and death. An independent Social Security-derived entry for his daughter Mary (McGowan) Conlon, born 30 May 1895 in San Francisco, names her parents as Peter McGowan and Anna Tynan. The post says he married Annie Tynan in San Francisco in 1894, and names his parents as Thomas McGowan and Mary O’Reilly.",
+      "story": "Joseph Peter McGowan’s father, confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan. Peter was born about 1868 in Queens County, now County Laois, Ireland, and died 5 Aug 1906 in San Francisco. The 1910 census says Joseph’s father was born in Ohio, and the 1930 census says the Irish Free State. The marriage record is the one followed here.",
       "textCitations": [
         "FamilySearch tree summary"
       ],
@@ -1338,7 +1350,10 @@
       },
       "sources": [
         "gen-mcgowan",
-        "sorted-peter"
+        "sorted-peter",
+        "fs-joseph-marriage-1931",
+        "fs-1910-annie",
+        "fs-1930-joseph-annie"
       ]
     },
     {
@@ -1348,21 +1363,26 @@
       "fanName": "Annie Tynan",
       "living": false,
       "line": "tynan",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "2nd great-grandmother",
-      "relation": "Mother of Joseph Peter McGowan",
+      "relation": "Joseph Peter’s mother",
       "birth": {
-        "date": "about 1872",
-        "note": "Birthplace and parents not found."
+        "date": "about 1871",
+        "place": "Ireland",
+        "note": "She was 39 in 1910 and 59 in 1930. Both censuses say Ireland."
       },
-      "story": "Married Peter J. McGowan in San Francisco in 1894. Also called Anna Tynan on the record for their daughter Mary Conlon.",
+      "story": "Joseph Peter McGowan’s mother, confirmed by his 1931 marriage record and by his California death record, which gives her maiden name as Tynan. She was a widow in 1910, born in Ireland, with Joseph in her San Francisco household.",
       "textCitations": [
         "FamilySearch tree summary"
       ],
       "inTree": true,
       "sources": [
         "gen-mcgowan",
-        "sorted-peter"
+        "sorted-peter",
+        "fs-joseph-marriage-1931",
+        "fs-joseph-death-tynan",
+        "fs-1910-annie",
+        "fs-1930-joseph-annie"
       ]
     },
     {
@@ -1396,13 +1416,14 @@
       ],
       "living": false,
       "line": "solis",
-      "confidence": "confirmed-as-named",
+      "confidence": "confirmed",
       "role": "Great-grandfather",
-      "relation": "Lucky’s father",
+      "relation": "Socorro’s father",
       "death": {
-        "note": "Died before 2004. Called “the late Jesus” in Jess’s 2010 obituary."
+        "date": "17 Jan 1982",
+        "place": "San Francisco, California"
       },
-      "story": "Died before 2004. A family-tree excerpt gives his name as Jesus Montemayor Solis. Louis Solis’s Social Security-derived entry, born 28 Jun 1937 in El Paso, names his parents as Jesus M. Solis and Elena Hernandez. Jess Solis’s obituary says Jess was born 22 Oct 1933 in El Paso, son of the late Jesus and Elena Solis. Jesus’s own birthplace and parents were not found.",
+      "story": "Socorro’s father, confirmed by the 1950 census. He registered for the draft in San Francisco on 16 Oct 1940 and gave his birth as 7 Dec 1912 in Mexico. The death index gives the same birth day and a Texas birthplace, and says he died 17 Jan 1982 in San Francisco. In 1940 the family had been in El Paso in 1935.",
       "textCitations": [
         "MyHeritage excerpt",
         "Pacifica Tribune"
@@ -1412,10 +1433,15 @@
         "The Montemayor middle name, and the names Manuel and Socorro among the children, match an El Paso family of Manuel Solis and Socorro Montemayor. That is a naming pattern only. No record links Jesus to them."
       ],
       "sources": [
-        "turlock-jess",
-        "sorted-louis",
-        "mercury-elena"
-      ]
+        "fs-jesus-draft",
+        "fs-jesus-death",
+        "fs-1950-gabina",
+        "fs-1940-jesus"
+      ],
+      "birth": {
+        "date": "7 Dec 1912",
+        "note": "The censuses and his draft card say he was born in Mexico. The California death index says Texas. His mother’s maiden name there is Montemayor, which is likely, not a proven link to Manuel and Socorro Montemayor."
+      }
     },
     {
       "id": "elena-solis",
@@ -1426,21 +1452,23 @@
       "line": "solis",
       "confidence": "confirmed",
       "role": "Great-grandmother",
-      "relation": "Lucky’s mother",
+      "relation": "Socorro’s mother",
       "birth": {
         "date": "24 Jul 1914",
-        "note": "Birthplace not found. The family was in El Paso by 1933. She may have been born in Mexico or Texas."
+        "place": "Chihuahua, Mexico"
       },
       "death": {
         "date": "26 Feb 2010",
-        "place": "Pacifica area, California",
-        "note": "Age 95. Duggan’s Serra gives 26 Feb 2010. Another obituary site says 2 Mar 2010; the funeral-home date is the one kept here."
+        "place": "San Mateo County, California",
+        "note": "She was naturalized in San Francisco in 1973."
       },
-      "story": "Mother of Lucky, Louis, Jess, and their siblings. Maiden name Hernandez is confirmed by the Louis Solis record. Her obituary names her mother, Gabina Barrios, and a brother, Moises Castillo.",
+      "story": "Socorro’s mother, confirmed by the 1950 census. She was born in Chihuahua, Mexico, and died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed that 1950 household.",
       "sources": [
+        "fs-elena-ssdi",
+        "fs-elena-nat",
         "duggans-elena",
-        "mercury-elena",
-        "sorted-louis"
+        "fs-1950-elena",
+        "fs-gabina-obit"
       ],
       "textCitations": [
         "Pacifica Tribune",
@@ -1459,20 +1487,25 @@
       "fanName": "Gabina Barrios",
       "living": false,
       "line": "barrios",
-      "confidence": "confirmed-as-named",
+      "confidence": "confirmed",
       "role": "2nd great-grandmother",
       "relation": "Elena’s mother",
       "death": {
         "note": "Died before 2010. Named in Elena’s obituary as her mother."
       },
-      "story": "Named in Elena’s obituary as her mother. Died before 2010. No dates, birthplace, or further records were found. Moises Castillo’s different surname suggests a half-brother or a remarriage, so he is not drawn as her son.",
+      "story": "Elena’s mother, confirmed. In 1950 she was a widow, about 51, born in Mexico, and headed the San Francisco household that included her daughter Elena and Elena’s husband Jesus.",
       "sources": [
-        "mercury-elena"
+        "fs-1950-gabina",
+        "fs-gabina-obit"
       ],
       "textCitations": [
         "Pacifica Tribune"
       ],
-      "inTree": true
+      "inTree": true,
+      "birth": {
+        "date": "about 1899",
+        "place": "Mexico"
+      }
     },
     {
       "id": "moises-castillo",
@@ -1531,17 +1564,22 @@
       "confidence": "confirmed",
       "role": "Great-aunt",
       "relation": "Lucky’s sister",
-      "story": "Jess’s 2010 obituary lists a late sister Maria Elena, distinct from his living sister Maria Elena (Charlie) Sorenson. Two sisters carried that name. No birth date or exact death date was found. She had died by the time of Jess’s obituary.",
+      "story": "Jess Solis’s late sister, a different person from the sister who later married Charlie Sorenson. A Texas death record gives these dates.",
       "inTree": true,
       "aka": [
         "the late Maria Elena"
       ],
       "death": {
-        "note": "Died before 3 Apr 2010, when Jess’s obituary called her his late sister."
+        "date": "23 Jun 1937",
+        "place": "El Paso, Texas"
       },
       "sources": [
-        "turlock-jess"
-      ]
+        "fs-maria-e-death"
+      ],
+      "birth": {
+        "date": "13 Nov 1935",
+        "place": "Oakland, California"
+      }
     },
     {
       "id": "manuel-solis",
@@ -1950,14 +1988,23 @@
       "fanName": "Timothy Leahy",
       "living": false,
       "line": "leahy",
-      "confidence": "lead",
+      "confidence": "confirmed",
       "role": "Lead · Nora’s father",
-      "relation": "Lead only · father of Nora Leahy",
-      "story": "Named, with Margaret Hanley, on a Social Security-derived index entry for Nora McGowan. No birthplace, dates, or immigration record was found.",
+      "relation": "Nora’s father",
+      "story": "Nora Bridget Leahy’s father, confirmed. Her Social Security record, her California death record, and her 1931 marriage record name her parents as Timothy Leahy and Margaret Hanley.",
       "sources": [
-        "sorted-nora"
+        "sorted-nora",
+        "fs-nora-numident",
+        "fs-nora-death",
+        "fs-joseph-marriage-1931",
+        "fs-1920-leahy"
       ],
-      "inTree": true
+      "inTree": true,
+      "birth": {
+        "date": "about 1878",
+        "place": "Ireland",
+        "note": "He was 42 in the 1920 census and had immigrated in 1897. No Irish county was found."
+      }
     },
     {
       "id": "margaret-hanley",
@@ -1966,15 +2013,24 @@
       "fanName": "Margaret Hanley",
       "living": false,
       "line": "hanley",
-      "confidence": "lead",
+      "confidence": "confirmed",
       "role": "Lead · Nora’s mother",
-      "relation": "Lead only · mother of Nora Leahy",
-      "story": "Named, with Timothy Leahy, on Nora’s Social Security-derived index entry. No birthplace, dates, or immigration record was found.",
+      "relation": "Nora’s mother",
+      "story": "Nora Bridget Leahy’s mother, confirmed by the same three records that name Timothy Leahy.",
       "sources": [
         "sorted-nora",
-        "sorted-hanley"
+        "sorted-hanley",
+        "fs-nora-numident",
+        "fs-nora-death",
+        "fs-joseph-marriage-1931",
+        "fs-1920-leahy"
       ],
-      "inTree": true
+      "inTree": true,
+      "birth": {
+        "date": "about 1882",
+        "place": "Ireland",
+        "note": "She was 38 in the 1920 census. No Irish county was found."
+      }
     },
     {
       "id": "thomas-mcgowan",
@@ -2450,7 +2506,8 @@
         "fs-numident-aileen",
         "fs-1880-tuscola-wood",
         "fs-1900-tuscola-wood",
-        "fs-death-charles-wood"
+        "fs-death-charles-wood",
+        "fs-wood-jones-1911"
       ],
       "textCitations": [],
       "name": "Charles Andrew “Charlie” Wood",
@@ -2461,9 +2518,9 @@
         "Charles Wood"
       ],
       "line": "wood",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "2nd great-grandfather",
-      "relation": "Aileen’s probable father",
+      "relation": "Aileen’s father",
       "birth": {
         "date": "18 Sep 1885",
         "place": "Tuscola, Douglas County, Illinois",
@@ -2473,7 +2530,7 @@
         "date": "6 Feb 1955",
         "place": "Tuscola, Douglas County, Illinois"
       },
-      "story": "Probably Aileen’s father. The 1920 census of Tuscola Township lists him with Blanche E and their children Aileen and Charles. He and Eva Blanche Jones married in November 1911 in Douglas County. After Eva died, Find a Grave says he married Dovie Blanch Birch in 1925. Aileen had two half-siblings, Erma “Jean” and James Samuel. Their dates were not found, so they are named here only and are not drawn."
+      "story": "Aileen’s father, confirmed. Her Social Security record names her father as Charlie A. Wood and her mother as Eva B. Jones, and gives her birth as 16 Jul 1914 in Tuscola. The 1920 census lists him with Blanche E and their children. He and Eva Blanche Jones married in November 1911 in Douglas County. After Eva died, Find a Grave says he married Dovie Blanch Birch in 1925. Aileen’s half-siblings Erma “Jean” and James Samuel are named only here."
     },
     {
       "id": "eva-jones-wood",
@@ -2485,7 +2542,9 @@
         "fs-numident-eva",
         "fs-illinois-eva",
         "fs-marry-eva",
-        "fs-1920-tuscola"
+        "fs-1920-tuscola",
+        "fs-numident-aileen",
+        "fs-wood-jones-1911"
       ],
       "textCitations": [],
       "name": "Eva Blanche (Jones) Wood",
@@ -2496,9 +2555,9 @@
         "Eva Blanch Jones"
       ],
       "line": "jones",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "2nd great-grandmother",
-      "relation": "Aileen’s probable mother",
+      "relation": "Aileen’s mother",
       "birth": {
         "date": "30 May 1890",
         "place": "Greenville, Bond County, Illinois"
@@ -2508,7 +2567,7 @@
         "place": "Mattoon, Coles County, Illinois",
         "note": "She was 33. Find a Grave cites the Illinois Deaths index."
       },
-      "story": "Probably Aileen’s mother. Her Social Security-derived record lists her spouse as Charlie A. Wood and a child, Aileen Wood Rushing. Find a Grave lists her mother as Nancy Ellen (Vaughn) Jones, and Nancy’s memorial names Anson L. (Lucius) Jones as her husband. Siblings listed there are Ruth Faye, Owen Hugh, Arkell R, and Gladys. They are not drawn."
+      "story": "Aileen’s mother, confirmed by Aileen’s Social Security record, which names Eva B. Jones. She married Charles A. Wood in November 1911 and died 3 May 1924 in Mattoon, aged 33. Her parents, Anson L. Jones and Nancy Ellen Vaughn, are confirmed."
     },
     {
       "id": "charles-wood-sr",
@@ -2582,7 +2641,10 @@
       "sources": [
         "fg-nancy",
         "fg-eva",
-        "jones-nellie-1880"
+        "jones-nellie-1880",
+        "fs-anson-1900",
+        "fs-anson-marriage",
+        "fs-anson-marriage-2"
       ],
       "textCitations": [],
       "name": "Anson L. (Lucius) Jones",
@@ -2592,16 +2654,17 @@
         "Anson Lucius Jones"
       ],
       "line": "jones",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandfather",
-      "relation": "Eva’s probable father",
+      "relation": "Eva’s father",
       "birth": {
-        "date": "about 1860"
+        "date": "January 1860",
+        "place": "Illinois"
       },
       "death": {
         "date": "1933"
       },
-      "story": "Nancy Ellen Jones’s Find a Grave memorial transcribes her Illinois death-index entry and names her husband as Anson L. (Lucius) Jones."
+      "story": "Eva Blanche Jones’s father, confirmed. The 1900 census of Larkinsburg Township, Clay County, lists Anson Jones, 40, with Nancy E., 40, and a daughter Blanch, 10. He married Nellie Vaughn on 14 Jul 1880 in Bond County. That index names his parents as Nathaniel Jones and Sarah J. McNeeley. Those parents are likely."
     },
     {
       "id": "nancy-vaughn-jones",
@@ -2611,7 +2674,9 @@
       "sources": [
         "fg-nancy",
         "fg-eva",
-        "jones-nellie-1880"
+        "jones-nellie-1880",
+        "fs-anson-1900",
+        "fs-anson-marriage"
       ],
       "textCitations": [],
       "name": "Nancy Ellen (Vaughn) Jones",
@@ -2621,9 +2686,9 @@
         "Nancy Ellen Vaughn"
       ],
       "line": "vaughn",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandmother",
-      "relation": "Eva’s probable mother",
+      "relation": "Eva’s mother",
       "birth": {
         "date": "1860"
       },
@@ -2631,16 +2696,16 @@
         "date": "1932",
         "place": "Bond County, Illinois"
       },
-      "story": "Find a Grave for Eva lists Nancy Ellen (Vaughn) Jones as Eva’s mother. Nancy’s memorial transcribes the Illinois death index and names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Those parents were not checked further and are not drawn. She married Anson L. Jones on 14 Jul 1880 in Bond County, as Nellie Vaughn. Her parents were probably William Vaughn and Frances Jane McKenzie."
+      "story": "Eva Blanche Jones’s mother, confirmed. She married Anson L. Jones on 14 Jul 1880 in Bond County, indexed as Nellie Vaughn, and is Nancy E. in the 1900 census with their daughter Blanch. Her parents were probably William Vaughn and Frances Jane McKenzie."
     },
     {
       "id": "joel-rushing-1799",
       "living": false,
       "inTree": true,
       "facts": [
-        "Children in the 1850 household, not drawn: Enoch D, Amanda A, Joel P, and Thomas S.",
-        "The 1894 biography says 1833. The 1883 history says December 1838.",
-        "Caution: the 1830 Anson County listings are most likely different men."
+        "The will names John W. with Joel’s other children. That is the proof he is John W.’s father.",
+        "Whether Susanna Haile was John W.’s mother is not stated in the will. She stays likely.",
+        "The 1894 biography says he arrived in 1833. The 1883 history says December 1838."
       ],
       "sources": [
         "fs-1850-joel",
@@ -2654,16 +2719,20 @@
         "fs-1840-perry-joel",
         "fs-1840-henry-joel",
         "perry-history-1883",
-        "rushing-1997"
+        "rushing-1997",
+        "fs-joel-will",
+        "fs-joel-estate",
+        "fs-joel-fg",
+        "fs-joel-il-death"
       ],
       "textCitations": [],
       "name": "Joel Rushing",
       "shortName": "Joel Rushing",
       "fanName": "Joel",
       "line": "rushing",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "5th great-grandfather",
-      "relation": "John W.’s probable father",
+      "relation": "John W.'s father",
       "notable": "County commissioner",
       "birth": {
         "date": "26 Dec 1799",
@@ -2673,7 +2742,7 @@
         "date": "10 Jul 1878",
         "place": "Pinckneyville, Perry County, Illinois"
       },
-      "story": "Probably John W. Rushing’s father. The 1883 county history says he was a native of Anson County, North Carolina, was taken to Bedford County, Tennessee, as a boy, married Susannah Hale there, and came to Perry County in December 1838. An 1894 biography of his son Evan B. says he arrived in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878. December 1838 is the date used here. The marriage to Susanna is confirmed by that 1883 history and by four Illinois marriage records of a son. John W. as their son stays likely: by 1850 John had his own household, and the 1880 census says his father was born in South Carolina. A Joel Rushing is in Perry County in 1840. The two 1830 Anson County entries most likely belong to other men, one born about 1796 and still in Anson in 1850, and one born in 1806."
+      "story": "John W. Rushing’s father, confirmed. His will, proved in October 1878, names John W. among the residuary heirs with Evan B., Enoch D., and Amanda A. Wilson, and the heirs of his son Thomas S. The 1883 county history says he was taken from Anson County, North Carolina, to Bedford County, Tennessee, as a boy, married Susannah Hale there, and came to Perry County in December 1838. An 1894 biography says he arrived in 1833. December 1838 is the date used here. He served as county commissioner and died in Pinckneyville on 10 Jul 1878. Of the two 1830 Anson County entries, the one on page 70 has a head aged 30 to 40, which could be him, so he may have been back in North Carolina that year. That point is unresolved."
     },
     {
       "id": "susanna-haile",
@@ -2708,7 +2777,7 @@
         "date": "1843",
         "place": "Illinois"
       },
-      "story": "Joel Rushing’s wife, confirmed as “Miss Susannah Hale” in the 1883 county history, and named in four Illinois marriage records of a son. She is only likely as John W.’s mother, because John W.’s link to Joel is not proven. The Perry County register records Joel Rushing and Mrs. Martha Wells on 25 Nov 1850, after Susanna’s death."
+      "story": "Joel Rushing’s first wife, named “Miss Susannah Hale” in the 1883 county history and in four Illinois marriage records of a son. The will does not say she was John W.’s mother, so that part stays likely."
     },
     {
       "id": "joseph-rushing-anson",
@@ -2824,16 +2893,18 @@
       "inTree": true,
       "facts": [],
       "sources": [
-        "wikitree-craig"
+        "wikitree-craig",
+        "fs-1850-joseph-craig",
+        "fs-1850-william-craig"
       ],
       "textCitations": [],
       "name": "Joseph Craig",
       "shortName": "Joseph Craig",
       "fanName": "Joseph Craig",
       "line": "craig",
-      "confidence": "possible",
+      "confidence": "likely",
       "role": "4th great-grandfather",
-      "relation": "Possible: Alexander’s father",
+      "relation": "Alexander’s probable father",
       "birth": {
         "date": "1811",
         "place": "Woodford County, Kentucky"
@@ -2841,7 +2912,7 @@
       "death": {
         "date": "1891"
       },
-      "story": "A lead only. WikiTree names him, with Rachel Couch, as Alexander Craig’s parents. The 1900 census says Alexander’s parents were born in Kentucky, which fits a Kentucky birth, and nothing further was checked."
+      "story": "Probably Alexander Craig’s father. The 1850 census of Perry County lists Joseph Craig, 36, born in Kentucky, in a household with Alexander, 5, born in Illinois. That fits Alexander’s 1844 birth and the 1900 census, which says his father was born in Kentucky. The census does not state the relationship. A different boy, Alexander P., age 5, lived next door with William Craig, so the namesake is not this Alexander."
     },
     {
       "id": "rachel-couch",
@@ -2861,7 +2932,7 @@
       "line": "couch",
       "confidence": "possible",
       "role": "4th great-grandmother",
-      "relation": "Possible: Alexander’s mother",
+      "relation": "Alexander’s possible mother",
       "birth": {
         "date": "1821"
       },
@@ -2869,7 +2940,7 @@
         "date": "1845",
         "place": "Randolph County, Illinois"
       },
-      "story": "Named with Joseph Craig in the same WikiTree account. A lead only. The dates are the tree’s dates and were not checked."
+      "story": "Possibly Alexander Craig’s mother. She is said to have died in 1845, so she is not the Elizabeth Crouch, 67, in Joseph’s 1850 household. The 1850 census makes Joseph likely. Rachel stays possible."
     },
     {
       "id": "enoch-deason",
@@ -3012,6 +3083,47 @@
       "role": "5th great-grandmother",
       "relation": "Lead only: William Vaughn’s mother",
       "story": "Named in the same forum post as Malachi Vaughn’s wife and William’s mother. No maiden name was given. A lead only."
+    },
+    {
+      "id": "nathaniel-jones",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fs-anson-marriage",
+        "fs-anson-marriage-2"
+      ],
+      "textCitations": [],
+      "name": "Nathaniel Jones",
+      "shortName": "Nathaniel Jones",
+      "fanName": "Nathaniel",
+      "line": "jones",
+      "confidence": "likely",
+      "role": "4th great-grandfather",
+      "relation": "Anson L. Jones’s probable father",
+      "story": "Named as Anson L. Jones’s father in the index of Anson’s 14 Jul 1880 marriage to Nellie Vaughn. The index is the only record seen, so this is likely."
+    },
+    {
+      "id": "sarah-mcneeley",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fs-anson-marriage",
+        "fs-anson-marriage-2"
+      ],
+      "textCitations": [],
+      "name": "Sarah J. (McNeeley) Jones",
+      "shortName": "Sarah J. (McNeeley) Jones",
+      "fanName": "Sarah J.",
+      "aka": [
+        "Sarah J. McNeeley"
+      ],
+      "line": "mcneeley",
+      "confidence": "likely",
+      "role": "4th great-grandmother",
+      "relation": "Anson L. Jones’s probable mother",
+      "story": "Named as Anson L. Jones’s mother in the same 1880 marriage index. Likely. No other record was seen."
     }
   ],
   "unions": [
@@ -3292,15 +3404,15 @@
       "children": [
         {
           "id": "joseph-peter-mcgowan",
-          "confidence": "likely"
+          "confidence": "confirmed"
         },
         {
           "id": "mary-conlon",
           "confidence": "likely"
         }
       ],
-      "confidence": "likely",
-      "note": "A family-submitted post and a Social Security-derived entry for daughter Mary Conlon. Married in San Francisco in 1894.",
+      "confidence": "confirmed",
+      "note": "Confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan.",
       "events": [
         {
           "label": "Marriage",
@@ -3318,7 +3430,7 @@
       "children": [
         {
           "id": "socorro-solis",
-          "confidence": "confirmed-as-named"
+          "confidence": "confirmed"
         },
         {
           "id": "louis-solis",
@@ -3341,8 +3453,8 @@
           "confidence": "confirmed"
         }
       ],
-      "confidence": "confirmed-as-named",
-      "note": "Jesus and Elena are named as the parents in Jess’s obituary and in Louis’s Social Security-derived entry. Lucky herself was confirmed by Jordon. Two daughters were both named Maria Elena: one living, married to Charlie Sorenson, and one who had died by 2010."
+      "confidence": "confirmed",
+      "note": "Confirmed. The 1950 census lists Socorro in the household of Jesus and Elena. Gabina Barrios headed that household."
     },
     {
       "id": "u-gabina",
@@ -3467,11 +3579,11 @@
       "children": [
         {
           "id": "nora-leahy",
-          "confidence": "lead"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "lead",
-      "note": "Names only, from Nora’s Social Security-derived index. Lead only."
+      "confidence": "confirmed",
+      "note": "Confirmed. Nora’s Social Security record, death record, and 1931 marriage record name Timothy Leahy and Margaret Hanley."
     },
     {
       "id": "u-thomas-mary",
@@ -3612,11 +3724,11 @@
       "children": [
         {
           "id": "aileen-wood-rushing",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. The 1920 census, the November 1911 Douglas County marriage, and Eva’s NUMIDENT entry, which names the child Aileen Wood Rushing, agree.",
+      "confidence": "confirmed",
+      "note": "Confirmed. Aileen’s Social Security record names her parents as Charlie A. Wood and Eva B. Jones. They married in November 1911 in Douglas County.",
       "events": [
         {
           "label": "Marriage",
@@ -3649,16 +3761,16 @@
       "children": [
         {
           "id": "eva-jones-wood",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. Nancy’s memorial transcribes the Illinois death index and names Anson L. (Lucius) Jones as her husband. Eva’s memorial names Nancy as her mother. They married on 14 Jul 1880 in Bond County, the index naming her Nellie Vaughn.",
+      "confidence": "confirmed",
+      "note": "Confirmed. The 1900 census lists Anson, Nancy E., and their daughter Blanch. They married on 14 Jul 1880 in Bond County.",
       "events": [
         {
           "label": "Marriage",
-          "confidence": "likely",
-          "text": "14 Jul 1880, Bond County, Illinois. The index names Anson L. Jones and Nellie Vaughn."
+          "confidence": "confirmed",
+          "text": "14 Jul 1880, Bond County, Illinois. The index names Anson L. Jones and Nellie Vaughn, and his parents as Nathaniel Jones and Sarah J. McNeeley."
         }
       ]
     },
@@ -3671,11 +3783,11 @@
       "children": [
         {
           "id": "john-w-rushing",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
       "confidence": "confirmed",
-      "note": "The marriage is confirmed by the 1883 county history: Joel married Susannah Hale in Bedford County, Tennessee, and came to Perry County in December 1838. John W. as their son stays likely.",
+      "note": "Confirmed as a couple, and Joel is confirmed as John W.’s father by the 1878 will. Susanna is confirmed as Joel’s wife. The will does not name her as John W.’s mother, so she stays likely.",
       "events": [
         {
           "label": "Arrival",
@@ -3723,11 +3835,11 @@
       "children": [
         {
           "id": "alexander-craig",
-          "confidence": "possible"
+          "confidence": "likely"
         }
       ],
-      "confidence": "possible",
-      "note": "Possible. One unsourced WikiTree profile names them as Alexander Craig’s parents. The 1900 census says those parents were born in Kentucky, which fits Joseph’s stated birthplace."
+      "confidence": "likely",
+      "note": "Joseph is likely, from the 1850 household that includes Alexander, age 5. Rachel, said to have died in 1845, stays possible."
     },
     {
       "id": "u-enoch-deason",
@@ -3794,6 +3906,21 @@
       ],
       "confidence": "lead",
       "note": "Lead only. Forum posts name Malachi and Nancy as William Vaughn’s parents."
+    },
+    {
+      "id": "u-nathaniel-sarah",
+      "partners": [
+        "nathaniel-jones",
+        "sarah-mcneeley"
+      ],
+      "children": [
+        {
+          "id": "anson-jones",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. Named only in the index of Anson’s 14 Jul 1880 marriage."
     }
   ],
   "story": [
@@ -5314,6 +5441,314 @@
       "site": "GenForum",
       "title": "Forum post: Frances Jane McKinzie married William Vaughn in Montgomery County, Illinois, in 1835. Unsourced.",
       "url": "https://www.genforum.genealogy.com/forum/surnames/topics/mckinsey/125/"
+    },
+    {
+      "id": "fs-joel-will",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Will of Joel Rushing, Perry County, proved October 1878. Residuary heirs include John W. Rushing.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95N-L94Z-1"
+    },
+    {
+      "id": "fs-joel-estate",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Estate docket of Joel Rushing. Martha Y. is the surviving wife, and the children are the heirs.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95J-69M9-V"
+    },
+    {
+      "id": "fs-joel-fg",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Find a Grave index: Joel Rushing, 26 Dec 1799 to 10 Jul 1878, Spring Hill Cemetery, Winkle",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVL4-FNC2"
+    },
+    {
+      "id": "fs-joel-il-death",
+      "lines": [
+        "rushing"
+      ],
+      "site": "FamilySearch",
+      "title": "Illinois death record: Joel Rushing, age 78, born in North Carolina",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HKQN-HDT2"
+    },
+    {
+      "id": "fs-1850-joseph-craig",
+      "lines": [
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "1850 census, Perry County: Joseph Craig, 36, born in Kentucky, in a household with Alexander, 5",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M856-J29"
+    },
+    {
+      "id": "fs-1850-william-craig",
+      "lines": [
+        "craig"
+      ],
+      "site": "FamilySearch",
+      "title": "1850 census, Perry County: the neighbor William Craig, with a different boy named Alexander P.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M856-JKT"
+    },
+    {
+      "id": "fs-anson-1900",
+      "lines": [
+        "jones",
+        "vaughn"
+      ],
+      "site": "FamilySearch",
+      "title": "1900 census, Larkinsburg Township, Clay County: Anson Jones, Nancy E., and their daughter Blanch",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSSX-49C"
+    },
+    {
+      "id": "fs-anson-marriage",
+      "lines": [
+        "jones",
+        "vaughn",
+        "mcneeley"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage index, 14 Jul 1880, Bond County: Anson L. Jones and Nellie Vaughn. His parents are Nathaniel Jones and Sarah J. McNeeley.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X2RN-GS6"
+    },
+    {
+      "id": "fs-anson-marriage-2",
+      "lines": [
+        "jones",
+        "vaughn"
+      ],
+      "site": "FamilySearch",
+      "title": "Second index entry for the 14 Jul 1880 marriage of Anson L. Jones and Nellie Vaughn",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HSCW-NVMM"
+    },
+    {
+      "id": "fs-wood-jones-1911",
+      "lines": [
+        "wood",
+        "jones"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage index, November 1911, Douglas County: Charles A. Wood and Eva Blanche Jones",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-FX5X"
+    },
+    {
+      "id": "fs-1930-rathjens",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "1930 census, Long Valley: William H. Rathjens, Augusta, and their daughter Elsie",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XCDZ-2BH"
+    },
+    {
+      "id": "fs-rathjens-nat-1921",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "Mendocino County naturalization, 1921: William Rathjens, spouse Augusta",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGG3-N9DM"
+    },
+    {
+      "id": "fs-1900-joseph-edmond",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "1900 census, Long Valley: Joseph E. Branscomb, born August 1865, with Zarilda and their son Leroy",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9P5-4G8"
+    },
+    {
+      "id": "fs-sheriff-fg",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "Find a Grave index, not checked against a stone: Joseph E. Branscomb, 1816 to 31 Jul 1865, Maysville, DeKalb County, Missouri",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVLJ-4R26"
+    },
+    {
+      "id": "fs-everett-birth",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "California Birth Index: Everett James Branscomb, mother’s maiden name Middleton",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V25F-2SW"
+    },
+    {
+      "id": "fs-everett-death",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Everett James Branscomb, mother’s maiden name Middleton",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VPHM-H74"
+    },
+    {
+      "id": "fs-1930-roy",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "1930 census, Long Valley: Roy E. Branscomb, Ruby, and their son Everett",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XCDZ-KLM"
+    },
+    {
+      "id": "fs-joseph-marriage-1931",
+      "lines": [
+        "mcgowan",
+        "leahy",
+        "tynan"
+      ],
+      "site": "FamilySearch",
+      "title": "Marriage, 20 May 1931, San Francisco: Joseph Peter McGowan, parents Peter J. McGowan and Annie Tynan, and Nora Leahy, parents Timothy Leahy and Margaret Hanley",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QL4B-1S6J"
+    },
+    {
+      "id": "fs-joseph-death-tynan",
+      "lines": [
+        "mcgowan",
+        "tynan"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Joseph Peter McGowan, mother’s maiden name Tynan",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VGRP-KY9"
+    },
+    {
+      "id": "fs-1910-annie",
+      "lines": [
+        "tynan",
+        "mcgowan"
+      ],
+      "site": "FamilySearch",
+      "title": "1910 census, San Francisco: Annie McGowan, a widow born in Ireland, with her son Joseph",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MVG9-N1V"
+    },
+    {
+      "id": "fs-1930-joseph-annie",
+      "lines": [
+        "mcgowan",
+        "tynan"
+      ],
+      "site": "FamilySearch",
+      "title": "1930 census, San Francisco: Joseph P. McGowan with his mother Annie B., born in the Irish Free State",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XC6T-B83"
+    },
+    {
+      "id": "fs-nora-numident",
+      "lines": [
+        "leahy"
+      ],
+      "site": "FamilySearch",
+      "title": "Social Security record: Nora Bridget Leahy, parents Timothy Leahy and Margaret Hanley",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6K49-BTHP"
+    },
+    {
+      "id": "fs-nora-death",
+      "lines": [
+        "leahy"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Nora McGowan, father Leahy, mother Hanley",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VGGL-491"
+    },
+    {
+      "id": "fs-1920-leahy",
+      "lines": [
+        "leahy"
+      ],
+      "site": "FamilySearch",
+      "title": "1920 census: Timothy Leahy and Margaret, both born in Ireland, with their daughter Nora",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHWK-LVN"
+    },
+    {
+      "id": "fs-1950-gabina",
+      "lines": [
+        "barrios",
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "1950 census, San Francisco: Gabina Barrios, a widow born in Mexico, with her daughter Elena and Elena’s husband Jesus",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6XGX-D3XX"
+    },
+    {
+      "id": "fs-1950-elena",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "1950 census, San Francisco: Elena Solis in her mother’s household, with her husband and children",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6XGX-D3XK"
+    },
+    {
+      "id": "fs-1940-jesus",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "1940 census, San Francisco: Jesus and Elena Solis, both born in Mexico. In 1935 they lived in El Paso.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K98G-TRG"
+    },
+    {
+      "id": "fs-jesus-draft",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "World War II draft card: Jesus Montemayor Solis, born 7 Dec 1912 in Mexico, registered in San Francisco",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGXB-C99S"
+    },
+    {
+      "id": "fs-jesus-death",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Jesus M. Solis, died 17 Jan 1982 in San Francisco, born 7 Dec 1912. The index says Texas and gives his mother’s maiden name as Montemayor.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VPX8-NQY"
+    },
+    {
+      "id": "fs-elena-nat",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "Naturalization index: Elena Hernandez Solis, 1973, San Francisco",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ST-FCN2"
+    },
+    {
+      "id": "fs-elena-ssdi",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "Social Security Death Index: Elena H. Solis, died 26 Feb 2010, San Mateo County",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VM8X-DXM"
+    },
+    {
+      "id": "fs-gabina-obit",
+      "lines": [
+        "barrios"
+      ],
+      "site": "FamilySearch",
+      "title": "Obituary index, 3 Mar 2010: Elena Hernandez Solis, parent Gabina Barrios, spouse Jesus M. Solis",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK2Y-GWXF"
+    },
+    {
+      "id": "fs-maria-e-death",
+      "lines": [
+        "solis"
+      ],
+      "site": "FamilySearch",
+      "title": "Texas death record: Maria E. Solis, born 13 Nov 1935 in Oakland, died 23 Jun 1937 in El Paso",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:K3HY-DC4"
     }
   ],
   "notables": [

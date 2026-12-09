@@ -202,11 +202,34 @@ a { color: var(--gold-ink); }
 .main { height: calc(100dvh - var(--top) - var(--tab)); position: relative; }
 .viewport, .panel { height: 100%; }
 .viewport { position: relative; overflow: hidden; }
-.canvas { position: absolute; left: 0; right: 0; top: 50px; bottom: 0; overflow: hidden; touch-action: none; }
+.canvas {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50px;
+  bottom: 0;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+}
+.canvas.is-panning,
+.canvas.is-panning * { cursor: grabbing !important; }
 #fan-view .canvas { bottom: 58px; }
 .panel { overflow: auto; -webkit-overflow-scrolling: touch; }
 
-.stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+  user-select: none;
+  -webkit-user-drag: none;
+}
 .edges { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 .edge { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .edge.kind-sibling { stroke: var(--gold); opacity: 0.7; }

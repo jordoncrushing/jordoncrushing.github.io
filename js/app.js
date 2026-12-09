@@ -417,7 +417,7 @@
     });
     svg.addEventListener("click", function (event) {
       if (event.target.closest && event.target.closest(".wedge-group")) return;
-      if (fanView.dragged) return;
+      if (fanView.dragged) { fanView.dragged = false; return; }
       openPerson(data.meta.subjectId);
     });
     fanView.center = { x: size / 2, y: size / 2, r: maxR };
@@ -474,70 +474,239 @@ function lastName(person) {
 
   function makeView(viewport, stage, min, max) {
     var view = { el: viewport, stage: stage, scale: 1, tx: 0, ty: 0, min: min, max: max, pointers: new Map() };
+    var paintQueued = false;
+    var coastId = 0;
+    var velX = 0;
+    var velY = 0;
+    var DRAG_THRESHOLD = 5;
+
+    function paint() {
+      stage.style.transform = "translate3d(" + view.tx + "px," + view.ty + "px,0) scale(" + view.scale + ")";
+    }
+    function requestPaint() {
+      if (paintQueued) return;
+      paintQueued = true;
+      requestAnimationFrame(function () {
+        paintQueued = false;
+        paint();
+      });
+    }
+    function stopCoast() {
+      if (coastId) cancelAnimationFrame(coastId);
+      coastId = 0;
+      velX = 0;
+      velY = 0;
+    }
     function apply(animate) {
-      stage.style.transition = animate ? "transform .45s cubic-bezier(.2,.7,.2,1)" : "none";
-      stage.style.transform = "translate(" + view.tx + "px," + view.ty + "px) scale(" + view.scale + ")";
+      stopCoast();
+      stage.style.transition = animate ? "transform .42s cubic-bezier(.22,.7,.2,1)" : "none";
+      paint();
       if (view === treeView) placeGenLabels();
     }
     view.apply = apply;
+    view.requestPaint = requestPaint;
+
+    function localPoint(clientX, clientY, rect) {
+      return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+    function zoomByFactor(clientX, clientY, factor, animate) {
+      var rect = viewport.getBoundingClientRect();
+      var p = localPoint(clientX, clientY, rect);
+      var next = clamp(view.scale * factor, view.min, view.max);
+      if (next === view.scale) return;
+      var k = next / view.scale;
+      view.tx = p.x - (p.x - view.tx) * k;
+      view.ty = p.y - (p.y - view.ty) * k;
+      view.scale = next;
+      if (animate) apply(true);
+      else {
+        stage.style.transition = "none";
+        requestPaint();
+      }
+    }
+    view.zoomByFactor = zoomByFactor;
+
+    var wheelDY = 0;
+    var wheelX = 0;
+    var wheelY = 0;
+    var wheelQueued = false;
     viewport.addEventListener("wheel", function (event) {
-      if (viewport.hidden) return;
       event.preventDefault();
-      zoomAt(view, event.clientX, event.clientY, Math.exp(-event.deltaY * 0.0014));
+      stopCoast();
+      var dy = event.deltaY;
+      if (event.deltaMode === 1) dy *= 16;
+      else if (event.deltaMode === 2) dy *= viewport.clientHeight;
+      wheelDY += dy;
+      wheelX = event.clientX;
+      wheelY = event.clientY;
+      if (wheelQueued) return;
+      wheelQueued = true;
+      requestAnimationFrame(function () {
+        wheelQueued = false;
+        var dyNow = wheelDY;
+        wheelDY = 0;
+        if (!dyNow) return;
+        zoomByFactor(wheelX, wheelY, Math.exp(-dyNow * 0.0015), false);
+      });
     }, { passive: false });
 
-    var drag = null;
-    viewport.addEventListener("pointerdown", function (event) {
-      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note")) return;
-      viewport.setPointerCapture(event.pointerId);
-      view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
-      if (view.pointers.size === 1) {
-        drag = { id: event.pointerId, x: event.clientX, y: event.clientY, tx: view.tx, ty: view.ty, moved: false, target: event.target };
-      }
+    viewport.addEventListener("dblclick", function (event) {
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
+      event.preventDefault();
+      stopCoast();
+      zoomByFactor(event.clientX, event.clientY, event.shiftKey ? 1 / 1.65 : 1.65, true);
     });
+
+    var drag = null;
+    var pinch = null;
+
+    function pointerPositions() {
+      return Array.from(view.pointers.values());
+    }
+    function beginPinch(rect) {
+      var pts = pointerPositions();
+      if (pts.length < 2) return;
+      var mid = localPoint((pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, rect);
+      pinch = {
+        dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1,
+        midX: mid.x,
+        midY: mid.y,
+        scale: view.scale,
+        tx: view.tx,
+        ty: view.ty,
+        rect: rect
+      };
+      drag = null;
+    }
+
+    viewport.addEventListener("pointerdown", function (event) {
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
+      stopCoast();
+      stage.style.transition = "none";
+      try { viewport.setPointerCapture(event.pointerId); } catch (err) { /* already released */ }
+      view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      var rect = viewport.getBoundingClientRect();
+      if (view.pointers.size >= 2) {
+        beginPinch(rect);
+        viewport.classList.add("is-panning");
+        return;
+      }
+      drag = {
+        id: event.pointerId,
+        x: event.clientX,
+        y: event.clientY,
+        tx: view.tx,
+        ty: view.ty,
+        moved: false,
+        rect: rect,
+        trail: [{ t: event.timeStamp, x: event.clientX, y: event.clientY }]
+      };
+    });
+
     viewport.addEventListener("pointermove", function (event) {
       if (!view.pointers.has(event.pointerId)) return;
       view.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
-      if (view.pointers.size >= 2) {
-        var pts = Array.from(view.pointers.values());
-        var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
-        if (view.pinch) zoomAt(view, (pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, dist / view.pinch);
-        view.pinch = dist;
-        drag = null;
+      if (view.pointers.size >= 2 && pinch) {
+        var pts = pointerPositions();
+        var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+        var rect = pinch.rect;
+        var mid = localPoint((pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, rect);
+        var next = clamp(pinch.scale * (dist / pinch.dist), view.min, view.max);
+        var worldX = (pinch.midX - pinch.tx) / pinch.scale;
+        var worldY = (pinch.midY - pinch.ty) / pinch.scale;
+        view.scale = next;
+        view.tx = mid.x - worldX * next;
+        view.ty = mid.y - worldY * next;
+        view.dragged = true;
+        requestPaint();
         return;
       }
       if (!drag || event.pointerId !== drag.id) return;
       var dx = event.clientX - drag.x;
       var dy = event.clientY - drag.y;
-      if (Math.hypot(dx, dy) > 6) drag.moved = true;
+      if (!drag.moved && Math.hypot(dx, dy) >= DRAG_THRESHOLD) {
+        drag.moved = true;
+        viewport.classList.add("is-panning");
+      }
+      if (!drag.moved) return;
       view.tx = drag.tx + dx;
       view.ty = drag.ty + dy;
-      apply(false);
+      drag.trail.push({ t: event.timeStamp, x: event.clientX, y: event.clientY });
+      if (drag.trail.length > 8) drag.trail.shift();
+      requestPaint();
     });
-    function end(event) {
+
+    function endGesture(event) {
+      var wasDrag = drag && drag.id === event.pointerId ? drag : null;
       view.pointers.delete(event.pointerId);
-      if (view.pointers.size < 2) view.pinch = 0;
-      if (drag && event.pointerId === drag.id) {
-        view.dragged = drag.moved;
+      try { viewport.releasePointerCapture(event.pointerId); } catch (err) { /* not captured */ }
+      if (view.pointers.size >= 2) return;
+      if (view.pointers.size === 1) {
+        pinch = null;
+        var remaining = pointerPositions()[0];
+        drag = {
+          id: Array.from(view.pointers.keys())[0],
+          x: remaining.x,
+          y: remaining.y,
+          tx: view.tx,
+          ty: view.ty,
+          moved: true,
+          rect: viewport.getBoundingClientRect(),
+          trail: [{ t: event.timeStamp, x: remaining.x, y: remaining.y }]
+        };
+        return;
+      }
+      pinch = null;
+      viewport.classList.remove("is-panning");
+      var coasting = false;
+      if (wasDrag) {
+        view.dragged = wasDrag.moved;
+        if (wasDrag.moved) {
+          var trail = wasDrag.trail;
+          var last = trail[trail.length - 1];
+          var i = trail.length - 1;
+          while (i > 0 && last.t - trail[i - 1].t < 80) i--;
+          var prev = trail[i];
+          var dt = last.t - prev.t;
+          if (dt >= 8 && dt < 160) {
+            velX = (last.x - prev.x) / dt * 16.7;
+            velY = (last.y - prev.y) / dt * 16.7;
+            var speed = Math.hypot(velX, velY);
+            if (speed > 42) {
+              velX = velX / speed * 42;
+              velY = velY / speed * 42;
+            }
+            if (speed > 1.4) {
+              coasting = true;
+              var step = function () {
+                velX *= 0.90;
+                velY *= 0.90;
+                if (Math.hypot(velX, velY) < 0.3) {
+                  coastId = 0;
+                  if (view === treeView) placeGenLabels();
+                  return;
+                }
+                view.tx += velX;
+                view.ty += velY;
+                paint();
+                coastId = requestAnimationFrame(step);
+              };
+              coastId = requestAnimationFrame(step);
+            }
+          }
+        }
         drag = null;
       }
+      if (!coasting && view === treeView) placeGenLabels();
     }
-    viewport.addEventListener("pointerup", end);
-    viewport.addEventListener("pointercancel", end);
+    viewport.addEventListener("pointerup", endGesture);
+    viewport.addEventListener("pointercancel", endGesture);
     return view;
   }
 
   function zoomAt(view, clientX, clientY, factor) {
     if (!view) return;
-    var rect = view.el.getBoundingClientRect();
-    var x = clientX - rect.left;
-    var y = clientY - rect.top;
-    var next = clamp(view.scale * factor, view.min, view.max);
-    var k = next / view.scale;
-    view.tx = x - (x - view.tx) * k;
-    view.ty = y - (y - view.ty) * k;
-    view.scale = next;
-    view.apply(false);
+    if (view.zoomByFactor) view.zoomByFactor(clientX, clientY, factor, false);
   }
 
   function zoomBy(view, factor) {
@@ -631,16 +800,23 @@ function lastName(person) {
 
   function placeGenLabels() {
     var host = $("gen-float");
-    if (!host || !treeView) return;
-    host.textContent = "";
+    if (!host || !treeView || !layout) return;
+    if (host.childElementCount !== layout.bands.length) {
+      host.textContent = "";
+      layout.bands.forEach(function (band) {
+        host.appendChild(el("span", { text: shortGen(band.label) }));
+      });
+    }
+    var height = treeView.el.clientHeight || 0;
     var last = -999;
-    layout.bands.forEach(function (band) {
+    Array.prototype.forEach.call(host.children, function (span, index) {
+      var band = layout.bands[index];
       var y = band.cy * treeView.scale + treeView.ty;
-      if (y < 52 || y > treeView.el.clientHeight - 8) return;
-      if (y - last < 22) return;
+      var visible = y >= 8 && y <= height - 8 && (y - last) >= 18;
+      span.style.display = visible ? "" : "none";
+      if (!visible) return;
+      span.style.top = y + "px";
       last = y;
-      var span = el("span", { text: shortGen(band.label), style: "top:" + y + "px" });
-      host.appendChild(span);
     });
   }
 

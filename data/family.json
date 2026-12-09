@@ -631,6 +631,19 @@
       "fanName": "Joleen"
     },
     {
+      "id": "larry-rushing",
+      "name": "Larry Rushing",
+      "shortName": "Larry Rushing",
+      "fanName": "Larry",
+      "living": true,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Great-uncle",
+      "relation": "Son of Rueben and Aileen; brother of Charlie and Joleen",
+      "story": "Son of Rueben and Aileen, and a brother of Charlie and Joleen. Uncle of Brent and Bart.",
+      "inTree": true
+    },
+    {
       "id": "everett-branscomb",
       "name": "Everett J. (James) Branscomb",
       "shortName": "Everett J. Branscomb",
@@ -2150,7 +2163,7 @@
         "Army enlistment at East St. Louis, 25 Apr 1942. A Social Security-derived entry says he entered 2 May 1942 and was released 27 Jan 1946. Branch Ordnance, grade Technician 5th Grade, married, two years of high school.",
         "Civilian occupation code 753 means semiskilled linemen and servicemen for telegraph, telephone, and power. That matches the telephone-company job in 1950.",
         "The 1920 census of Swanwick lists Ruben P, age 2, son of Thomas S and Alice H. The 1930 census of Pinckneyville lists Joe P, age 11, in the same family.",
-        "No obituary text was found. A Sonoma County obituary would be the record most likely to name Charlie."
+        "The 1990 obituary clipping confirms the Army service. It gives no newspaper name or date. The scan is Find a Grave memorial 123010535, photo 296139982."
       ],
       "sources": [
         "fs-1940-leroy",
@@ -2164,7 +2177,8 @@
         "sbn-rueben",
         "nara-occ-753",
         "fs-1920-swanwick",
-        "fs-1930-pinckneyville"
+        "fs-1930-pinckneyville",
+        "fg-rueben-obituary"
       ],
       "textCitations": [],
       "name": "Rueben Paris “Joe” Rushing",
@@ -2184,14 +2198,14 @@
       "birth": {
         "date": "1 Jan 1917 or 1 Jan 1919",
         "place": "Pinckneyville, Perry County, Illinois",
-        "note": "The birth year is unresolved. The 16 Oct 1940 draft card, the enlistment record, and the censuses give 1 Jan 1917. The California Death Index and Find a Grave give 1 Jan 1919."
+        "note": "The birth year is unresolved. The 16 Oct 1940 draft card, the enlistment record, and the censuses give 1 Jan 1917. The California Death Index, Find a Grave, and the 1990 obituary give 1 Jan 1919."
       },
       "death": {
         "date": "22 Jan 1990",
-        "place": "Sonoma County, California",
-        "note": "Buried at Mueller Hill Cemetery, Pinckneyville, Illinois. The veteran marker uses the nickname Joe. Mother’s maiden name Craig."
+        "place": "Santa Rosa, Sonoma County, California",
+        "note": "Died 22 Jan 1990 at Memorial Hospital in Santa Rosa. Buried at Mueller Hill Cemetery, Pinckneyville, Illinois. The 1990 obituary calls him a retired electrician and an Army veteran of World War II."
       },
-      "story": "Charlie’s father, confirmed. The 1940 census in Le Roy, McLean County, Illinois, lists him as Head, Aileen as Wife, and Charles T as Son. The 1950 census in Piatt County lists Thomas as Son and Joleen as Sister. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
+      "story": "Charlie’s father, confirmed. The 1940 census in Le Roy, McLean County, Illinois, lists him as Head, Aileen as Wife, and Charles T as Son. The 1950 census in Piatt County lists Thomas as Son and Joleen as Sister. He died 22 Jan 1990 in Santa Rosa, Sonoma County. The obituary clipping “Joe Rushing” calls him a retired electrician and an Army veteran of World War II, names his parents as Thomas and Alice (Craig) Rushing and his wife as Aileen Wood, and lists sons Tom and Larry and a daughter, Joleen. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
     },
     {
       "id": "aileen-wood-rushing",
@@ -3843,10 +3857,14 @@
         {
           "id": "joleen-rushing",
           "confidence": "confirmed"
+        },
+        {
+          "id": "larry-rushing",
+          "confidence": "confirmed"
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. The 1940 census lists Rueben as Head, Aileen as Wife, and Charles T as Son. The 1950 census lists Thomas as Son and Joleen as Sister. Find a Grave’s 1938 marriage date is a user entry, not a marriage record."
+      "note": "Confirmed. The 1940 census lists Rueben as Head, Aileen as Wife, and Charles T as Son. The 1950 census lists Thomas as Son and Joleen as Sister. The 1990 obituary lists sons Tom and Larry and a daughter, Joleen. Find a Grave’s 1938 marriage date is a user entry, not a marriage record."
     },
     {
       "id": "u-thomas-alice",
@@ -4198,11 +4216,11 @@
   "gaps": [
     {
       "title": "Charlie’s birth record",
-      "text": "Rueben and Aileen are confirmed as his parents by the 1940 census. Still missing are his Illinois birth record, a Social Security application, and an obituary that names them."
+      "text": "Rueben and Aileen are confirmed as his parents by the 1940 census, and Rueben’s 1990 obituary names a son Tom of Stockton. Still missing are Charlie’s Illinois birth record, a Social Security application, and Charlie’s own obituary."
     },
     {
       "title": "Obituaries for Rueben and Aileen",
-      "text": "No obituary text was found for Rueben, who died in 1990 in Sonoma County, or for Aileen, who died in 1998 in Sacramento. Those newspapers are not free online. An obituary would be likely to name Charlie, Joleen, and their parents."
+      "text": "Rueben’s 1990 obituary clipping is on his Find a Grave memorial. It names his parents, his wife Aileen Wood, and his children. Aileen’s own obituary, for her 1998 death in Sacramento, was not found."
     },
     {
       "title": "Rueben’s Army unit",
@@ -6105,6 +6123,15 @@
       "site": "FamilySearch",
       "title": "Lead only: San Francisco naturalization index, Peter F. Rathjens, born 1890. No link to Bill Rathjens is shown.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QGG3-P8SH"
+    },
+    {
+      "id": "fg-rueben-obituary",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Obituary clipping “Joe Rushing,” died 22 Jan 1990 in Santa Rosa, Sonoma County. Retired electrician and Army veteran of World War II. Memorial 123010535, photo 296139982. The scan shows no newspaper name or date.",
+      "url": "https://www.findagrave.com/memorial/123010535/ruben-paris-rushing#view-photo=296139982"
     }
   ],
   "notables": [
@@ -6177,8 +6204,8 @@
     {
       "personId": "rueben-paris-rushing",
       "title": "Military, documented",
-      "confidence": "likely",
-      "text": "Second World War Army enlistment at East St. Louis on 25 Apr 1942. A Social Security-derived entry says he entered 2 May 1942 and was released 27 Jan 1946. Branch Ordnance, grade Technician 5th Grade. His civilian occupation code, 753, is telephone linemen and servicemen, which matches his 1950 job. He is Charlie’s probable father."
+      "confidence": "confirmed",
+      "text": "Second World War Army enlistment at East St. Louis on 25 Apr 1942. A Social Security-derived entry says he entered 2 May 1942 and was released 27 Jan 1946. Branch Ordnance, grade Technician 5th Grade. His civilian occupation code, 753, is telephone linemen and servicemen, which matches his 1950 job. The 1990 obituary calls him an Army veteran of World War II, so the service is confirmed."
     },
     {
       "personId": "john-w-rushing",

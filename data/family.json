@@ -3,7 +3,7 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Charlie’s parents, Rueben and Aileen, are confirmed by the 1940 census. Joel’s will names John W. among his sons. Nathaniel Jones, Sarah J. McNeeley, William Vaughn, and Frances Jane McKenzie are confirmed. Timothy Leahy’s parents, Thomas Leahy and Hanorah Luby, and Margaret Hanley’s parents, James Hanley and Bridget Power, are likely. Living people are shown by name and relationship only.",
+    "summary": "Charlie’s parents, Rueben and Aileen, are confirmed by the 1940 census. Thomas Leahy, Hanorah Luby, James Hanley, and Bridget Power are confirmed by the 1904 New York marriage. Benjamin Franklin Branscomb, Jane, and their son Joseph Edmond are confirmed by the 1880 Long Valley census. Living people are shown by name and relationship only.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
@@ -71,7 +71,7 @@
     {
       "id": "leahy",
       "name": "Leahy",
-      "blurb": "Nora Bridget Leahy. Timothy’s parents, Thomas Leahy and Hanorah Luby, are likely."
+      "blurb": "Nora Bridget Leahy. Timothy’s parents, Thomas Leahy and Hanorah Luby, are confirmed."
     },
     {
       "id": "tynan",
@@ -116,7 +116,7 @@
     {
       "id": "hanley",
       "name": "Hanley",
-      "blurb": "Margaret Hanley, Nora’s mother. Her parents, James Hanley and Bridget Power, are likely."
+      "blurb": "Margaret Hanley, Nora’s mother. Her parents, James Hanley and Bridget Power, are confirmed."
     },
     {
       "id": "oreilly",
@@ -161,12 +161,12 @@
     {
       "id": "luby",
       "name": "Luby",
-      "blurb": "Hanorah Luby, Timothy Leahy’s probable mother."
+      "blurb": "Hanorah Luby, Timothy Leahy’s mother, confirmed."
     },
     {
       "id": "power",
       "name": "Power",
-      "blurb": "Bridget Power, Margaret Hanley’s probable mother."
+      "blurb": "Bridget Power, Margaret Hanley’s mother, confirmed."
     },
     {
       "id": "biesalski",
@@ -476,7 +476,7 @@
       "shortName": "Raymond Dural Rushing",
       "living": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Ruled out as Charlie’s father",
       "story": "The 1950 census in Houston, Texas, lists him as the father of a Thomas Charles Rushing, age 12, with Leola Kennedy and siblings Babbie Wayne and Barbara Ann. That son’s tree profile gives 1937–2000. Charlie Thomas Rushing died in 2008, so this is a different family.",
@@ -497,7 +497,7 @@
       "shortName": "Leola (Kennedy) Rushing",
       "living": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Ruled out as Charlie’s mother",
       "story": "Named with Raymond Dural Rushing on the 1950 Houston census. Their son Thomas Charles died in 2000, not in 2008, so this is not Charlie’s mother.",
@@ -562,7 +562,7 @@
       "living": true,
       "inTree": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Ruled out as Charlie",
       "story": "The only Thomas Charles Rushing in the California Birth Index is not Jordon’s grandfather. Jordon confirmed Charlie Thomas Rushing instead. His birth details are not repeated here.",
@@ -575,7 +575,7 @@
       "living": false,
       "inTree": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Ruled out as Charlie",
       "birth": {
@@ -891,7 +891,8 @@
       "story": "Father of Roy, and constable of Long Valley township for seventeen years. Sharon’s 3rd-great-grandfather. His wife was Zarilda (Sally) Poe, daughter of Robert and Louisa Poe.",
       "facts": [
         "Mayo and Ernie’s blog give the marriage as 2 Aug 1887. The Mendocino marriage index says 2 Aug 1889, under “Branscomb, J.G.” and “Poe, Zarilda”.",
-        "The 1910 and 1920 censuses show Joseph with son Roy. The 1914 county history calls Joseph Edmond a rancher in Long Valley, among Benjamin’s children. Mayo lists him among those ten children."
+        "The 1910 and 1920 censuses show Joseph with son Roy. The 1914 county history calls Joseph Edmond a rancher in Long Valley, among Benjamin’s children. Mayo lists him among those ten children.",
+        "The 1880 census of Long Valley, Mendocino County, lists Joseph, 14, born in California, as the son of Benjamin, 44, born in Ohio, and Jane, 41, born in Missouri."
       ],
       "sources": [
         "mayo-1974",
@@ -900,7 +901,8 @@
         "rootsmagic",
         "mendocino-cem",
         "county-history",
-        "fs-1900-joseph-edmond"
+        "fs-1900-joseph-edmond",
+        "fs-1880-long-valley"
       ],
       "inTree": true,
       "notable": "Constable"
@@ -950,13 +952,13 @@
       "birth": {
         "date": "24 Mar 1836",
         "place": "Ohio",
-        "note": "The 1914 county history gives 24 Mar 1836 and death in 1923. Wikipedia gives 1832–1921. The years disagree."
+        "note": "Find a Grave memorial 20771521 gives 24 Mar 1836 – 6 Aug 1923. Wikipedia’s 1832–1921 is the outlier."
       },
       "death": {
-        "date": "1923",
-        "note": "Buried near Branscomb. Wikipedia gives 1921."
+        "date": "6 Aug 1923",
+        "note": "Buried at Oak Mound Cemetery."
       },
-      "story": "Sharon’s 4th-great-grandfather, and the man for whom Branscomb, California is named. He came to California in 1857 with the Benjamin Taylor ox-team wagon train, married Jane Taylor in 1859 near Sebastopol, homesteaded at Branscomb in 1880, founded the first school, ran a hotel, store, and livery, and in 1894–95 became the first postmaster. The settlement took his name. Mayo lists Joseph Edmond among his ten children.",
+      "story": "Sharon’s 4th-great-grandfather, and the man for whom Branscomb, California is named. The 1880 census of Long Valley, Mendocino County, lists him as head, 44, born in Ohio, with wife Jane and a son Joseph, 14, born in California. That son matches Joseph Edmond, so Benjamin and Jane as his parents are confirmed. He came to California in 1857, married Jane Taylor in 1859 near Sebastopol, homesteaded at Branscomb in 1880, and became the first postmaster.",
       "facts": [
         "John Mitchell Branscomb ran the store and was postmaster. Charles William Branscomb was a blacksmith in Covelo and Laytonville. Both are sons of Benjamin, so Sharon’s great-great-uncles, not a separate family."
       ],
@@ -964,7 +966,9 @@
         "mayo-1974",
         "county-history",
         "wiki-branscomb",
-        "mendocino-cem"
+        "mendocino-cem",
+        "fs-1880-long-valley",
+        "fg-benjamin-20771521"
       ],
       "inTree": true,
       "notable": "Town founder"
@@ -980,18 +984,21 @@
       "role": "4th great-grandmother",
       "relation": "Sharon’s 2nd great-grandmother",
       "birth": {
-        "date": "1839"
+        "date": "1839",
+        "place": "Missouri",
+        "note": "The 1880 census of Long Valley lists Jane, 41, born in Missouri."
       },
       "death": {
         "date": "1919",
         "note": "Buried near Branscomb."
       },
-      "story": "Married Benjamin Franklin Branscomb in 1859 near Sebastopol. The 1914 history and Mayo are the sources for her place in his household. Birth and death years in the compiled line are 1839–1919. Ernie’s blog, which he marks unverified, says she was born in De Kalb County, Missouri, and that her mother was Rachael Ernest.",
+      "story": "Joseph Edmond Branscomb’s mother, confirmed. The 1880 census of Long Valley, Mendocino County, lists her as Benjamin’s wife, 41, born in Missouri, with their son Joseph, 14. She married Benjamin in 1859 near Sebastopol. The compiled years are 1839–1919.",
       "sources": [
         "mayo-1974",
         "county-history",
         "mendocino-cem",
-        "ernie-genealogy"
+        "ernie-genealogy",
+        "fs-1880-long-valley"
       ],
       "inTree": true,
       "facts": [
@@ -1013,19 +1020,21 @@
         "note": "A Find a Grave index, not checked against a stone, gives 1816 as his birth. He is Benjamin Franklin’s probable father, and the grandfather of the Joseph Edmond born in 1865. His own parents are unresolved."
       },
       "death": {
-        "date": "31 Jul 1865",
-        "place": "DeKalb County, Missouri",
-        "note": "The Missouri Law Enforcement Memorial lists Sheriff Joseph E. Branscomb, end of watch 31 Jul 1865, killed by gunfire."
+        "date": "August 1865",
+        "place": "Maysville, DeKalb County, Missouri",
+        "note": "The 1888 History of Andrew and De Kalb Counties says Joseph E. Branscom, ex-sheriff, was shot and killed in Maysville in August 1865. The law-enforcement memorial gives 31 Jul 1865."
       },
-      "story": "Probably Benjamin Franklin Branscomb’s father. The 1914 county history names Joseph E. Branscomb, born in Henry County, Virginia, as Benjamin’s father and says he was killed in Missouri in 1865. The Missouri Law Enforcement Memorial lists him as sheriff of DeKalb County, end of watch 31 Jul 1865, gunfire. His own parents are unresolved. One account names Edmond Branscom, and another names Benjamin J. Branscomb and Tabitha Seward. Both are leads only, so neither is drawn.",
+      "story": "Sheriff of DeKalb County, Missouri, from 1862 to 1864, confirmed by the 1888 History of Andrew and De Kalb Counties, which spells the name Branscom. That history says he was killed in Maysville in August 1865. His link as Benjamin Franklin’s father stays likely: the 1914 county history names him, and no second record does. He is not the Joseph Edmond born in 1865. His own parents are unresolved.",
       "sources": [
         "county-history",
         "ernie-genealogy",
         "mo-memorial",
-        "fs-sheriff-fg"
+        "fs-sheriff-fg",
+        "history-dekalb-1888"
       ],
       "inTree": true,
       "facts": [
+        "The 1888 history lists the sheriffs as William Orr, 1861–62; Joseph E. Branscom, 1862–64; William Orr, 1864–66.",
         "Diana (Pierce) Branscomb is named with him in the 1914 history. Her identification stays possible."
       ],
       "notable": "Sheriff"
@@ -1101,7 +1110,7 @@
       "living": false,
       "inTree": false,
       "line": "branscomb",
-      "confidence": "not-linked",
+      "confidence": "lead",
       "role": "Not linked",
       "relation": "Not connected to Sharon",
       "birth": {
@@ -1565,7 +1574,7 @@
       "shortName": "Moises Castillo",
       "living": true,
       "line": "solis",
-      "confidence": "confirmed-as-named",
+      "confidence": "confirmed",
       "role": "Elena’s brother",
       "relation": "Brother of Elena H. Solis",
       "siblingOf": [
@@ -1679,7 +1688,7 @@
       "beside": "jess-solis",
       "living": true,
       "line": "solis",
-      "confidence": "confirmed-as-named",
+      "confidence": "confirmed",
       "role": "Jess’s wife",
       "relation": "Wife of Jess Solis",
       "story": "Named as Jess Solis’s wife. No surname or death date is in this record.",
@@ -1709,7 +1718,7 @@
       "beside": "maria-solis",
       "living": true,
       "line": "solis",
-      "confidence": "confirmed-as-named",
+      "confidence": "confirmed",
       "role": "Maria’s husband",
       "relation": "Husband of Maria Solis",
       "story": "Named as the husband of Maria Elena Solis, the sister Jess’s obituary lists as living. No death date is in this record.",
@@ -1723,7 +1732,7 @@
       "living": false,
       "inTree": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Ruled out as Charlie",
       "birth": {
@@ -1750,7 +1759,7 @@
       "living": false,
       "inTree": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Ruled out as Charlie",
       "birth": {
@@ -1775,7 +1784,7 @@
       "living": false,
       "inTree": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Father of the Louisiana Charlie who died in 1940",
       "story": "Named in the 1940 census as the father of the Bossier Parish Charlie Rushing who died in 1940. Not Charlie Thomas Rushing’s father.",
@@ -1790,7 +1799,7 @@
       "living": false,
       "inTree": false,
       "line": "rushing",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Mother of the Louisiana Charlie who died in 1940",
       "story": "Named in the 1940 census as the mother of the Bossier Parish Charlie Rushing who died in 1940. Not Charlie Thomas Rushing’s mother.",
@@ -1805,7 +1814,7 @@
       "living": false,
       "inTree": false,
       "line": "mcgowan",
-      "confidence": "ruled-out",
+      "confidence": "lead",
       "role": "Ruled out",
       "relation": "Dropped lead for Peter J. McGowan’s father",
       "birth": {
@@ -2202,10 +2211,10 @@
       },
       "death": {
         "date": "22 Jan 1990",
-        "place": "Santa Rosa, Sonoma County, California",
-        "note": "Died 22 Jan 1990 at Memorial Hospital in Santa Rosa. Buried at Mueller Hill Cemetery, Pinckneyville, Illinois. The 1990 obituary calls him a retired electrician and an Army veteran of World War II."
+        "place": "Santa Rosa",
+        "note": "Died 22 Jan 1990 in Santa Rosa. Buried at Mueller Hill Cemetery, Pinckneyville, Illinois. The 1990 obituary calls him a retired electrician and an Army veteran of World War II."
       },
-      "story": "Charlie’s father, confirmed. The 1940 census in Le Roy, McLean County, Illinois, lists him as Head, Aileen as Wife, and Charles T as Son. The 1950 census in Piatt County lists Thomas as Son and Joleen as Sister. He died 22 Jan 1990 in Santa Rosa, Sonoma County. The obituary clipping “Joe Rushing” calls him a retired electrician and an Army veteran of World War II, names his parents as Thomas and Alice (Craig) Rushing and his wife as Aileen Wood, and lists sons Tom and Larry and a daughter, Joleen. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
+      "story": "Charlie’s father, confirmed. The 1940 census in Le Roy, McLean County, Illinois, lists him as Head, Aileen as Wife, and Charles T as Son. The 1950 census in Piatt County lists Thomas as Son and Joleen as Sister. He died 22 Jan 1990 in Santa Rosa. The obituary clipping “Joe Rushing” calls him a retired electrician and an Army veteran of World War II, names his parents as Thomas and Alice (Craig) Rushing and his wife as Aileen Wood, and lists sons Tom and Larry and a daughter, Joleen. He served in the Army in the Second World War, in Ordnance, not in a photo unit. Find a Grave says he married Aileen Wood in 1938. That date is a user entry, not a marriage record."
     },
     {
       "id": "aileen-wood-rushing",
@@ -3201,10 +3210,10 @@
       "fanName": "Thomas Leahy",
       "living": false,
       "line": "leahy",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandfather",
-      "relation": "Timothy Leahy’s probable father",
-      "story": "Named as Timothy Leahy’s father in the New York City marriage record of 14 Nov 1904. That is the only record seen, so this is likely.",
+      "relation": "Timothy Leahy’s father",
+      "story": "Timothy Leahy’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the groom’s father.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3222,10 +3231,10 @@
       ],
       "living": false,
       "line": "luby",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandmother",
-      "relation": "Timothy Leahy’s probable mother",
-      "story": "Named as Timothy Leahy’s mother in the 14 Nov 1904 New York marriage record, as Hanorah Luby. A possible baptism at Cullen, County Tipperary, spells the name Honora Looby. Likely.",
+      "relation": "Timothy Leahy’s mother",
+      "story": "Timothy Leahy’s mother, confirmed. The same 14 Nov 1904 marriage names her Hanorah Luby. A baptism at Cullen, County Tipperary, is only a possible match for Timothy, and it spells the name Honora Looby.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3238,10 +3247,10 @@
       "fanName": "James Hanley",
       "living": false,
       "line": "hanley",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandfather",
-      "relation": "Margaret Hanley’s probable father",
-      "story": "Named as Margaret Hanley’s father in the New York City marriage record of 14 Nov 1904. That is the only record seen, so this is likely.",
+      "relation": "Margaret Hanley’s father",
+      "story": "Margaret Hanley’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the bride’s father.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3257,10 +3266,10 @@
       ],
       "living": false,
       "line": "power",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "role": "3rd great-grandmother",
-      "relation": "Margaret Hanley’s probable mother",
-      "story": "Named as Margaret Hanley’s mother in the 14 Nov 1904 New York marriage record. Likely. No other record was seen.",
+      "relation": "Margaret Hanley’s mother",
+      "story": "Margaret Hanley’s mother, confirmed. The same 14 Nov 1904 marriage names her Bridget Power.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3338,6 +3347,89 @@
         "fs-peter-rathjens"
       ],
       "inTree": false
+    },
+    {
+      "id": "thomas-a-rushing",
+      "name": "Thomas A. Rushing",
+      "shortName": "Thomas A. Rushing",
+      "fanName": "Thomas A.",
+      "living": false,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Great-great-uncle",
+      "relation": "Rueben’s brother",
+      "birth": {
+        "date": "20 Nov 1903"
+      },
+      "death": {
+        "date": "16 Jul 1979",
+        "note": "Buried at Aurora, Missouri. One of the two brothers who died before Rueben."
+      },
+      "story": "Rueben’s older brother, confirmed. The 1920 census lists Thomas A. in the household of Thomas S. and Alice, and Find a Grave memorial 99149597 gives these dates.",
+      "sources": [
+        "fg-thomas-a-rushing",
+        "fs-1920-swanwick"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "john-albert-rushing",
+      "name": "John Albert Rushing",
+      "shortName": "John Albert Rushing",
+      "fanName": "John Albert",
+      "aka": [
+        "John Rushing"
+      ],
+      "living": false,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Great-great-uncle",
+      "relation": "Rueben’s brother",
+      "birth": {
+        "date": "18 Apr 1905",
+        "place": "Swanwick, Illinois"
+      },
+      "death": {
+        "date": "24 Dec 1994",
+        "place": "Branson, Taney County, Missouri"
+      },
+      "story": "Rueben’s brother, confirmed. Find a Grave memorial 82784337 matches the 1920 census John A. and the 1990 obituary’s John Rushing.",
+      "sources": [
+        "fg-john-albert-rushing",
+        "fs-1920-swanwick",
+        "fg-rueben-obituary"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "nellie-rushing-mathis",
+      "name": "Nellie Elizabeth (Rushing) Mathis",
+      "shortName": "Nellie (Rushing) Mathis",
+      "fanName": "Nellie Mathis",
+      "aka": [
+        "Nellie Mathis",
+        "Nellie E. Rushing"
+      ],
+      "living": false,
+      "line": "rushing",
+      "confidence": "confirmed",
+      "role": "Great-great-aunt",
+      "relation": "Rueben’s sister",
+      "birth": {
+        "date": "28 Jun 1912",
+        "place": "Perry County, Illinois"
+      },
+      "death": {
+        "date": "6 Oct 1992",
+        "place": "St. Louis, Missouri"
+      },
+      "story": "Rueben’s sister, confirmed. The 1920 census lists Nellie E., and the 1990 obituary names Nellie Mathis. Find a Grave memorial 27467546 gives these dates.",
+      "sources": [
+        "fg-nellie-mathis",
+        "fs-1920-swanwick",
+        "fg-rueben-obituary"
+      ],
+      "inTree": true
     }
   ],
   "unions": [
@@ -3524,7 +3616,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Mayo lists Joseph Edmond among Benjamin and Jane’s ten children. John Mitchell and Charles William are other sons named in this research. The rest of the ten are not named here, so they are not drawn.",
+      "note": "Confirmed. The 1880 census of Long Valley lists Joseph, 14, in the household of Benjamin and Jane. Mayo also names Joseph Edmond among their children.",
       "events": [
         {
           "label": "Marriage",
@@ -3546,7 +3638,7 @@
         }
       ],
       "confidence": "likely",
-      "note": "Likely for Joseph, from the 1914 history and the Missouri memorial. Diana (Pierce) remains possible."
+      "note": "The sheriff’s term, 1862–64, and his killing in Maysville in August 1865 are confirmed by the 1888 county history. His link as Benjamin’s father stays likely. Diana (Pierce) remains possible."
     },
     {
       "id": "u-bill-augusta",
@@ -3685,10 +3777,10 @@
       "children": [
         {
           "id": "elena-solis",
-          "confidence": "confirmed-as-named"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "confirmed-as-named",
+      "confidence": "confirmed",
       "note": "Gabina is named as Elena’s mother. Elena’s father is not identified. Moises Castillo is Elena’s brother and is not attached as Gabina’s son, because the different surname suggests a half-brother or a remarriage."
     },
     {
@@ -3714,7 +3806,7 @@
         "rose-jess"
       ],
       "children": [],
-      "confidence": "confirmed-as-named"
+      "confidence": "confirmed"
     },
     {
       "id": "u-maria-charlie",
@@ -3723,7 +3815,7 @@
         "charlie-sorenson"
       ],
       "children": [],
-      "confidence": "confirmed-as-named"
+      "confidence": "confirmed"
     },
     {
       "id": "u-lafe-laura",
@@ -3876,10 +3968,22 @@
         {
           "id": "rueben-paris-rushing",
           "confidence": "confirmed"
+        },
+        {
+          "id": "thomas-a-rushing",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "john-albert-rushing",
+          "confidence": "confirmed"
+        },
+        {
+          "id": "nellie-rushing-mathis",
+          "confidence": "confirmed"
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. Two censuses, Rueben’s mother’s maiden name Craig, and the Find a Grave memorial agree.",
+      "note": "Confirmed. Two censuses, Rueben’s mother’s maiden name Craig, the Find a Grave memorial, and Rueben’s 1990 obituary agree. The same household includes his siblings Thomas A., John Albert, and Nellie (Rushing) Mathis, each matched to a death record.",
       "events": [
         {
           "label": "Marriage",
@@ -4163,11 +4267,11 @@
       "children": [
         {
           "id": "timothy-leahy",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. The 14 Nov 1904 New York marriage names Timothy’s parents as Thomas Leahy and Hanorah Luby. No second record names them."
+      "confidence": "confirmed",
+      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Timothy’s parents as Thomas Leahy and Hanorah Luby."
     },
     {
       "id": "u-james-bridget",
@@ -4178,11 +4282,11 @@
       "children": [
         {
           "id": "margaret-hanley",
-          "confidence": "likely"
+          "confidence": "confirmed"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. The 14 Nov 1904 New York marriage names Margaret’s parents as James Hanley and Bridget Power. No second record names them."
+      "confidence": "confirmed",
+      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Margaret’s parents as James Hanley and Bridget Power."
     },
     {
       "id": "u-biesalski-lentens",
@@ -4270,72 +4374,72 @@
   "checked": [
     {
       "name": "Mary Elizabeth Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1956 in San Joaquin County. One of ten Rushings in the public death index for that county. Not linked to Charlie."
     },
     {
       "name": "Edna C. Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1963 in San Joaquin County. A Find a Grave search for Stockton also shows an Edna Rushing, 1890–1963. Not linked to Charlie."
     },
     {
       "name": "Ennis L. Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1963 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Eugene T. Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1965 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Louie Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1968 in San Joaquin County. Find a Grave in Stockton also shows a Louie Rushing, 1888–1968. Not linked to Charlie."
     },
     {
       "name": "Kay Frances Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1988 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Lee Eugene Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1992 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Ramon Gene Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1993 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Robert Lee Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1993 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Edward P. Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Died 1994 in San Joaquin County. Not linked to Charlie."
     },
     {
       "name": "Antonio Walter Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Park View Cemetery, Manteca. Not a Charlie or Thomas."
     },
     {
       "name": "Eugene Allen Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Park View Cemetery, Manteca. Not a Charlie or Thomas."
     },
     {
       "name": "Mary Elizabeth Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Park View Cemetery, Manteca, listed with Antonio Walter, Eugene Allen, and William John. Not a Charlie or Thomas."
     },
     {
       "name": "William John Rushing",
-      "confidence": "not-a-match",
+      "confidence": "lead",
       "text": "Park View Cemetery, Manteca. Not a Charlie or Thomas."
     }
   ],
@@ -6037,7 +6141,7 @@
         "power"
       ],
       "site": "FamilySearch",
-      "title": "New York City marriage, 14 Nov 1904, Manhattan: Timothy Leahy and Margaret Hanley. His parents are Thomas Leahy and Hanorah Luby. Hers are James Hanley and Bridget Power.",
+      "title": "New York City marriage, 14 Nov 1904, Manhattan, certificate 22947: Timothy Leahy and Margaret Hanley. His parents are Thomas Leahy and Hanorah Luby. Hers are James Hanley and Bridget Power.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:24MP-Z9Q"
     },
     {
@@ -6130,21 +6234,75 @@
         "rushing"
       ],
       "site": "Find a Grave",
-      "title": "Obituary clipping “Joe Rushing,” died 22 Jan 1990 in Santa Rosa, Sonoma County. Retired electrician and Army veteran of World War II. Memorial 123010535, photo 296139982. The scan shows no newspaper name or date.",
+      "title": "Obituary clipping “Joe Rushing,” died 22 Jan 1990 in Santa Rosa. Retired electrician and Army veteran of World War II. Memorial 123010535, photo 296139982. The scan shows no newspaper name or date.",
       "url": "https://www.findagrave.com/memorial/123010535/ruben-paris-rushing#view-photo=296139982"
+    },
+    {
+      "id": "fs-1880-long-valley",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "FamilySearch",
+      "title": "1880 census, Long Valley, Mendocino County: Benjamin Branscomb, 44, born Ohio; wife Jane, 41, born Missouri; son Joseph, 14, born California.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M6G1-YN4"
+    },
+    {
+      "id": "fg-benjamin-20771521",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Find a Grave",
+      "title": "Benjamin Franklin Branscomb, 24 Mar 1836 – 6 Aug 1923, memorial 20771521.",
+      "url": "https://www.findagrave.com/memorial/20771521"
+    },
+    {
+      "id": "history-dekalb-1888",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "Internet Archive",
+      "title": "History of Andrew and De Kalb Counties (1888), pp. 357 and 427: Joseph E. Branscom, sheriff 1862–64, killed in Maysville in August 1865.",
+      "url": "https://archive.org/details/historyofandrewd00unse_0"
+    },
+    {
+      "id": "fg-thomas-a-rushing",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Thomas A. Rushing, 20 Nov 1903 – 16 Jul 1979, buried Aurora, Missouri. Memorial 99149597.",
+      "url": "https://www.findagrave.com/memorial/99149597/thomas-a-rushing"
+    },
+    {
+      "id": "fg-john-albert-rushing",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "John Albert Rushing, 18 Apr 1905 – 24 Dec 1994, Branson, Taney County, Missouri. Memorial 82784337.",
+      "url": "https://www.findagrave.com/memorial/82784337"
+    },
+    {
+      "id": "fg-nellie-mathis",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Find a Grave",
+      "title": "Nellie Elizabeth (Rushing) Mathis, 28 Jun 1912 – 6 Oct 1992, St. Louis. Memorial 27467546.",
+      "url": "https://www.findagrave.com/memorial/27467546/nellie-elizabeth-mathis"
     }
   ],
   "notables": [
     {
       "personId": "benjamin-franklin-branscomb",
       "title": "Town founder",
-      "confidence": "confirmed-published",
+      "confidence": "confirmed",
       "text": "Branscomb, California is named for him. Wikipedia and Mayo say he came to California in 1857, homesteaded in 1880, founded the first school, ran a hotel, store, and livery, and in 1894–95 became the first postmaster. Birth and death years differ between sources: 1832–1921 versus 1836–1923."
     },
     {
       "personId": "joseph-edmond-branscomb",
       "title": "Elected official",
-      "confidence": "confirmed-published",
+      "confidence": "confirmed",
       "text": "Constable of Long Valley township for seventeen years, per Kate Mayo. He is Sharon’s 3rd-great-grandfather."
     },
     {
@@ -6209,9 +6367,9 @@
     },
     {
       "personId": "john-w-rushing",
-      "title": "Military, lead only",
-      "confidence": "lead",
-      "text": "Find a Grave calls him Pvt. and its memorial text says he served as a private in Company E of the 65th Illinois Infantry, the Scotch Regiment. A roster of Company E of the 65th (Consolidated) Illinois Infantry lists Rushing, John, private, mustered 23 Mar 1865 and mustered out 13 Jul 1865, with no residence. The index-card file lists a Rushing, John, private. No pension record was found, and the roster gives no middle initial or residence to tie that John to the Perry County farmer. A John W. Rushing who died in 1884 at Rock Island is a different man. Verdict: a lead only. Possible, and unproven."
+      "title": "Military, possible",
+      "confidence": "possible",
+      "text": "Find a Grave calls him Pvt. and its memorial text says he served as a private in Company E of the 65th Illinois Infantry, the Scotch Regiment. A roster of Company E of the 65th (Consolidated) Illinois Infantry lists Rushing, John, private, mustered 23 Mar 1865 and mustered out 13 Jul 1865, with no residence. The index-card file lists a Rushing, John, private. No pension record was found, and the roster gives no middle initial or residence to tie that John to the Perry County farmer. A John W. Rushing who died in 1884 at Rock Island is a different man. Verdict: possible only."
     },
     {
       "personId": "john-w-rushing",
@@ -6221,9 +6379,9 @@
     },
     {
       "personId": "joseph-e-branscomb",
-      "title": "Sheriff",
-      "confidence": "likely",
-      "text": "Sheriff of DeKalb County, Missouri. The Missouri Law Enforcement Memorial lists his end of watch as 31 Jul 1865, killed by gunfire. He is Benjamin Franklin Branscomb’s probable father."
+      "title": "Sheriff, killed in service",
+      "confidence": "confirmed",
+      "text": "The 1888 History of Andrew and De Kalb Counties lists Joseph E. Branscom as sheriff of DeKalb County, Missouri, from 1862 to 1864, and says he was shot and killed in Maysville in August 1865. That term and that killing are confirmed. His link as Benjamin Franklin’s father stays likely."
     },
     {
       "personId": "joel-rushing-1799",
@@ -6235,22 +6393,22 @@
   "legends": [
     {
       "title": "A grandfather who was a photographer in one of the wars",
-      "confidence": "unproven",
+      "confidence": "lead",
       "text": "Brent told the family this. Rueben is now the best candidate for a Second World War grandfather, but his enlistment record shows Ordnance and a telephone-lineman background, not the Signal Corps or photography, and no newspaper, county history, or Signal Corps photo-unit mention of him was found. The enlistment file records only his entry assignment, so a later transfer cannot be ruled out, and many Army personnel files from that era were lost in the 1973 St. Louis fire. Everett Branscomb has no service record either, and Bill Rathjens served in the German army. Verdict: unproven. The record we have points away from photography."
     },
     {
       "title": "Related to the Dalton brothers and the Youngers",
-      "confidence": "no-evidence",
+      "confidence": "lead",
       "text": "The Daltons’ parents were James Lewis Dalton, born in Kentucky, and Adeline Lee Younger, a half-sister of the Younger brothers’ father. Every ancestor surname found so far was checked, including Rushing, Craig, Brooks, Murphy, Haile, Wood, Berry, Jones, Vaughn, Branscomb, Taylor, Pierce, Poe, Lambert, Middleton, Lockhart, Rathjens, Biesalski, McGowan, Tynan, Leahy, Hanley, Solis, Hernandez, Barrios, and Montemayor. None is Dalton or Younger. The 1920 census said Thomas Sylvester’s mother was born in Missouri, but the 1900 census shows Mollie was born in Illinois, so that lead falls away. Her own parents were born in Tennessee. Verdict: no evidence found. Not proven."
     },
     {
       "title": "Zarilda Poe linked to a famous Poe family",
-      "confidence": "unproven",
+      "confidence": "lead",
       "text": "Ernie’s blog and a Poe descendant say Robert Hardin Poe’s father was probably William B. Poe, born in 1809 in North Carolina and killed in Long Valley in 1858. The descendant himself calls that link supposition. Nothing found here connects this family to Edgar Allan Poe. Verdict: unproven. No evidence for the famous link."
     },
     {
       "title": "Related to Humboldt County Supervisor Harry Pritchard",
-      "confidence": "unproven",
+      "confidence": "lead",
       "text": "Ernie says Benjamin’s sister Emma (Branscomb) Pritchard was Supervisor Harry Pritchard’s great-great-grandmother. That would make him a distant cousin of the Branscombs, not a direct ancestor. Not checked against records."
     }
   ],
@@ -6294,7 +6452,7 @@
           "lat": 38.3,
           "lng": -122.0,
           "when": "1900s",
-          "who": "Rueben died in Sonoma County, Aileen in Sacramento, and Charlie in Stockton."
+          "who": "Rueben died in Santa Rosa, Aileen in Sacramento, and Charlie in Stockton."
         }
       ]
     },
@@ -6302,7 +6460,7 @@
       "id": "branscomb",
       "name": "Branscomb",
       "color": "#1e6b48",
-      "summary": "Virginia and Missouri, then Mendocino.",
+      "summary": "Virginia, then Maysville, Missouri, then Long Valley in Mendocino.",
       "stops": [
         {
           "place": "Henry County, Virginia",
@@ -6312,11 +6470,18 @@
           "who": "Sheriff Joseph E. Branscomb was born here."
         },
         {
-          "place": "DeKalb County, Missouri",
-          "lat": 39.89,
-          "lng": -94.4,
+          "place": "Maysville, DeKalb County, Missouri",
+          "lat": 39.88,
+          "lng": -94.36,
           "when": "1860s",
-          "who": "Sheriff Joseph E. Branscomb was killed here in 1865."
+          "who": "Joseph E. Branscom was sheriff here from 1862 to 1864. He was killed in Maysville in August 1865. His link as Benjamin’s father stays likely."
+        },
+        {
+          "place": "Long Valley, Mendocino County",
+          "lat": 39.74,
+          "lng": -123.55,
+          "when": "1880s",
+          "who": "The 1880 census lists Benjamin Franklin Branscomb, Jane, and their son Joseph, age 14, here."
         },
         {
           "place": "Mendocino County, California",

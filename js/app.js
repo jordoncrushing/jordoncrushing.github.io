@@ -2,19 +2,9 @@
 (function () {
   var CONF = {
     confirmed: { label: "Confirmed" },
-    "confirmed-as-named": { label: "Confirmed as named" },
-    "confirmed-published": { label: "Confirmed, published" },
-    "named-by-family": { label: "Named by you" },
-    "not-supported": { label: "Not supported" },
     likely: { label: "Likely" },
     possible: { label: "Possible" },
-    lead: { label: "Lead only" },
-    "ruled-out": { label: "Ruled out" },
-    "not-linked": { label: "Not linked" },
-    "not-a-match": { label: "Not a match" },
-    "not-found": { label: "Not found" },
-    unproven: { label: "Unproven" },
-    "no-evidence": { label: "No evidence" }
+    lead: { label: "Lead only" }
   };
 
   var VIEWS = ["tree", "fan", "map", "story", "notables", "sources"];

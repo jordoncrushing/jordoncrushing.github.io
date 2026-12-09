@@ -1289,6 +1289,9 @@ function lastName(person) {
     data.journeys.forEach(function (journey) {
       var button = el("button", { type: "button", class: "map-route" });
       button.appendChild(el("i", { class: "map-swatch", style: "background:" + journey.color }));
+      if ((journey.paths || []).some(function (path) { return path.dash; })) {
+        button.appendChild(el("i", { class: "map-swatch is-dashed", style: "border-top-color:" + journey.color }));
+      }
       var text = el("span");
       text.appendChild(el("strong", { text: journey.name }));
       text.appendChild(document.createTextNode(" · " + journey.summary));
@@ -1308,8 +1311,21 @@ function lastName(person) {
       }).addTo(familyMap);
       var bounds = [];
       data.journeys.forEach(function (journey) {
-        var latlngs = journey.stops.map(function (stop) { return [stop.lat, stop.lng]; });
-        L.polyline(latlngs, { color: journey.color, weight: 4, opacity: 0.85 }).addTo(familyMap);
+        var paths = journey.paths && journey.paths.length
+          ? journey.paths
+          : [{ places: journey.stops.map(function (stop) { return stop.place; }) }];
+        paths.forEach(function (path) {
+          var latlngs = path.places.map(function (place) {
+            var stop = journey.stops.filter(function (item) { return item.place === place; })[0];
+            return [stop.lat, stop.lng];
+          });
+          L.polyline(latlngs, {
+            color: journey.color,
+            weight: 4,
+            opacity: 0.9,
+            dashArray: path.dash ? "10 8" : null
+          }).addTo(familyMap);
+        });
         journey.stops.forEach(function (stop) {
           var marker = L.marker([stop.lat, stop.lng], {
             icon: L.divIcon({

@@ -61,7 +61,7 @@
     {
       "id": "rathjens",
       "name": "Rathjens",
-      "blurb": "Bill Rathjens, Elsie’s father, from Elmshorn, Germany."
+      "blurb": "Bill Rathjens, born in Elmshorn. Augusta’s birth at Metz is likely. Her parents are surnames only."
     },
     {
       "id": "mcgowan",
@@ -167,6 +167,16 @@
       "id": "power",
       "name": "Power",
       "blurb": "Bridget Power, Margaret Hanley’s probable mother."
+    },
+    {
+      "id": "biesalski",
+      "name": "Biesalski",
+      "blurb": "Augusta’s father, surname only. Likely."
+    },
+    {
+      "id": "lentens",
+      "name": "Lentens",
+      "blurb": "Augusta’s mother, surname only. The spelling is uncertain. Likely."
     }
   ],
   "people": [
@@ -683,8 +693,8 @@
       "relation": "Mother of Sharon",
       "birth": {
         "date": "14 Jan 1923",
-        "place": "Mendocino County, California",
-        "note": "Mother’s maiden name Biesalski. The birth index spells the surname Rathgens."
+        "place": "Laytonville, Mendocino County, California",
+        "note": "Bill’s 1925 petition lists her as his only child, born 14 Jan 1923 at Laytonville. The birth index gives Mendocino County and spells the surname Rathgens. Mother’s maiden name Biesalski."
       },
       "death": {
         "date": "28 Nov 2017",
@@ -692,7 +702,7 @@
       },
       "story": "Mother of Sharon and Ernie. Mayo says Bill Rathjens was the father of Elsie Rathjens, who married Everett Branscomb. Ernie calls her his mother. She and her sister-in-law Vivian Newland ran the Owens Alley soda fountain in Garberville. Buried at Laytonville as Elizabeth Augusta Branscomb. She died 28 Nov 2017.",
       "facts": [
-        "Born 14 Jan 1923 in Mendocino County. Mother’s maiden name Biesalski. The birth index spells the surname Rathgens.",
+        "Born 14 Jan 1923 at Laytonville, Mendocino County. She is deceased (28 Nov 2017), so the date is shown. Mother’s maiden name Biesalski. The birth index spells the surname Rathgens.",
         "A 2018 Willits News caption calls her Elsie Rathjens Branscomb. A 2018 local-history photo from the Elsie Branscomb Collection shows five-year-old Elsie at Bill Rathjens’s service station north of Laytonville."
       ],
       "sources": [
@@ -702,7 +712,8 @@
         "willits-news",
         "ernie-owens",
         "ernie-rvfd",
-        "mendocino-1950-b"
+        "mendocino-1950-b",
+        "fs-rathjens-petition"
       ],
       "inTree": true
     },
@@ -1110,16 +1121,19 @@
       "relation": "Father of Elsie",
       "birth": {
         "date": "10 Oct 1888",
-        "place": "Elmshorn, Germany",
-        "note": "A comment on Ernie’s blog quotes a 1942 draft registration for this birthplace. That detail is likely, not a record read here."
+        "place": "Elmshorn, Pinneberg, Schleswig-Holstein",
+        "note": "Confirmed by his 1921 naturalization declaration and his 1925 petition. A World War I draft card spells the town Elmshorn, Holstein."
       },
       "death": {
         "date": "11 Sep 1965",
         "place": "Humboldt County, California"
       },
-      "story": "Elsie’s father, confirmed by Kate Mayo. He owned a service station north of Laytonville, managed the Rancho Primero ranch, sold Kohler light plants, and supplied the Hartsook Inn’s first electricity. A 1926 newspaper notice records his naturalization. Ernie writes that Bill served as a young man in the Kaiser’s German army and held a 1922 volunteer fire-marshal document. A commenter says a World War I draft registration exists for him.",
+      "story": "Elsie’s father, confirmed. Born 10 Oct 1888 in Elmshorn, Pinneberg, Schleswig-Holstein. His petition says he left Hamburg about 29 Oct 1912 on the ship Graf Waldersee and arrived at Philadelphia on 9 Nov 1912. No separate passenger list for him was found. He married Augusta in Portland, Oregon, on 12 Jan 1914. That marriage is likely: the index spells her Auguste Biesalster. He lived at Laytonville, managed the Rancho Primero ranch, and ran a service station. He was naturalized in Mendocino County on 20 Dec 1926. He died 11 Sep 1965 in Humboldt County. His own parents are unknown.",
       "facts": [
-        "No record found in this research states that he was Elizabeth’s father. He is drawn with a dotted line for that reason."
+        "The 1930 census of Long Valley lists Elsie, age 7, as the daughter of William H. and Augusta, both born in Germany.",
+        "His World War II draft card spells the name Rathvens and places him at Laytonville, a farmer and then manager of an estate. No street address is kept here.",
+        "Two San Francisco naturalization-index entries, Fred William Rathjens (born 1894) and Peter F. Rathjens (born 1890), show no link to him. They are a lead only.",
+        "Mayo and Ernie describe two Rathjens brothers in San Francisco, names not given, as his uncles. That is possible only. No document ties them to his father."
       ],
       "sources": [
         "mayo-1974",
@@ -1127,7 +1141,10 @@
         "ernie-draft",
         "ernie-hartsook",
         "willits-rancho",
-        "willits-news"
+        "willits-news",
+        "fs-rathjens-declaration",
+        "fs-rathjens-petition",
+        "fs-oregon-rathjens-marriage"
       ],
       "textCitations": [
         "CA Death Index",
@@ -1148,26 +1165,36 @@
       "relation": "Elsie’s mother",
       "birth": {
         "date": "30 Sep 1889",
-        "place": "Outside the United States",
-        "note": "1950 census index: Denmark. A blog commenter reads the 1920 census as Lorraine. The two birthplaces conflict."
+        "place": "Metz, Alsace-Lorraine",
+        "note": "Likely, from Bill’s 1921 declaration and 1925 petition. Metz was then part of Germany. The 1930 census says Germany. The 1940 and 1950 censuses say Denmark. The death index says Other Country. A blog commenter reads the 1920 census as Lorraine."
       },
       "death": {
         "date": "27 Aug 1953",
         "place": "Mendocino County, California",
-        "note": "California Death Index. Ernie writes 1957. Mother’s maiden name Lentens."
+        "note": "California Death Index, 27 Aug 1953, Mendocino County. Ernie writes 1957. The index gives her father’s surname as Biesalski and her mother’s maiden surname as Lentens, which may be garbled."
       },
-      "story": "Elsie’s birth record gives her mother’s maiden name as Biesalski, and Ernie’s blog names his grandmother as Augusta. Her records disagree. The California Death Index gives 27 Aug 1953 in Mendocino County, mother’s maiden name Lentens. Ernie writes 1957. A blog commenter reads her 1920 census birthplace as Lorraine. The 1950 census index says Denmark and lists her as a patient at the state hospital in Ukiah. She is buried at Ukiah Cemetery.",
+      "story": "Elsie’s mother, confirmed. Bill’s naturalization papers name his wife as Augusta, or Auguste Maria, and the 1930 census lists Elsie as their daughter. She was born 30 Sep 1889 at Metz, Alsace-Lorraine, then part of Germany. That birthplace is likely, and the censuses disagree: Germany in 1930, Denmark in 1940 and 1950. The death index says she died 27 Aug 1953 in Mendocino County. Ernie writes 1957. She is buried at Ukiah Cemetery. A 1913 arrival at Philadelphia of an Auguste Biesalski, age 24, on the Prinz Adalbert is possible only. An index card says 1914.",
       "sources": [
         "cadeath-augusta",
         "mendocino-1950-r",
         "ernie-bill",
         "fs-1930-rathjens",
-        "fs-rathjens-nat-1921"
+        "fs-rathjens-nat-1921",
+        "fs-rathjens-declaration",
+        "fs-rathjens-petition",
+        "fs-oregon-rathjens-marriage",
+        "fs-prinz-adalbert",
+        "fs-augusta-death"
       ],
       "textCitations": [
         "Cemetery index"
       ],
-      "inTree": true
+      "inTree": true,
+      "aka": [
+        "Auguste Maria",
+        "Auguste Biesalster",
+        "Auguste Biesalski"
+      ]
     },
     {
       "id": "jerry-mcgowan",
@@ -3224,6 +3251,79 @@
         "fs-nyc-leahy-marriage"
       ],
       "inTree": true
+    },
+    {
+      "id": "father-biesalski",
+      "name": "___ Biesalski",
+      "shortName": "___ Biesalski",
+      "fanName": "Biesalski",
+      "living": false,
+      "line": "biesalski",
+      "confidence": "likely",
+      "role": "3rd great-grandfather",
+      "relation": "Augusta’s father, surname only",
+      "story": "Surname only, from Augusta’s California death-index entry. Likely. The given name was not recorded. A cluster of the Biesalski surname in Kreis Osterode, East Prussia, is a lead only, not a place for this man.",
+      "sources": [
+        "fs-augusta-death"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "mother-lentens",
+      "name": "___ (Lentens?)",
+      "shortName": "___ (Lentens?)",
+      "fanName": "Lentens",
+      "aka": [
+        "Lentens"
+      ],
+      "living": false,
+      "line": "lentens",
+      "confidence": "likely",
+      "role": "3rd great-grandmother",
+      "relation": "Augusta’s mother, surname only",
+      "story": "Maiden surname only, spelled Lentens on Augusta’s California death index, and the spelling is uncertain. Likely. No given name was recorded.",
+      "sources": [
+        "fs-augusta-death"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "fred-william-rathjens",
+      "name": "Fred William Rathjens",
+      "shortName": "Fred William Rathjens",
+      "fanName": "Fred W. Rathjens",
+      "living": false,
+      "line": "rathjens",
+      "confidence": "lead",
+      "role": "Possible relative",
+      "relation": "No link to Bill Rathjens is shown",
+      "birth": {
+        "date": "1894"
+      },
+      "story": "Named in a San Francisco naturalization index. No link to Bill Rathjens is shown. Lead only.",
+      "sources": [
+        "fs-fred-rathjens"
+      ],
+      "inTree": false
+    },
+    {
+      "id": "peter-f-rathjens",
+      "name": "Peter F. Rathjens",
+      "shortName": "Peter F. Rathjens",
+      "fanName": "Peter F. Rathjens",
+      "living": false,
+      "line": "rathjens",
+      "confidence": "lead",
+      "role": "Possible relative",
+      "relation": "No link to Bill Rathjens is shown",
+      "birth": {
+        "date": "1890"
+      },
+      "story": "Named in a San Francisco naturalization index. No link to Bill Rathjens is shown. Lead only.",
+      "sources": [
+        "fs-peter-rathjens"
+      ],
+      "inTree": false
     }
   ],
   "unions": [
@@ -3447,7 +3547,14 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Mayo says Bill Rathjens was the father of Elsie Rathjens, who married Everett Branscomb. Augusta is named by Ernie as his grandmother and fits the Biesalski maiden name on Elsie’s birth record. Augusta’s own birthplace and death year conflict, so her card stays likely."
+      "note": "Confirmed as Elsie’s parents. The 1930 census lists her as their daughter, and Bill’s naturalization papers name his wife as Augusta. Their marriage on 12 Jan 1914 in Portland, Oregon, is likely: the index spells her Auguste Biesalster and names no parents. Augusta’s birth at Metz is likely, and the death year 1953 conflicts with Ernie’s 1957.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "12 Jan 1914, Portland, Multnomah County, Oregon. Index only: William Rathjens and Auguste Biesalster. Likely."
+        }
+      ]
     },
     {
       "id": "u-joseph-nora",
@@ -4058,10 +4165,25 @@
       ],
       "confidence": "likely",
       "note": "Likely. The 14 Nov 1904 New York marriage names Margaret’s parents as James Hanley and Bridget Power. No second record names them."
+    },
+    {
+      "id": "u-biesalski-lentens",
+      "partners": [
+        "father-biesalski",
+        "mother-lentens"
+      ],
+      "children": [
+        {
+          "id": "augusta-biesalski",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely, surnames only. Augusta’s death index names her father’s surname as Biesalski and her mother’s maiden surname as Lentens. The Lentens spelling is uncertain. No given names were recorded."
     }
   ],
   "story": [
-    "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Germany, managed the Rancho Primero ranch, and ran a service station.",
+    "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Elmshorn by way of Hamburg, Philadelphia, and Portland, managed the Rancho Primero ranch, and ran a service station.",
     "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California.",
     "Jordon’s grandfather Charlie’s family were Illinois people, and before that North Carolina people. The 1940 census confirms Rueben Rushing and Aileen Wood as his parents. Rueben, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen came from Tuscola. Joel Thomas Rushing and Mollie Brooks are confirmed, and the line goes back through John W. Rushing, born in Tennessee in 1824, to Joel Rushing, born in North Carolina in 1799. Joel’s will names John W. among his sons."
   ],
@@ -4120,7 +4242,7 @@
     },
     {
       "title": "Augusta Rathjens",
-      "text": "Her birthplace (Lorraine or Denmark) and death year (1953 or 1957) conflict, and her parents are unknown."
+      "text": "Her birth at Metz on 30 Sep 1889 is likely, and the censuses also say Denmark or Germany. The death index says 27 Aug 1953; Ernie writes 1957. Her parents are surnames only: Biesalski and Lentens, spelling uncertain."
     },
     {
       "title": "Charlie and Sharon’s marriage record",
@@ -5690,7 +5812,7 @@
         "rathjens"
       ],
       "site": "FamilySearch",
-      "title": "Mendocino County naturalization, 1921: William Rathjens, spouse Augusta",
+      "title": "Naturalization certificate, order 20 Dec 1926, Mendocino County: William Rathjens.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QGG3-N9DM"
     },
     {
@@ -5918,6 +6040,71 @@
       "site": "FamilySearch",
       "title": "1973 naturalization petition of Elena Solis. Birth 24 Jul 1914, Chihuahua, Mexico, no town. Lawful admission reads 26 Oct 1914 and is partly obscured. No port is given.",
       "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBVD-JQJ"
+    },
+    {
+      "id": "fs-rathjens-declaration",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "1921 naturalization declaration, Mendocino County: William Rathjens, born 10 Oct 1888 at Elmshorn, spouse Augusta.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGG3-RXCS"
+    },
+    {
+      "id": "fs-rathjens-petition",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "1925 naturalization petition: left Hamburg about 29 Oct 1912 on the Graf Waldersee, arrived Philadelphia 9 Nov 1912. Names his wife Augusta and their only child, Elsie, born 14 Jan 1923 at Laytonville.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGG3-LBB2"
+    },
+    {
+      "id": "fs-oregon-rathjens-marriage",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "Oregon marriage index, 12 Jan 1914, Multnomah County: William Rathjens and Auguste Biesalster. Index only. Likely.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QPQF-R5CX"
+    },
+    {
+      "id": "fs-prinz-adalbert",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "Possible only: Philadelphia passenger list, Auguste Biesalski, age 24, arrived 1913 on the Prinz Adalbert. An index card says 1914. Nothing links this directly to Bill.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QV9W-1Q35"
+    },
+    {
+      "id": "fs-augusta-death",
+      "lines": [
+        "rathjens",
+        "biesalski",
+        "lentens"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Augusta Rathjens, died 27 Aug 1953, Mendocino County. Father’s surname Biesalski. Mother’s maiden surname Lentens.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VP72-TNK"
+    },
+    {
+      "id": "fs-fred-rathjens",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "Lead only: San Francisco naturalization index, Fred William Rathjens, born 1894. No link to Bill Rathjens is shown.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QLHM-98CY"
+    },
+    {
+      "id": "fs-peter-rathjens",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "FamilySearch",
+      "title": "Lead only: San Francisco naturalization index, Peter F. Rathjens, born 1890. No link to Bill Rathjens is shown.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGG3-P8SH"
     }
   ],
   "notables": [
@@ -6086,9 +6273,9 @@
     },
     {
       "id": "branscomb",
-      "name": "Branscomb and Rathjens",
+      "name": "Branscomb",
       "color": "#1e6b48",
-      "summary": "Virginia and Missouri, then Mendocino. Bill Rathjens came from Germany.",
+      "summary": "Virginia and Missouri, then Mendocino.",
       "stops": [
         {
           "place": "Henry County, Virginia",
@@ -6105,18 +6292,11 @@
           "who": "Sheriff Joseph E. Branscomb was killed here in 1865."
         },
         {
-          "place": "Elmshorn, Germany",
-          "lat": 53.75,
-          "lng": 9.65,
-          "when": "1880s",
-          "who": "Bill Rathjens was born here."
-        },
-        {
           "place": "Mendocino County, California",
           "lat": 39.55,
           "lng": -123.44,
           "when": "1850s–1900s",
-          "who": "Benjamin Franklin Branscomb settled the town of Branscomb. Bill Rathjens later lived in Laytonville."
+          "who": "Benjamin Franklin Branscomb settled the town of Branscomb."
         }
       ]
     },
@@ -6182,6 +6362,75 @@
           "lng": -122.45,
           "when": "1940s",
           "who": "Jesus, Elena, and Gabina were in San Francisco by 1940. Elena later died in San Mateo County."
+        }
+      ]
+    },
+    {
+      "id": "rathjens",
+      "name": "Rathjens",
+      "color": "#8c6232",
+      "summary": "Elmshorn to Laytonville. The dashed line is Augusta’s possible route from Metz.",
+      "stops": [
+        {
+          "place": "Elmshorn, Germany",
+          "lat": 53.75,
+          "lng": 9.65,
+          "when": "1888",
+          "who": "Wilhelm Heinrich Rathjens was born here on 10 Oct 1888. Confirmed."
+        },
+        {
+          "place": "Hamburg, Germany",
+          "lat": 53.55,
+          "lng": 9.99,
+          "when": "1912",
+          "who": "He left about 29 Oct 1912 on the Graf Waldersee. The day is uncertain. Confirmed from his petition."
+        },
+        {
+          "place": "Philadelphia, Pennsylvania",
+          "lat": 39.95,
+          "lng": -75.16,
+          "when": "1912",
+          "who": "Bill arrived on 9 Nov 1912. A 1913 arrival of an Auguste Biesalski on the Prinz Adalbert is possible only."
+        },
+        {
+          "place": "Portland, Oregon",
+          "lat": 45.52,
+          "lng": -122.68,
+          "when": "1914",
+          "who": "William Rathjens and Auguste Biesalster married here on 12 Jan 1914. Likely, from an index only."
+        },
+        {
+          "place": "Laytonville, California",
+          "lat": 39.69,
+          "lng": -123.48,
+          "when": "1920s",
+          "who": "Bill lived here and was naturalized in Mendocino County on 20 Dec 1926."
+        },
+        {
+          "place": "Metz, France",
+          "lat": 49.12,
+          "lng": 6.18,
+          "when": "1889",
+          "who": "Augusta was born here on 30 Sep 1889. Likely. Censuses also say Denmark or Germany."
+        }
+      ],
+      "paths": [
+        {
+          "places": [
+            "Elmshorn, Germany",
+            "Hamburg, Germany",
+            "Philadelphia, Pennsylvania",
+            "Portland, Oregon",
+            "Laytonville, California"
+          ]
+        },
+        {
+          "places": [
+            "Metz, France",
+            "Philadelphia, Pennsylvania",
+            "Portland, Oregon"
+          ],
+          "dash": true
         }
       ]
     }

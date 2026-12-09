@@ -35,6 +35,8 @@
   --line-rushing: #8e3b3a;
   --line-branscomb: #1e6b48;
   --line-rathjens: #8c6232;
+  --line-biesalski: #7a5a3a;
+  --line-lentens: #6e5344;
   --line-mcgowan: #234e70;
   --line-leahy: #4a6780;
   --line-tynan: #5e4e78;
@@ -97,6 +99,8 @@
   --line-rushing: #f0b4ae;
   --line-branscomb: #8dccab;
   --line-rathjens: #e2c08a;
+  --line-biesalski: #e2c4a4;
+  --line-lentens: #d8c0ae;
   --line-mcgowan: #a9cbe6;
   --line-leahy: #c5d5e2;
   --line-tynan: #d4c4e6;
@@ -339,6 +343,8 @@ a { color: var(--gold-ink); }
 .card[data-line="rushing"] { --line: var(--line-rushing); }
 .card[data-line="branscomb"] { --line: var(--line-branscomb); }
 .card[data-line="rathjens"] { --line: var(--line-rathjens); }
+.card[data-line="biesalski"] { --line: var(--line-biesalski); }
+.card[data-line="lentens"] { --line: var(--line-lentens); }
 .card[data-line="mcgowan"] { --line: var(--line-mcgowan); }
 .card[data-line="leahy"] { --line: var(--line-leahy); }
 .card[data-line="tynan"] { --line: var(--line-tynan); }
@@ -609,6 +615,8 @@ a { color: var(--gold-ink); }
 .wedge-group.line-rushing .wedge { fill: var(--fan-rushing); }
 .wedge-group.line-branscomb .wedge { fill: var(--fan-branscomb); }
 .wedge-group.line-rathjens .wedge { fill: var(--fan-rathjens); }
+.wedge-group.line-biesalski .wedge { fill: var(--line-biesalski); }
+.wedge-group.line-lentens .wedge { fill: var(--line-lentens); }
 .wedge-group.line-mcgowan .wedge { fill: var(--fan-mcgowan); }
 .wedge-group.line-leahy .wedge { fill: var(--fan-leahy); }
 .wedge-group.line-tynan .wedge { fill: var(--fan-tynan); }
@@ -955,6 +963,14 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
   font-size: 16px;
 }
 .map-swatch { width: 14px; height: 14px; border-radius: 99px; margin-top: 4px; flex: none; }
+.map-swatch.is-dashed {
+  width: 28px;
+  height: 0;
+  border-radius: 0;
+  border-top: 3px dashed;
+  background: transparent !important;
+  margin-top: 10px;
+}
 .map-pin {
   width: 44px;
   height: 44px;

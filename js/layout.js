@@ -116,7 +116,7 @@
 
   function laneFor(person) {
     if (!person) return "branscomb";
-    if (person.line === "rathjens") return "rathjens";
+    if (person.line === "rathjens" || person.line === "biesalski" || person.line === "lentens") return "rathjens";
     if (person.line === "leahy" || person.line === "tynan" || person.line === "hanley" || person.line === "oreilly" || person.line === "luby" || person.line === "power") return "mcgowan";
     if (person.line === "barrios" || person.line === "hernandez" || person.line === "montemayor") return "solis";
     if (person.line === "poe" || person.line === "middleton" || person.line === "lockhart" || person.line === "taylor" || person.line === "lambert") return "branscomb";

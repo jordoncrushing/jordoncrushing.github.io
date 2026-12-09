@@ -120,7 +120,7 @@
     if (person.line === "leahy" || person.line === "tynan" || person.line === "hanley" || person.line === "oreilly") return "mcgowan";
     if (person.line === "barrios" || person.line === "hernandez" || person.line === "montemayor") return "solis";
     if (person.line === "poe" || person.line === "middleton" || person.line === "lockhart" || person.line === "taylor" || person.line === "lambert") return "branscomb";
-    if (person.line === "wood" || person.line === "berry" || person.line === "jones" || person.line === "vaughn") return "wood";
+    if (person.line === "wood" || person.line === "berry" || person.line === "jones" || person.line === "vaughn" || person.line === "mckenzie") return "wood";
     if (person.line === "craig" || person.line === "brooks" || person.line === "mccrary" || person.line === "murphy" || person.line === "haile" || person.line === "deason" || person.line === "jackson" || person.line === "couch") return "rushing";
     if (LANE_ORDER.indexOf(person.line) !== -1) return person.line;
     return "branscomb";

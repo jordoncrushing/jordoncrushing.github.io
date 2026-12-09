@@ -3,7 +3,7 @@
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
     "updated": "2026-12-09",
-    "summary": "Charlie Thomas Rushing is confirmed by the Social Security Death Index. His parents, Rueben and Aileen Rushing, are a very strong likely. Thomas and Alice, Joel Thomas and Mollie, Alexander and Ellen Craig, and Charles Wood and Dora Berry are confirmed. Joel Rushing of North Carolina stays likely, with a caution that the 1830 Anson County entries may be a different man. Sharon is shown by name and relationship only.",
+    "summary": "Charlie Thomas Rushing is confirmed by the Social Security Death Index. His parents, Rueben and Aileen, are a very strong likely. Joel Rushing and Susanna Haile are confirmed as a couple; he came to Perry County in December 1838. Robert Rushing, Martha Deason, and Robert B. Murphy are likely. Sharon is shown by name and relationship only.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
   },
@@ -51,7 +51,7 @@
     {
       "id": "murphy",
       "name": "Murphy",
-      "blurb": "Mary Caroline Murphy, John W. Rushing’s wife."
+      "blurb": "Mary Caroline Murphy, and her probable father Robert B. Murphy."
     },
     {
       "id": "branscomb",
@@ -136,7 +136,7 @@
     {
       "id": "deason",
       "name": "Deason",
-      "blurb": "Martha Deason, a possible wife of Joseph Rushing."
+      "blurb": "Martha Deason, likely, and her father Enoch."
     },
     {
       "id": "jackson",
@@ -147,6 +147,11 @@
       "id": "couch",
       "name": "Couch",
       "blurb": "Rachel Couch, a lead only."
+    },
+    {
+      "id": "mckenzie",
+      "name": "McKenzie",
+      "blurb": "Frances Jane McKenzie, Nancy Ellen Vaughn’s probable mother."
     }
   ],
   "people": [
@@ -2403,7 +2408,9 @@
         "fs-1870-john",
         "fs-1880-john",
         "fs-sarah-marriage",
-        "fg-john"
+        "fg-john",
+        "lincoln-murphy-act",
+        "rushing-1997"
       ],
       "textCitations": [],
       "name": "Mary Caroline (Murphy) Rushing",
@@ -2424,7 +2431,7 @@
       "death": {
         "date": "1906"
       },
-      "story": "Probably J.T.’s mother. The 1860, 1870, and 1880 censuses list her with John W. Rushing. The 1883 marriage of their daughter Sarah Ann to John Henry Miller names her parents as John W. Rushing and Mary Murphy, which supports Murphy as the maiden name."
+      "story": "Probably J.T.’s mother. The 1860, 1870, and 1880 censuses list her with John W. Rushing. The 1883 marriage of their daughter Sarah Ann to John Henry Miller names her parents as John W. Rushing and Mary Murphy, which supports Murphy as the maiden name. Her father was probably Robert B. Murphy, who died before 1835. Kezia, named as her mother in the 1997 compilation, is only possible."
     },
     {
       "id": "charles-andrew-wood",
@@ -2574,7 +2581,8 @@
       "facts": [],
       "sources": [
         "fg-nancy",
-        "fg-eva"
+        "fg-eva",
+        "jones-nellie-1880"
       ],
       "textCitations": [],
       "name": "Anson L. (Lucius) Jones",
@@ -2602,7 +2610,8 @@
       "facts": [],
       "sources": [
         "fg-nancy",
-        "fg-eva"
+        "fg-eva",
+        "jones-nellie-1880"
       ],
       "textCitations": [],
       "name": "Nancy Ellen (Vaughn) Jones",
@@ -2622,7 +2631,7 @@
         "date": "1932",
         "place": "Bond County, Illinois"
       },
-      "story": "Find a Grave for Eva lists Nancy Ellen (Vaughn) Jones as Eva’s mother. Nancy’s memorial transcribes the Illinois death index and names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Those parents were not checked further and are not drawn."
+      "story": "Find a Grave for Eva lists Nancy Ellen (Vaughn) Jones as Eva’s mother. Nancy’s memorial transcribes the Illinois death index and names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Those parents were not checked further and are not drawn. She married Anson L. Jones on 14 Jul 1880 in Bond County, as Nellie Vaughn. Her parents were probably William Vaughn and Frances Jane McKenzie."
     },
     {
       "id": "joel-rushing-1799",
@@ -2630,8 +2639,8 @@
       "inTree": true,
       "facts": [
         "Children in the 1850 household, not drawn: Enoch D, Amanda A, Joel P, and Thomas S.",
-        "The 1894 biography says his father was Joseph Rushing, born in North Carolina, who died in Tennessee.",
-        "Caution: the 1830 Anson County census has two men named Joel Rushing, while this Joel’s children were being born in Tennessee. Do not treat those entries as this household."
+        "The 1894 biography says 1833. The 1883 history says December 1838.",
+        "Caution: the 1830 Anson County listings are most likely different men."
       ],
       "sources": [
         "fs-1850-joel",
@@ -2643,7 +2652,9 @@
         "fs-1830-anson-joel-1",
         "fs-1830-anson-joel-2",
         "fs-1840-perry-joel",
-        "fs-1840-henry-joel"
+        "fs-1840-henry-joel",
+        "perry-history-1883",
+        "rushing-1997"
       ],
       "textCitations": [],
       "name": "Joel Rushing",
@@ -2662,7 +2673,7 @@
         "date": "10 Jul 1878",
         "place": "Pinckneyville, Perry County, Illinois"
       },
-      "story": "Probably John W. Rushing’s father. The 1850 census of Perry County lists Joel Rushing, 51, born in North Carolina, with Enoch D, Amanda A, Joel P, and Thomas S. He is in the 1855 state census and the 1860 and 1870 censuses, born in North Carolina each time. An 1894 county biography of his son Evan B. says Joel was born in North Carolina on 26 Dec 1799, came from Bedford County, Tennessee, to Perry County in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878. John W. is likely his son. By 1850 John had his own household, so no census puts them together. The 1880 census says John W.’s father was born in South Carolina and his mother in Tennessee, which does not match this North Carolina birth, and that conflict stays in the likely rating. A Joel Rushing is in Perry County in 1840, which fits the move to Illinois in 1833. Two Joel Rushing entries in Anson County, North Carolina, in 1830 may be a different man: his children were born in Tennessee from about 1824 to 1837. A Joel Rushing in Henry County, Tennessee, in 1840 is a different man, Joel Travis."
+      "story": "Probably John W. Rushing’s father. The 1883 county history says he was a native of Anson County, North Carolina, was taken to Bedford County, Tennessee, as a boy, married Susannah Hale there, and came to Perry County in December 1838. An 1894 biography of his son Evan B. says he arrived in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878. December 1838 is the date used here. The marriage to Susanna is confirmed by that 1883 history and by four Illinois marriage records of a son. John W. as their son stays likely: by 1850 John had his own household, and the 1880 census says his father was born in South Carolina. A Joel Rushing is in Perry County in 1840. The two 1830 Anson County entries most likely belong to other men, one born about 1796 and still in Anson in 1850, and one born in 1806."
     },
     {
       "id": "susanna-haile",
@@ -2675,7 +2686,8 @@
         "perry-marriages",
         "fs-haile-marriage-2",
         "fs-haile-marriage-3",
-        "fs-haile-marriage-4"
+        "fs-haile-marriage-4",
+        "perry-history-1883"
       ],
       "textCitations": [],
       "name": "Susanna (Haile) Rushing",
@@ -2696,7 +2708,7 @@
         "date": "1843",
         "place": "Illinois"
       },
-      "story": "Probably Joel Rushing’s first wife and John W.’s mother. Four Illinois marriage records for one of Joel’s sons name the parents as Joel Rushing and Susanna Haile. No Tennessee marriage of Joel and Susanna has been found. The Perry County register records Joel Rushing and Mrs. Martha Wells on 25 Nov 1850, after Susanna’s death."
+      "story": "Joel Rushing’s wife, confirmed as “Miss Susannah Hale” in the 1883 county history, and named in four Illinois marriage records of a son. She is only likely as John W.’s mother, because John W.’s link to Joel is not proven. The Perry County register records Joel Rushing and Mrs. Martha Wells on 25 Nov 1850, after Susanna’s death."
     },
     {
       "id": "joseph-rushing-anson",
@@ -2736,7 +2748,9 @@
       "inTree": true,
       "facts": [],
       "sources": [
-        "anson-historical"
+        "anson-historical",
+        "rushing-1997",
+        "werelate-joel-susanna"
       ],
       "textCitations": [],
       "name": "Martha (Deason) Rushing",
@@ -2746,38 +2760,42 @@
         "Martha Deason"
       ],
       "line": "deason",
-      "confidence": "possible",
+      "confidence": "likely",
       "role": "6th great-grandmother",
-      "relation": "Joel’s possible mother",
+      "relation": "Joel’s probable mother",
       "birth": {
         "place": "Anson County, North Carolina"
       },
-      "story": "Named by the Anson County Historical Society, citing Find a Grave and a Deason researcher, as Joseph Rushing’s wife. Possible, not confirmed."
+      "story": "Probably Joseph Rushing’s wife and Joel’s mother. The 1997 compilation and the Anson County Historical Society, citing Find a Grave, name her as Martha Deason, daughter of Enoch Deason and a wife named Rebecca. No record seen here names her as Joel’s mother, so she stays likely rather than confirmed. Rebecca is not drawn: the compilation gives no surname."
     },
     {
       "id": "robert-rushing",
       "living": false,
       "inTree": true,
-      "facts": [],
+      "facts": [
+        "Jemima, named only as a possible wife, stays a lead. WikiTree calls her Jemima Jackson. The 1997 compilation says “Unknown (Jemima Jackson?).”"
+      ],
       "sources": [
-        "wikitree-rushing"
+        "wikitree-rushing",
+        "rushing-1997"
       ],
       "textCitations": [],
       "name": "Robert Rushing",
       "shortName": "Robert Rushing",
       "fanName": "Robert",
       "line": "rushing",
-      "confidence": "lead",
+      "confidence": "likely",
       "role": "7th great-grandfather",
-      "relation": "Lead only: Joseph’s father",
+      "relation": "Joseph’s probable father",
       "birth": {
-        "date": "about 1754"
+        "date": "before 1755"
       },
       "death": {
-        "date": "1836",
-        "place": "Anson County, North Carolina"
+        "date": "by 16 Nov 1836",
+        "place": "Anson County, North Carolina",
+        "note": "A Union County deed of 16 Nov 1836, quoted in a 1997 compilation, is made by his heirs. The deed images were not seen."
       },
-      "story": "A lead only. WikiTree’s unsourced import names him, with Jemima Jackson, as Joseph Rushing’s parents. The same import names his parents as William Rushing and Mary Lively. Those two were not checked, so they are not drawn."
+      "story": "Probably Joseph Rushing’s father. An Anson County deed of 27 Oct 1797, quoted in a 1997 compilation, calls Joseph “my son.” A Union County deed of 16 Nov 1836, also quoted there, is a sale by Robert’s heirs, including Joseph Rushing of Bedford County, Tennessee. The compilation cites Anson Deed Book L and M, page 84, and Union County Deed Book 4. The original images were not seen, so this is likely, not confirmed."
     },
     {
       "id": "jemima-jackson",
@@ -2798,7 +2816,7 @@
       "confidence": "lead",
       "role": "7th great-grandmother",
       "relation": "Lead only: Joseph’s mother",
-      "story": "Named with Robert Rushing in the same unsourced WikiTree import. A lead only."
+      "story": "A lead only. The 1997 compilation names Robert’s wife as “Unknown (Jemima Jackson?).” An unsourced WikiTree import calls her Jemima Jackson. Nothing here proves either form."
     },
     {
       "id": "joseph-craig",
@@ -2813,9 +2831,9 @@
       "shortName": "Joseph Craig",
       "fanName": "Joseph Craig",
       "line": "craig",
-      "confidence": "lead",
+      "confidence": "possible",
       "role": "4th great-grandfather",
-      "relation": "Lead only: Alexander’s father",
+      "relation": "Possible: Alexander’s father",
       "birth": {
         "date": "1811",
         "place": "Woodford County, Kentucky"
@@ -2841,9 +2859,9 @@
         "Rachel Couch"
       ],
       "line": "couch",
-      "confidence": "lead",
+      "confidence": "possible",
       "role": "4th great-grandmother",
-      "relation": "Lead only: Alexander’s mother",
+      "relation": "Possible: Alexander’s mother",
       "birth": {
         "date": "1821"
       },
@@ -2852,6 +2870,148 @@
         "place": "Randolph County, Illinois"
       },
       "story": "Named with Joseph Craig in the same WikiTree account. A lead only. The dates are the tree’s dates and were not checked."
+    },
+    {
+      "id": "enoch-deason",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "rushing-1997"
+      ],
+      "textCitations": [],
+      "name": "Enoch Deason",
+      "shortName": "Enoch Deason",
+      "fanName": "Enoch",
+      "line": "deason",
+      "confidence": "likely",
+      "role": "7th great-grandfather",
+      "relation": "Martha Deason’s probable father",
+      "story": "Probably Martha Deason’s father, named with a wife Rebecca in the 1997 Rushing compilation. Rebecca is not drawn, because that account gives no surname. No dates were found."
+    },
+    {
+      "id": "robert-b-murphy",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "lincoln-murphy-act",
+        "lincoln-william-murphy",
+        "rushing-1997"
+      ],
+      "textCitations": [],
+      "name": "Robert B. Murphy",
+      "shortName": "Robert B. Murphy",
+      "fanName": "Robert B.",
+      "line": "murphy",
+      "confidence": "likely",
+      "role": "5th great-grandfather",
+      "relation": "Mary Caroline Murphy’s probable father",
+      "death": {
+        "date": "before 1835",
+        "place": "Perry County, Illinois"
+      },
+      "story": "Probably Mary Caroline Murphy’s father. An 1835 Illinois act names the infant heirs of Robert B. Murphy as Mary, Sarah, Samuel B., and Ellen, with William C. Murphy as their guardian. The 1997 compilation says the Mary who married John W. Rushing in 1844 is that heir, and that she was William C. Murphy’s ward. Sarah, Samuel B., and Ellen are named only here."
+    },
+    {
+      "id": "kezia-murphy",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "rushing-1997"
+      ],
+      "textCitations": [],
+      "name": "Kezia Murphy",
+      "shortName": "Kezia Murphy",
+      "fanName": "Kezia",
+      "line": "murphy",
+      "confidence": "possible",
+      "role": "5th great-grandmother",
+      "relation": "Mary Caroline Murphy’s possible mother",
+      "story": "Named only in the 1997 compilation, as Robert B. Murphy’s wife and Mary’s mother. Possible. No dates were found."
+    },
+    {
+      "id": "william-vaughn",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-nancy",
+        "genforum-vaughn",
+        "genforum-mckinsey"
+      ],
+      "textCitations": [],
+      "name": "William Vaughn",
+      "shortName": "William Vaughn",
+      "fanName": "William",
+      "aka": [
+        "Wm Vaughn"
+      ],
+      "line": "vaughn",
+      "confidence": "likely",
+      "role": "4th great-grandfather",
+      "relation": "Nancy Ellen Vaughn’s probable father",
+      "story": "Probably Nancy Ellen Vaughn’s father. Her Illinois death-index entry, transcribed on Find a Grave, names her parents as Wm Vaughn and Frances J. McKenzie of Kentucky. Forum posts say he married Frances Jane McKenzie in Montgomery County, Illinois, in 1835. Those posts are not a record. The same posts name his parents as Malachi Vaughn and Nancy. That generation is only a lead."
+    },
+    {
+      "id": "frances-mckenzie",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "fg-nancy",
+        "genforum-mckinsey"
+      ],
+      "textCitations": [],
+      "name": "Frances Jane (McKenzie) Vaughn",
+      "shortName": "Frances Jane (McKenzie) Vaughn",
+      "fanName": "Frances Jane",
+      "aka": [
+        "Frances J. McKenzie",
+        "Frances Jane McKinzie"
+      ],
+      "line": "mckenzie",
+      "confidence": "likely",
+      "role": "4th great-grandmother",
+      "relation": "Nancy Ellen Vaughn’s probable mother",
+      "story": "Probably Nancy Ellen Vaughn’s mother, named Frances J. McKenzie of Kentucky on Nancy’s Illinois death-index transcription. A forum post says she married William Vaughn in Montgomery County, Illinois, in 1835."
+    },
+    {
+      "id": "malachi-vaughn",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "genforum-vaughn"
+      ],
+      "textCitations": [],
+      "name": "Malachi Vaughn",
+      "shortName": "Malachi Vaughn",
+      "fanName": "Malachi",
+      "line": "vaughn",
+      "confidence": "lead",
+      "role": "5th great-grandfather",
+      "relation": "Lead only: William Vaughn’s father",
+      "story": "Named in a forum post as William Vaughn’s father, earlier of Lincoln County, Kentucky, and before that South Carolina. A lead only. Not checked against a record."
+    },
+    {
+      "id": "nancy-vaughn-malachi",
+      "living": false,
+      "inTree": true,
+      "facts": [],
+      "sources": [
+        "genforum-vaughn"
+      ],
+      "textCitations": [],
+      "name": "Nancy Vaughn",
+      "shortName": "Nancy Vaughn",
+      "fanName": "Nancy",
+      "line": "vaughn",
+      "confidence": "lead",
+      "role": "5th great-grandmother",
+      "relation": "Lead only: William Vaughn’s mother",
+      "story": "Named in the same forum post as Malachi Vaughn’s wife and William’s mother. No maiden name was given. A lead only."
     }
   ],
   "unions": [
@@ -3493,7 +3653,14 @@
         }
       ],
       "confidence": "likely",
-      "note": "Likely. Nancy’s memorial transcribes the Illinois death index and names Anson L. (Lucius) Jones as her husband. Eva’s memorial names Nancy as her mother."
+      "note": "Likely. Nancy’s memorial transcribes the Illinois death index and names Anson L. (Lucius) Jones as her husband. Eva’s memorial names Nancy as her mother. They married on 14 Jul 1880 in Bond County, the index naming her Nellie Vaughn.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "14 Jul 1880, Bond County, Illinois. The index names Anson L. Jones and Nellie Vaughn."
+        }
+      ]
     },
     {
       "id": "u-joel-susanna",
@@ -3507,8 +3674,15 @@
           "confidence": "likely"
         }
       ],
-      "confidence": "likely",
-      "note": "Likely. A son’s marriage record names Joel Rushing and Susanna Haile. No census shows John W. in Joel’s household, and the 1880 birthplace for John W.’s father does not match North Carolina."
+      "confidence": "confirmed",
+      "note": "The marriage is confirmed by the 1883 county history: Joel married Susannah Hale in Bedford County, Tennessee, and came to Perry County in December 1838. John W. as their son stays likely.",
+      "events": [
+        {
+          "label": "Arrival",
+          "confidence": "confirmed",
+          "text": "December 1838, Perry County, Illinois. The 1894 biography says 1833."
+        }
+      ]
     },
     {
       "id": "u-joseph-martha",
@@ -3534,11 +3708,11 @@
       "children": [
         {
           "id": "joseph-rushing-anson",
-          "confidence": "lead"
+          "confidence": "likely"
         }
       ],
-      "confidence": "lead",
-      "note": "Lead only. An unsourced WikiTree import. William Rushing and Mary Lively, named there as the next generation, are not drawn."
+      "confidence": "likely",
+      "note": "Robert as Joseph’s father is likely, from two deeds quoted in a 1997 compilation. Jemima, as his wife, is only a lead."
     },
     {
       "id": "u-joseph-rachel",
@@ -3549,11 +3723,77 @@
       "children": [
         {
           "id": "alexander-craig",
+          "confidence": "possible"
+        }
+      ],
+      "confidence": "possible",
+      "note": "Possible. One unsourced WikiTree profile names them as Alexander Craig’s parents. The 1900 census says those parents were born in Kentucky, which fits Joseph’s stated birthplace."
+    },
+    {
+      "id": "u-enoch-deason",
+      "partners": [
+        "enoch-deason"
+      ],
+      "children": [
+        {
+          "id": "martha-deason",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. The 1997 compilation names Enoch Deason and Rebecca as Martha’s parents. Rebecca is not drawn."
+    },
+    {
+      "id": "u-robert-kezia",
+      "partners": [
+        "robert-b-murphy",
+        "kezia-murphy"
+      ],
+      "children": [
+        {
+          "id": "mary-murphy-rushing",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Robert B. as Mary’s father is likely, from the 1835 act and the 1997 compilation. Kezia, as her mother, is only possible."
+    },
+    {
+      "id": "u-william-frances",
+      "partners": [
+        "william-vaughn",
+        "frances-mckenzie"
+      ],
+      "children": [
+        {
+          "id": "nancy-vaughn-jones",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. Nancy Ellen’s death-index transcription names Wm Vaughn and Frances J. McKenzie. A forum post puts their marriage in Montgomery County, Illinois, in 1835.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "possible",
+          "text": "1835, Montgomery County, Illinois, according to a forum post. Not checked against the marriage register."
+        }
+      ]
+    },
+    {
+      "id": "u-malachi-nancy",
+      "partners": [
+        "malachi-vaughn",
+        "nancy-vaughn-malachi"
+      ],
+      "children": [
+        {
+          "id": "william-vaughn",
           "confidence": "lead"
         }
       ],
       "confidence": "lead",
-      "note": "Lead only. WikiTree names them as Alexander’s parents. The 1900 census says those parents were born in Kentucky."
+      "note": "Lead only. Forum posts name Malachi and Nancy as William Vaughn’s parents."
     }
   ],
   "story": [
@@ -4997,6 +5237,83 @@
       "site": "FamilySearch",
       "title": "Illinois death record: Charles A. Wood, spouse Dora Berry",
       "url": "https://www.familysearch.org/ark:/61903/1:1:N3DH-2YB"
+    },
+    {
+      "id": "perry-history-1883",
+      "lines": [
+        "rushing",
+        "haile"
+      ],
+      "site": "Genealogy Trails",
+      "title": "1883 history of Randolph, Monroe, and Perry counties: Joel Rushing married Susannah Hale and came to Perry County in December 1838",
+      "url": "http://www.genealogytrails.com/ill/perry/history.html"
+    },
+    {
+      "id": "rushing-1997",
+      "lines": [
+        "rushing",
+        "deason",
+        "murphy"
+      ],
+      "site": "TNGenWeb",
+      "title": "Rushing family compilation, 15 Nov 1997: Robert Rushing’s deeds, Joseph and Martha Deason, and the Murphy note. The deed images were not seen.",
+      "url": "https://tngenweb.org/decaturtn/families/rushing/de-rush/de-rush1.txt"
+    },
+    {
+      "id": "lincoln-murphy-act",
+      "lines": [
+        "murphy"
+      ],
+      "site": "Papers of Abraham Lincoln",
+      "title": "1835 act for the infant heirs of Robert B. Murphy: Mary, Sarah, Samuel B., and Ellen",
+      "url": "https://papersofabrahamlincoln.org/documents/D251498b"
+    },
+    {
+      "id": "lincoln-william-murphy",
+      "lines": [
+        "murphy"
+      ],
+      "site": "Papers of Abraham Lincoln",
+      "title": "William C. Murphy, guardian of the infant heirs of Robert B. Murphy, 1835",
+      "url": "https://papersofabrahamlincoln.org/persons/MU39193"
+    },
+    {
+      "id": "ilgen-65th-roster",
+      "lines": [
+        "rushing"
+      ],
+      "site": "Illinois GenWeb",
+      "title": "Roster of Company E, 65th Illinois Infantry: Private John Rushing, mustered 23 Mar 1865. No residence or middle initial.",
+      "url": "https://cpcontacts.illinoisgenweb.org/civilwar/r100/065C-e-in.html"
+    },
+    {
+      "id": "jones-nellie-1880",
+      "lines": [
+        "jones",
+        "vaughn"
+      ],
+      "site": "waynevaughn.com",
+      "title": "Illinois marriage index: Anson L. Jones and Nellie Vaughn, 14 Jul 1880, Bond County",
+      "url": "http://waynevaughn.com/Marriage/IL/ILMarriageWomen.txt"
+    },
+    {
+      "id": "genforum-vaughn",
+      "lines": [
+        "vaughn"
+      ],
+      "site": "GenForum",
+      "title": "Forum posts naming William Vaughn’s parents as Malachi and Nancy. Unsourced. A lead only.",
+      "url": "https://www.genforum.genealogy.com/forum/surnames/topics/vaughn/3584/"
+    },
+    {
+      "id": "genforum-mckinsey",
+      "lines": [
+        "mckenzie",
+        "vaughn"
+      ],
+      "site": "GenForum",
+      "title": "Forum post: Frances Jane McKinzie married William Vaughn in Montgomery County, Illinois, in 1835. Unsourced.",
+      "url": "https://www.genforum.genealogy.com/forum/surnames/topics/mckinsey/125/"
     }
   ],
   "notables": [

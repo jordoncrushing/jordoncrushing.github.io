@@ -25,7 +25,7 @@
   var data = null;
   var byId = {};
   var layout = null;
-  var state = { view: "tree", person: null, q: "" };
+  var state = { view: "tree", person: null, q: "", collaterals: false };
   var treeView = null;
   var fanView = null;
   var suppress = false;
@@ -104,7 +104,7 @@
         data = json;
         byId = {};
         data.people.forEach(function (p) { byId[p.id] = p; });
-        layout = FamilyLayout.layout(data);
+        layout = FamilyLayout.layout(data, { collaterals: false });
         $("status").hidden = true;
         buildChrome();
         renderTree();
@@ -183,6 +183,21 @@
       var key = el("button", { type: "button", class: "key-btn", "aria-label": "Show the key", text: "Key" });
       key.addEventListener("click", function () { $("legend").classList.toggle("show"); });
       host.appendChild(key);
+      var extra = el("button", {
+        type: "button",
+        class: "extend-btn",
+        "aria-pressed": "false",
+        "aria-label": "Show siblings and extended relatives"
+      });
+      extra.appendChild(el("span", { class: "zoom-word", text: "Siblings" }));
+      extra.addEventListener("click", function () {
+        state.collaterals = !state.collaterals;
+        extra.setAttribute("aria-pressed", state.collaterals ? "true" : "false");
+        layout = FamilyLayout.layout(data, { collaterals: state.collaterals });
+        paintTree();
+        if (treeView) fitTree();
+      });
+      host.appendChild(extra);
     }
   }
 
@@ -192,6 +207,11 @@
   function focusIcon() { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke-linecap="round"/></svg>'; }
 
   function renderTree() {
+    paintTree();
+    if (!treeView) treeView = makeView($("tree-canvas"), $("tree-stage"), 0.22, 2.1);
+  }
+
+  function paintTree() {
     var stage = $("tree-stage");
     stage.textContent = "";
     stage.style.width = layout.bounds.w + "px";
@@ -220,7 +240,7 @@
 
     var svg = svgEl("svg", { class: "edges", width: layout.bounds.w, height: layout.bounds.h });
     layout.edges.forEach(function (edge) {
-      if (edge.kind === "child") svg.appendChild(edgePath(edge));
+      if (edge.d || edge.kind === "child") svg.appendChild(edgePath(edge));
       else if (edge.kind === "spouse" || edge.kind === "sibling") svg.appendChild(linkPath(edge));
     });
     stage.appendChild(svg);
@@ -229,15 +249,35 @@
       stage.appendChild(personCard(byId[id], layout.positions[id]));
     });
 
-    treeView = makeView($("tree-canvas"), stage, 0.22, 2.1);
-    stage.addEventListener("click", function (event) {
+    if (!stage.dataset.bound) {
+      stage.dataset.bound = "1";
+      stage.addEventListener("click", function (event) {
       if (treeView.dragged) { treeView.dragged = false; return; }
       var card = event.target.closest && event.target.closest(".card");
       if (card) openPerson(card.getAttribute("data-id"));
-    });
+      });
+    }
   }
 
   function personCard(person, pos) {
+    if (person.id === data.meta.subjectId) {
+      var rootKids = [
+        el("span", { class: "card-role", text: "Living" }),
+        el("span", { class: "card-name", text: person.shortName || person.name })
+      ];
+      var root = el("button", {
+        type: "button",
+        class: "card is-root",
+        "data-id": person.id,
+        "data-line": person.line,
+        "aria-label": person.name + ", Living"
+      }, rootKids);
+      root.style.left = pos.x + "px";
+      root.style.top = pos.y + "px";
+      root.style.width = pos.w + "px";
+      root.style.height = pos.h + "px";
+      return root;
+    }
     var kids = [
       el("span", { class: "card-role", text: person.role || person.relation || "" })
     ];
@@ -268,7 +308,7 @@
 
   function edgePath(edge) {
     var person = byId[edge.from];
-    var d = ortho(edge.x1, edge.y1, edge.x2, edge.y2, edge.channel);
+    var d = edge.d || ortho(edge.x1, edge.y1, edge.x2, edge.y2, edge.channel);
     var path = svgEl("path", {
       class: "edge",
       d: d,
@@ -1121,6 +1161,12 @@ function lastName(person) {
   function renderSheet(person) {
     var body = $("sheet-body");
     body.textContent = "";
+    if (person.id === data.meta.subjectId && person.living) {
+      body.appendChild(el("div", { class: "sheet-top", style: "background:" + cssVar(person.line) }));
+      body.appendChild(el("h2", { id: "sheet-title", text: person.name }));
+      body.appendChild(el("p", { class: "life", text: "Living" }));
+      return;
+    }
     body.appendChild(el("div", { class: "sheet-top", style: "background:" + cssVar(person.line) }));
     body.appendChild(el("p", { class: "eyebrow", text: (person.relation || person.role || "") + (lineName(person.line) ? " · " + lineName(person.line) : "") }));
     var h = el("h2", { id: "sheet-title", text: person.name });

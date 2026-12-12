@@ -119,7 +119,7 @@
     if (person.line === "rathjens" || person.line === "biesalski" || person.line === "lentens") return "rathjens";
     if (person.line === "leahy" || person.line === "tynan" || person.line === "hanley" || person.line === "oreilly" || person.line === "luby" || person.line === "power") return "mcgowan";
     if (person.line === "barrios" || person.line === "hernandez" || person.line === "montemayor") return "solis";
-    if (person.line === "poe" || person.line === "middleton" || person.line === "lockhart" || person.line === "taylor" || person.line === "lambert") return "branscomb";
+    if (person.line === "poe" || person.line === "middleton" || person.line === "lockhart" || person.line === "taylor" || person.line === "lambert" || person.line === "earnest") return "branscomb";
     if (person.line === "wood" || person.line === "berry" || person.line === "jones" || person.line === "vaughn" || person.line === "mckenzie" || person.line === "mcneeley") return "wood";
     if (person.line === "craig" || person.line === "brooks" || person.line === "mccrary" || person.line === "murphy" || person.line === "haile" || person.line === "deason" || person.line === "jackson" || person.line === "couch") return "rushing";
     if (LANE_ORDER.indexOf(person.line) !== -1) return person.line;
@@ -184,433 +184,225 @@
     return ordered;
   }
 
-  function layout(data) {
+  function layout(data, options) {
+    var showSide = !!(options && options.collaterals);
     var graph = index(data);
     var byId = graph.byId;
     var pos = {};
+    var H_GAP = 36;
+    var V_GAP = 88;
+    var SIB_GAP = 18;
 
     function sizeOf(id, kind) {
       return cardSize(byId[id], kind || (graph.direct[id] ? "direct" : "side"));
     }
 
-    /* Rows inside each ancestor lane, generations 2+. */
-    var rows = {};
-    LANE_ORDER.forEach(function (lane) { rows[lane] = {}; });
-
-    for (var g = 2; g <= graph.maxGen; g++) {
-      LANE_ORDER.forEach(function (lane) {
-        var directs = Object.keys(graph.direct).filter(function (id) {
-          return graph.gen[id] === g && laneFor(byId[id]) === lane;
-        });
-        if (!directs.length) return;
-        function coupleScore(id) {
-          var best = 1000;
-          data.unions.forEach(function (u) {
-            var partnerIndex = (u.partners || []).indexOf(id);
-            if (partnerIndex === -1) return;
-            (u.children || []).forEach(function (child) {
-              if (!graph.direct[child.id] || graph.gen[child.id] !== g - 1) return;
-              var lower = rows[lane][g - 1];
-              var childIndex = lower ? lower.directs.indexOf(child.id) : 0;
-              if (childIndex < 0) childIndex = 40;
-              var score = childIndex * 10 + partnerIndex;
-              if (score < best) best = score;
-            });
-          });
-          return best;
-        }
-        directs.sort(function (a, b) { return coupleScore(a) - coupleScore(b); });
-        var stack = [];
-        directs.forEach(function (id) {
-          stackIds(graph, id).forEach(function (sid) {
-            if (stack.indexOf(sid) === -1) stack.push(sid);
-          });
-        });
-        var sizes = directs.map(function (id) { return sizeOf(id, "direct"); });
-        var coupleW = sizes.reduce(function (s, sz, i) { return s + sz.w + (i ? COUPLE_GAP : 0); }, 0);
-        var cols = stack.length ? Math.min(2, stack.length) : 0;
-        var stackRows = cols ? Math.ceil(stack.length / cols) : 0;
-        var stackW = cols ? cols * SIDE_W + (cols - 1) * SIDE_GAP : 0;
-        var sideSizes = stack.map(function (id) { return sizeOf(id, "side"); });
-        var rowHeights = [];
-        var stackH = 0;
-        for (var rr = 0; rr < stackRows; rr++) {
-          var rh = SIDE_H;
-          for (var cc = 0; cc < cols; cc++) {
-            var item = sideSizes[rr * cols + cc];
-            if (item && item.h > rh) rh = item.h;
-          }
-          rowHeights.push(rh);
-          stackH += rh;
-        }
-        if (stackRows > 1) stackH += (stackRows - 1) * SIDE_GAP;
-        var rowW = coupleW + (stack.length ? 14 + stackW : 0);
-        var cardH = Math.max.apply(null, sizes.map(function (sz) { return sz.h; }));
-        rows[lane][g] = {
-          directs: directs,
-          sizes: sizes,
-          stack: stack,
-          cols: cols,
-          coupleW: coupleW,
-          stackW: stackW,
-          sideSizes: sideSizes,
-          rowHeights: rowHeights,
-          stackH: stackH,
-          rowW: rowW,
-          cardH: cardH,
-        };
-      });
+    function directParents(id) {
+      var link = graph.parentsOf[id];
+      if (!link) return [];
+      return (link.union.partners || []).filter(function (pid) { return graph.direct[pid]; });
     }
 
-    var laneW = {};
-    LANE_ORDER.forEach(function (lane) {
-      var w = 0;
-      Object.keys(rows[lane]).forEach(function (g) {
-        if (rows[lane][g].rowW > w) w = rows[lane][g].rowW;
+    function sidePeople(id) {
+      if (!showSide || !graph.direct[id]) return [];
+      var out = [];
+      stackIds(graph, id).forEach(function (sid) {
+        if (!byId[sid] || byId[sid].inTree === false) return;
+        out.push(sid);
+        (graph.spousesOf[sid] || []).forEach(function (sp) {
+          var person = byId[sp.id];
+          if (!person || person.inTree === false || graph.direct[sp.id]) return;
+          if (out.indexOf(sp.id) === -1) out.push(sp.id);
+        });
       });
-      laneW[lane] = w ? w + 20 : 0;
-    });
+      return out;
+    }
 
-    var above = [];
-    var below = [];
-    for (g = 0; g <= graph.maxGen; g++) { above[g] = 48; below[g] = 48; }
+    var widthMemo = {};
+    var computing = {};
+    function subtreeWidth(id) {
+      if (widthMemo[id] != null) return widthMemo[id];
+      if (computing[id]) return sizeOf(id, "direct").w;
+      computing[id] = true;
+      var own = sizeOf(id, "direct").w;
+      sidePeople(id).forEach(function (sid) { own += SIB_GAP + sizeOf(sid, "side").w; });
+      var pars = directParents(id);
+      var up = 0;
+      pars.forEach(function (pid, i) { up += subtreeWidth(pid) + (i ? H_GAP : 0); });
+      widthMemo[id] = Math.max(own, up || own);
+      computing[id] = false;
+      return widthMemo[id];
+    }
 
-    LANE_ORDER.forEach(function (lane) {
-      Object.keys(rows[lane]).forEach(function (gs) {
-        var row = rows[lane][gs];
-        var gg = +gs;
-        above[gg] = Math.max(above[gg], row.cardH / 2, row.stackH / 2);
-        below[gg] = Math.max(below[gg], row.cardH / 2, row.stackH / 2);
-      });
-    });
+    var maxH = {};
+    function noteHeight(id, g, kind) {
+      var h = sizeOf(id, kind).h;
+      if (!maxH[g] || h > maxH[g]) maxH[g] = h;
+    }
+    function walkHeights(id) {
+      var g = graph.gen[id];
+      noteHeight(id, g, "direct");
+      sidePeople(id).forEach(function (sid) { noteHeight(sid, g, "side"); });
+      directParents(id).forEach(walkHeights);
+    }
+    walkHeights(graph.subject);
 
-    /* Focal generations 0 and 1, sized before they are placed. */
-    var rootSize = sizeOf(graph.subject, "root");
-    var rootStack = stackIds(graph, graph.subject);
-    above[0] = Math.max(above[0], rootSize.h / 2, SIDE_H / 2);
-    below[0] = Math.max(below[0], rootSize.h / 2, SIDE_H / 2);
+    var rowY = {};
+    rowY[graph.maxGen] = HEADER;
+    for (var g = graph.maxGen - 1; g >= 0; g--) {
+      rowY[g] = rowY[g + 1] + (maxH[g + 1] || 96) + V_GAP;
+    }
 
-    var gen1 = Object.keys(graph.direct).filter(function (id) { return graph.gen[id] === 1; });
-    gen1.forEach(function (id) {
+    function place(id, xLeft) {
+      var span = subtreeWidth(id);
       var sz = sizeOf(id, "direct");
-      var st = stackIds(graph, id);
-      var cols = st.length ? Math.min(2, st.length) : 0;
-      var sH = cols ? Math.ceil(st.length / cols) * SIDE_H + (Math.ceil(st.length / cols) - 1) * SIDE_GAP : 0;
-      above[1] = Math.max(above[1], sz.h / 2, sH / 2);
-      below[1] = Math.max(below[1], sz.h / 2, sH / 2);
-    });
-
-    var cy = [];
-    cy[graph.maxGen] = HEADER + above[graph.maxGen];
-    for (g = graph.maxGen - 1; g >= 0; g--) {
-      cy[g] = cy[g + 1] + below[g + 1] + EDGE_GAP + above[g];
-    }
-
-    /* Place lanes left to right. */
-    var cursor = LABEL_W;
-    var laneLeft = {};
-    LANE_ORDER.forEach(function (lane) {
-      if (!laneW[lane]) return;
-      laneLeft[lane] = cursor;
-      cursor += laneW[lane] + LANE_GAP;
-    });
-    var lanesRight = cursor - LANE_GAP;
-
-    function placeRow(lane, g) {
-      var row = rows[lane][g];
-      if (!row) return;
-      var left = laneLeft[lane] + (laneW[lane] - row.rowW) / 2;
-      var x = left;
-      row.directs.forEach(function (id, i) {
-        var sz = row.sizes[i];
-        pos[id] = {
-          id: id, x: x, y: cy[g] - sz.h / 2, w: sz.w, h: sz.h,
-          gen: g, direct: true, lane: lane,
-        };
-        x += sz.w + COUPLE_GAP;
-      });
-      if (!row.stack.length) return;
-      var anchor = pos[row.directs[row.directs.length - 1]];
-      var stackLeft = anchor.x + anchor.w + 14;
-      var stackTop = cy[g] - row.stackH / 2;
-      var rowY = [];
-      var yCursor = stackTop;
-      (row.rowHeights || []).forEach(function (rh) {
-        rowY.push(yCursor);
-        yCursor += rh + SIDE_GAP;
-      });
-      row.stack.forEach(function (id, i) {
-        var col = i % row.cols;
-        var r = Math.floor(i / row.cols);
-        var sz = row.sideSizes[i];
-        pos[id] = {
-          id: id,
-          x: stackLeft + col * (SIDE_W + SIDE_GAP),
-          y: rowY[r],
-          w: SIDE_W,
-          h: sz.h,
-          gen: g,
-          direct: false,
-          lane: lane,
-        };
-      });
-    }
-
-    /* Side stacks that drop below the card need the next generation pushed down.
-       Do a second Y pass if any stack was placed below. */
-    var guard = 0;
-    var dirty = true;
-    while (dirty && guard < 4) {
-      guard++;
-      dirty = false;
-      Object.keys(pos).forEach(function (id) { delete pos[id]; });
-      LANE_ORDER.forEach(function (lane) {
-        Object.keys(rows[lane]).forEach(function (gs) { placeRow(lane, +gs); });
-      });
-      var lowest = {};
-      Object.keys(pos).forEach(function (id) {
-        var p = pos[id];
-        lowest[p.gen] = Math.max(lowest[p.gen] || 0, p.y + p.h);
-      });
-      for (g = graph.maxGen; g >= 1; g--) {
-        if (!lowest[g]) continue;
-        var nextTop = cy[g - 1] - above[g - 1];
-        var need = lowest[g] + EDGE_GAP;
-        if (need > nextTop + 1) {
-          var shift = need - nextTop;
-          for (var gg = g - 1; gg >= 0; gg--) cy[gg] += shift;
-          dirty = true;
-        }
-      }
-    }
-
-    /* Parents sit on the seam between father's lanes and mother's lanes. */
-    function placeFocal() {
-      var father = gen1.filter(function (id) { return laneFor(byId[id]) === "rushing" || byId[id].line === "rushing"; })[0];
-      var mother = gen1.filter(function (id) { return id !== father; })[0];
-      if (!father) father = gen1[0];
-      if (!mother) mother = gen1[1];
-      var fs = sizeOf(father, "direct");
-      var ms = sizeOf(mother, "direct");
-      var paternalLanes = ["rushing", "wood", "branscomb", "rathjens"].filter(function (l) { return laneLeft[l] != null; });
-      var seam = paternalLanes.length ? laneLeft[paternalLanes[paternalLanes.length - 1]] + laneW[paternalLanes[paternalLanes.length - 1]] + LANE_GAP / 2 : lanesRight / 2;
-      var pairW = fs.w + 28 + ms.w;
-      var fatherX = seam - pairW / 2;
-      var motherX = fatherX + fs.w + 28;
-      pos[father] = { id: father, x: fatherX, y: cy[1] - fs.h / 2, w: fs.w, h: fs.h, gen: 1, direct: true };
-      pos[mother] = { id: mother, x: motherX, y: cy[1] - ms.h / 2, w: ms.w, h: ms.h, gen: 1, direct: true };
-
-      function placeSide(anchorId, ids, side) {
-        if (!ids.length) return;
-        var cols = Math.min(2, ids.length);
-        var rowsN = Math.ceil(ids.length / cols);
-        var blockW = cols * SIDE_W + (cols - 1) * SIDE_GAP;
-        var blockH = rowsN * SIDE_H + (rowsN - 1) * SIDE_GAP;
-        var anchor = pos[anchorId];
-        var left = side === "left" ? anchor.x - 14 - blockW : anchor.x + anchor.w + 14;
-        var top = anchor.y + anchor.h / 2 - blockH / 2;
-        ids.forEach(function (id, i) {
-          var col = i % cols;
-          var r = Math.floor(i / cols);
-          pos[id] = {
-            id: id,
-            x: left + col * (SIDE_W + SIDE_GAP),
-            y: top + r * (SIDE_H + SIDE_GAP),
-            w: SIDE_W, h: SIDE_H, gen: 1, direct: false,
-          };
+      var g = graph.gen[id];
+      var sides = sidePeople(id);
+      var pars = directParents(id);
+      if (pars.length) {
+        var widths = pars.map(function (pid) { return subtreeWidth(pid); });
+        var total = 0;
+        widths.forEach(function (w, i) { total += w + (i ? H_GAP : 0); });
+        var start = xLeft + (span - total) / 2;
+        pars.forEach(function (pid, i) {
+          place(pid, start);
+          start += widths[i] + H_GAP;
         });
       }
-      placeSide(father, stackIds(graph, father), "left");
-      placeSide(mother, stackIds(graph, mother), "right");
-
-      var rootX = (pos[father].x + pos[father].w / 2 + pos[mother].x + pos[mother].w / 2) / 2 - rootSize.w / 2;
-      pos[graph.subject] = {
-        id: graph.subject,
-        x: rootX,
-        y: cy[0] - rootSize.h / 2,
-        w: rootSize.w,
-        h: rootSize.h,
-        gen: 0,
-        direct: true,
+      var anchor = xLeft + span / 2;
+      if (pars.length) {
+        anchor = pars.reduce(function (sum, pid) { return sum + pos[pid].x + pos[pid].w / 2; }, 0) / pars.length;
+      }
+      var own = sz.w;
+      sides.forEach(function (sid) { own += SIB_GAP + sizeOf(sid, "side").w; });
+      var x = anchor - sz.w / 2;
+      var rightEdge = x + own;
+      if (rightEdge > xLeft + span) x -= rightEdge - (xLeft + span);
+      if (x < xLeft) x = xLeft;
+      pos[id] = {
+        id: id, x: x, y: rowY[g], w: sz.w, h: sz.h,
+        gen: g, direct: true, lane: laneFor(byId[id])
       };
-      var leftN = Math.ceil(rootStack.length / 2);
-      var leftIds = rootStack.slice(0, leftN);
-      var rightIds = rootStack.slice(leftN);
-      leftIds.forEach(function (id, i) {
-        var fromCard = leftIds.length - i;
-        pos[id] = {
-          id: id,
-          x: rootX - 16 - fromCard * SIDE_W - (fromCard - 1) * SIDE_GAP,
-          y: cy[0] + rootSize.h / 2 - SIDE_H / 2,
-          w: SIDE_W, h: SIDE_H, gen: 0, direct: false,
+      var sx = x + sz.w + SIB_GAP;
+      sides.forEach(function (sid) {
+        var side = sizeOf(sid, "side");
+        pos[sid] = {
+          id: sid, x: sx, y: rowY[g], w: side.w, h: side.h,
+          gen: g, direct: false, lane: laneFor(byId[sid])
         };
-      });
-      rightIds.forEach(function (id, i) {
-        pos[id] = {
-          id: id,
-          x: rootX + rootSize.w + 16 + i * (SIDE_W + SIDE_GAP),
-          y: cy[0] + rootSize.h / 2 - SIDE_H / 2,
-          w: SIDE_W, h: SIDE_H, gen: 0, direct: false,
-        };
+        sx += side.w + SIB_GAP;
       });
     }
-    placeFocal();
+    place(graph.subject, 24);
 
-    /* If a gen-1 side stack crashes into the generation above, push gen 0–1 down. */
-    var guard2 = 0;
-    while (guard2 < 3) {
-      guard2++;
-      var bottoms = {};
-      var tops = {};
-      Object.keys(pos).forEach(function (id) {
-        var p = pos[id];
-        bottoms[p.gen] = Math.max(bottoms[p.gen] || 0, p.y + p.h);
-        tops[p.gen] = Math.min(tops[p.gen] == null ? Infinity : tops[p.gen], p.y);
-      });
-      var moved = false;
-      for (g = graph.maxGen; g >= 1; g--) {
-        if (bottoms[g] == null || tops[g - 1] == null) continue;
-        var gap = tops[g - 1] - bottoms[g];
-        if (gap < EDGE_GAP - 4) {
-          var shift = EDGE_GAP - gap;
-          Object.keys(pos).forEach(function (id) {
-            if (pos[id].gen <= g - 1) pos[id].y += shift;
-          });
-          for (var gg = g - 1; gg >= 0; gg--) cy[gg] += shift;
-          moved = true;
-        }
-      }
-      if (!moved) break;
+    function path(points) {
+      return points.map(function (pt, i) {
+        return (i ? "L " : "M ") + Math.round(pt[0]) + " " + Math.round(pt[1]);
+      }).join(" ");
     }
 
     var edges = [];
-    data.unions.forEach(function (u) {
-      var partners = (u.partners || []).filter(function (id) { return pos[id]; });
-      var children = (u.children || []).filter(function (c) { return pos[c.id]; });
-      if (partners.length >= 2 && !children.length) {
-        edges.push({ kind: "spouse", from: partners[0], to: partners[1], confidence: u.confidence, unionId: u.id });
+    Object.keys(graph.direct).forEach(function (id) {
+      if (!pos[id]) return;
+      var link = graph.parentsOf[id];
+      var pars = directParents(id);
+      if (!link || !pars.length) return;
+      var g = graph.gen[id];
+      var channel = rowY[g] - V_GAP / 2;
+      var children = [id].concat(sidePeople(id)).filter(function (cid) { return pos[cid]; });
+      var xs = pars.map(function (pid) { return pos[pid].x + pos[pid].w / 2; })
+        .concat(children.map(function (cid) { return pos[cid].x + pos[cid].w / 2; }));
+      var left = Math.min.apply(null, xs);
+      var right = Math.max.apply(null, xs);
+      pars.forEach(function (pid) {
+        var px = pos[pid].x + pos[pid].w / 2;
+        edges.push({
+          kind: "child",
+          from: pid,
+          to: id,
+          confidence: link.union.confidence,
+          unionId: link.union.id,
+          d: path([[px, pos[pid].y + pos[pid].h], [px, channel]])
+        });
+      });
+      if (right - left > 1) {
+        edges.push({
+          kind: "child",
+          from: pars[0],
+          to: id,
+          confidence: link.union.confidence,
+          unionId: link.union.id,
+          d: path([[left, channel], [right, channel]])
+        });
       }
-      if (!partners.length || !children.length) return;
-      var parentBottoms = partners.map(function (id) { return pos[id].y + pos[id].h; });
-      var childTops = children.map(function (c) { return pos[c.id].y; });
-      var y1 = Math.max.apply(null, parentBottoms);
-      var y2 = Math.min.apply(null, childTops);
-      var channel = (y1 + y2) / 2;
-      var knotX = partners.reduce(function (s, id) { return s + pos[id].x + pos[id].w / 2; }, 0) / partners.length;
-      partners.forEach(function (id) {
+      children.forEach(function (cid) {
+        var cx = pos[cid].x + pos[cid].w / 2;
+        var childConf = cid === id ? link.confidence : (byId[cid] && byId[cid].confidence) || link.confidence;
         edges.push({
           kind: "child",
-          from: id,
-          to: children[0].id,
-          x1: pos[id].x + pos[id].w / 2,
-          y1: pos[id].y + pos[id].h,
-          x2: knotX,
-          y2: channel,
-          channel: channel,
-          confidence: u.confidence,
-          unionId: u.id
+          from: cid,
+          to: id,
+          confidence: childConf,
+          unionId: link.union.id,
+          d: path([[cx, channel], [cx, pos[cid].y]])
         });
       });
-      children.forEach(function (c) {
-        edges.push({
-          kind: "child",
-          from: c.id,
-          to: c.id,
-          x1: knotX,
-          y1: channel,
-          x2: pos[c.id].x + pos[c.id].w / 2,
-          y2: pos[c.id].y,
-          channel: channel,
-          confidence: c.confidence,
-          unionId: u.id
-        });
-      });
+      if (pars.length === 2) {
+        var a = pos[pars[0]];
+        var b = pos[pars[1]];
+        var leftCard = a.x < b.x ? a : b;
+        var rightCard = a.x < b.x ? b : a;
+        var space = rightCard.x - (leftCard.x + leftCard.w);
+        if (space > 0 && space < 48) {
+          var y = Math.round((leftCard.y + rightCard.y) / 2 + Math.min(leftCard.h, rightCard.h) / 2);
+          edges.push({
+            kind: "spouse",
+            from: pars[0],
+            to: pars[1],
+            confidence: link.union.confidence,
+            unionId: link.union.id,
+            d: path([[leftCard.x + leftCard.w, y], [rightCard.x, y]])
+          });
+        }
+      }
     });
 
-    function bottomsOfGen(g) {
-      var m = 0;
-      Object.keys(pos).forEach(function (id) {
-        if (pos[id].gen === g) m = Math.max(m, pos[id].y + pos[id].h);
-      });
-      return m;
-    }
-
-    data.people.forEach(function (p) {
-      if (!p.siblingOf || !pos[p.id]) return;
-      var shares = false;
-      data.unions.forEach(function (u) {
-        var ids = (u.children || []).map(function (c) { return c.id; });
-        if (ids.indexOf(p.id) === -1) return;
-        p.siblingOf.forEach(function (sid) { if (ids.indexOf(sid) !== -1) shares = true; });
-      });
-      if (shares) return;
-      p.siblingOf.forEach(function (sid) {
-        if (!pos[sid]) return;
-        edges.push({
-          kind: "sibling",
-          from: sid,
-          to: p.id,
-          confidence: p.confidence,
-          x1: pos[sid].x + (pos[sid].x < pos[p.id].x ? pos[sid].w : 0),
-          y1: pos[sid].y + pos[sid].h / 2,
-          x2: pos[p.id].x + (pos[p.id].x < pos[sid].x ? pos[p.id].w : 0),
-          y2: pos[p.id].y + pos[p.id].h / 2,
-        });
-      });
-    });
-
-    var minX = 0;
-    var maxX = LABEL_W;
+    var minX = Infinity;
+    var maxX = 0;
     var maxY = HEADER;
     Object.keys(pos).forEach(function (id) {
-      var p = pos[id];
-      if (p.x < minX) minX = p.x;
-      if (p.x + p.w > maxX) maxX = p.x + p.w;
-      if (p.y + p.h > maxY) maxY = p.y + p.h;
+      var item = pos[id];
+      if (item.x < minX) minX = item.x;
+      if (item.x + item.w > maxX) maxX = item.x + item.w;
+      if (item.y + item.h > maxY) maxY = item.y + item.h;
     });
-    if (minX < 8) {
+    if (minX < 16) {
       var slide = 16 - minX;
       Object.keys(pos).forEach(function (id) { pos[id].x += slide; });
-      edges.forEach(function (e) {
-        if (e.x1 != null) e.x1 += slide;
-        if (e.x2 != null) e.x2 += slide;
-      });
       maxX += slide;
-      minX = 16;
     }
     maxX += 32;
     maxY += FOOTER;
 
     var bands = [];
     for (g = 0; g <= graph.maxGen; g++) {
-      var top = Infinity;
-      var bot = 0;
-      var any = false;
-      Object.keys(pos).forEach(function (id) {
-        if (pos[id].gen !== g) return;
-        any = true;
-        if (pos[id].y < top) top = pos[id].y;
-        if (pos[id].y + pos[id].h > bot) bot = pos[id].y + pos[id].h;
-      });
-      if (!any) continue;
+      if (rowY[g] == null || !maxH[g]) continue;
       bands.push({
         gen: g,
         label: GEN_LABELS[g] || ("Generation " + g),
-        y: top - 16,
-        h: bot - top + 32,
-        cy: (top + bot) / 2,
+        y: rowY[g] - 16,
+        h: maxH[g] + 32,
+        cy: rowY[g] + maxH[g] / 2
       });
     }
 
-    var missing = data.people.filter(function (p) {
-      return p.inTree !== false && !pos[p.id];
-    }).map(function (p) { return p.id; });
+    var missing = Object.keys(graph.direct).filter(function (id) { return !pos[id]; });
 
     return {
       positions: pos,
       edges: edges,
       bands: bands,
-      bounds: { x: 0, y: 0, w: Math.max(maxX, lanesRight + 32), h: maxY },
+      bounds: { x: 0, y: 0, w: Math.max(maxX, 640), h: maxY },
       graph: {
         byId: graph.byId,
         parentsOf: graph.parentsOf,
@@ -618,9 +410,9 @@
         direct: graph.direct,
         gen: graph.gen,
         maxGen: graph.maxGen,
-        subject: graph.subject,
+        subject: graph.subject
       },
-      missing: missing,
+      missing: missing
     };
   }
 

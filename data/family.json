@@ -2,10 +2,17 @@
   "meta": {
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
-    "updated": "2026-12-09",
-    "summary": "Charlie’s parents, Rueben and Aileen, are confirmed by the 1940 census. Thomas Leahy, Hanorah Luby, James Hanley, and Bridget Power are confirmed by the 1904 New York marriage. Benjamin Franklin Branscomb, Jane, and their son Joseph Edmond are confirmed by the 1880 Long Valley census. Living people are shown by name and relationship only.",
+    "updated": "2026-12-11",
+    "summary": "59 ancestors in this record: 44 confirmed, 11 likely, 2 possible, and 2 lead only. Charlie’s parents are confirmed. Benjamin and Jane Branscomb are confirmed. Timothy Leahy’s Tipperary birth and the Holy Cross burials are likely. Rathtown is a lead only. Living people are shown by name and relationship only. Jordon is shown as living, with no dates or records.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
-    "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge."
+    "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge.",
+    "counts": {
+      "ancestors": 59,
+      "confirmed": 44,
+      "likely": 11,
+      "possible": 2,
+      "lead": 2
+    }
   },
   "lines": [
     {
@@ -187,14 +194,10 @@
       "living": true,
       "line": "rushing",
       "confidence": "confirmed",
-      "role": "This record",
-      "relation": "The person this tree is built around",
-      "story": "The family record is centered on Jordon Rushing. His father is Brent L. Rushing and his mother is Renee (McGowan) Rushing. His brothers are Jesse, Joel, and Jeremey.",
-      "namedBy": "Jordon",
-      "inTree": true,
-      "textCitations": [
-        "Family knowledge, per Jordon Rushing (Dec 2026)"
-      ]
+      "role": "Living",
+      "relation": "Living",
+      "story": "",
+      "inTree": true
     },
     {
       "id": "jesse-rushing",
@@ -892,7 +895,8 @@
       "facts": [
         "Mayo and Ernie’s blog give the marriage as 2 Aug 1887. The Mendocino marriage index says 2 Aug 1889, under “Branscomb, J.G.” and “Poe, Zarilda”.",
         "The 1910 and 1920 censuses show Joseph with son Roy. The 1914 county history calls Joseph Edmond a rancher in Long Valley, among Benjamin’s children. Mayo lists him among those ten children.",
-        "The 1880 census of Long Valley, Mendocino County, lists Joseph, 14, born in California, as the son of Benjamin, 44, born in Ohio, and Jane, 41, born in Missouri."
+        "The 1880 census of Long Valley, Mendocino County, lists Joseph, 14, born in California, as the son of Benjamin, 44, born in Ohio, and Jane, 41, born in Missouri.",
+        "The Humboldt Times of 30 Mar 1902 reports Ed Branscomb of Long Valley visiting Mr. Taylor’s. The Press Democrat of 26 Mar 1941 names Mrs. Zarilde Branscomb, 70, wife of Ed Branscomb. Both are likely matches."
       ],
       "sources": [
         "mayo-1974",
@@ -902,7 +906,9 @@
         "mendocino-cem",
         "county-history",
         "fs-1900-joseph-edmond",
-        "fs-1880-long-valley"
+        "fs-1880-long-valley",
+        "cdnc-humboldt-1902",
+        "cdnc-press-1941"
       ],
       "inTree": true,
       "notable": "Constable"
@@ -935,9 +941,13 @@
         "mayo-1974",
         "rootsmagic",
         "mendocino-marr",
-        "mendocino-cem"
+        "mendocino-cem",
+        "cdnc-press-1941"
       ],
-      "inTree": true
+      "inTree": true,
+      "facts": [
+        "The Press Democrat of 26 Mar 1941 names Mrs. Zarilde Branscomb, 70, wife of Ed Branscomb. That fits her years, 1871–1941, and is likely."
+      ]
     },
     {
       "id": "benjamin-franklin-branscomb",
@@ -960,7 +970,11 @@
       },
       "story": "Sharon’s 4th-great-grandfather, and the man for whom Branscomb, California is named. The 1880 census of Long Valley, Mendocino County, lists him as head, 44, born in Ohio, with wife Jane and a son Joseph, 14, born in California. That son matches Joseph Edmond, so Benjamin and Jane as his parents are confirmed. He came to California in 1857, married Jane Taylor in 1859 near Sebastopol, homesteaded at Branscomb in 1880, and became the first postmaster.",
       "facts": [
-        "John Mitchell Branscomb ran the store and was postmaster. Charles William Branscomb was a blacksmith in Covelo and Laytonville. Both are sons of Benjamin, so Sharon’s great-great-uncles, not a separate family."
+        "John Mitchell Branscomb ran the store and was postmaster. Charles William Branscomb was a blacksmith in Covelo and Laytonville. Both are sons of Benjamin, so Sharon’s great-great-uncles, not a separate family.",
+        "The 1914 county history says he married Jane Taylor on 7 Aug 1859 on the Taylor ranch, about three miles above Sebastopol, and that he ran a ferry at Bidwell’s Landing near Chico his first winter in California.",
+        "The same sketch says he organized the Jackson school district and was a trustee for many years, and that he was a Mason.",
+        "The Sonoma Democrat of 17 Feb 1877 reports him installed as Worshipful Master at Sebastopol. The Petaluma Weekly Argus of 13 Jun 1879 names him Assessor. A San Francisco Call item of 3 Dec 1898 reports a postmaster appointed at Branscomb in place of Mary A. Waldron, so his being the first postmaster is unsettled.",
+        "The Fort Bragg Advocate of 10 Oct 1923 and 25 Mar 1925 covers his estate. The 1925 report shows $79,768 received. John H. Branscomb was appointed executor. These newspaper matches are likely."
       ],
       "sources": [
         "mayo-1974",
@@ -968,7 +982,12 @@
         "wiki-branscomb",
         "mendocino-cem",
         "fs-1880-long-valley",
-        "fg-benjamin-20771521"
+        "fg-benjamin-20771521",
+        "cdnc-sonoma-democrat-1877",
+        "cdnc-argus-1879",
+        "cdnc-call-1898",
+        "cdnc-advocate-1923",
+        "cdnc-advocate-1925"
       ],
       "inTree": true,
       "notable": "Town founder"
@@ -1396,9 +1415,10 @@
       "relation": "Joseph Peter’s father",
       "birth": {
         "date": "about 1868",
-        "place": "Queens County, Ireland"
+        "place": "Ireland",
+        "note": "A family-submitted post says he was born in Queens County, now County Laois. That county is unproven. He died 5 Aug 1906 in San Francisco."
       },
-      "story": "Joseph Peter McGowan’s father, confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan. Peter was born about 1868 in Queens County, now County Laois, Ireland, and died 5 Aug 1906 in San Francisco. The 1910 census says Joseph’s father was born in Ohio, and the 1930 census says the Irish Free State. The marriage record is the one followed here.",
+      "story": "Joseph Peter McGowan’s father, confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan. Peter was born about 1868 in Ireland and died 5 Aug 1906 in San Francisco. A family post says Queens County, now County Laois. That county is unproven. The 1910 census says Joseph’s father was born in Ohio, and the 1930 census says the Irish Free State. The marriage record is the one followed here.",
       "textCitations": [
         "FamilySearch tree summary"
       ],
@@ -1489,7 +1509,8 @@
       ],
       "inTree": true,
       "facts": [
-        "The Montemayor middle name, and the names Manuel and Socorro among the children, match an El Paso family of Manuel Solis and Socorro Montemayor. That is a naming pattern only. No record links Jesus to them."
+        "The Montemayor middle name, and the names Manuel and Socorro among the children, match an El Paso family of Manuel Solis and Socorro Montemayor. That is a naming pattern only. No record links Jesus to them.",
+        "His Social Security number was issued in Texas. That is likely, and it fits a Texas connection, but it is not a birthplace."
       ],
       "sources": [
         "fs-jesus-draft",
@@ -1520,9 +1541,9 @@
       "death": {
         "date": "26 Feb 2010",
         "place": "San Mateo County, California",
-        "note": "Naturalized in San Francisco in 1973. The petition’s admission date reads 26 Oct 1914 and is partly obscured. No port of entry is given."
+        "note": "Naturalized in San Francisco in 1973. The petition, read zoomed in, gives her lawful admission as 26 Oct 1914. No port is given."
       },
-      "story": "Socorro’s mother, confirmed by the 1950 census. She was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 naturalization petition confirms that birthplace, with no town, and gives a date of lawful admission of 26 Oct 1914. The year is partly obscured, and no port is given. If 1914 is right, she arrived as an infant, about three months old. She died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed the 1950 household.",
+      "story": "Socorro’s mother, confirmed by the 1950 census. She was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 naturalization petition confirms that birthplace, with no town, and her lawful admission on 26 Oct 1914. She arrived as an infant. She died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed the 1950 household. Two 1924 El Paso index cards stay a lead only. A Parral record, QGCY-9YKP, is a weak lead only.",
       "sources": [
         "fs-elena-ssdi",
         "fs-elena-nat",
@@ -1539,6 +1560,9 @@
       "aka": [
         "Elena H. Solis",
         "Elena Hernandez"
+      ],
+      "facts": [
+        "Two 1924 El Paso index cards for an Elena Hernandez stay a lead only: there is no image, and she would have been about 9. The Parral lead QGCY-9YKP stays a lead only and is weak."
       ]
     },
     {
@@ -1664,7 +1688,7 @@
       "confidence": "confirmed",
       "role": "Great-uncle",
       "relation": "Lucky’s brother",
-      "story": "Lucky’s brother. Born in El Paso. His obituary lists Socorro (Jerry) McGowan among his siblings, a living sister Maria Elena (Charlie) Sorenson, and a late sister Maria Elena.",
+      "story": "Socorro’s brother, confirmed deceased. Born 22 Oct 1933 in El Paso, Texas, and died 3 Apr 2010. A Turlock Journal obituary names his parents as Jesus and Elena Solis. His living descendants are not listed.",
       "inTree": true,
       "aka": [
         "Jesus Solis"
@@ -1675,7 +1699,7 @@
       },
       "death": {
         "date": "3 Apr 2010",
-        "note": "Turlock Journal. Son of the late Jesus and Elena Solis. His wife is Rose."
+        "note": "Confirmed by a Turlock Journal obituary. His wife Rose is living, so only her name and relationship are shown."
       },
       "sources": [
         "turlock-jess"
@@ -1838,7 +1862,7 @@
       "birth": {
         "date": "1860"
       },
-      "story": "Mayo says he was a blacksmith in Covelo and Laytonville whose skills became known far and wide. Ernie calls him world famous. He is a son of Benjamin, so one of Sharon’s great-great-uncles, not a separate family.",
+      "story": "Son of Benjamin Franklin Branscomb. The 1914 Mendocino history and Mayo describe him as a blacksmith in Covelo and Laytonville. Ernie calls him world famous. He is one of Sharon’s great-great-uncles, not a separate family.",
       "notable": "Blacksmith",
       "sources": [
         "mayo-1974",
@@ -2052,7 +2076,7 @@
       "confidence": "confirmed",
       "role": "2nd great-grandfather",
       "relation": "Nora’s father",
-      "story": "Nora Bridget Leahy’s father, confirmed. Her Social Security record, her California death record, and her 1931 marriage record name her parents as Timothy Leahy and Margaret Hanley. He married Margaret Hanley in Manhattan on 14 Nov 1904. That record names his parents as Thomas Leahy and Hanorah Luby, and those parents are confirmed. A birth and baptism, and a civil registration, give his birth as 5 Sep 1874 at Rathtown, County Tipperary, and name his mother Honora Looby. Luby and Looby are the same name. That birthplace is likely. FamilySearch tree profile M528-LC8 only, not a record: it says he died in San Francisco in 1955 and was buried at Holy Cross, Colma. No death record has been found. Ruled out: Q2ST-C3KB is a different man, Timothy Joseph Leahy, born 17 May 1876, whose wife was Mary Bessie, not Margaret Hanley.",
+      "story": "Nora Bridget Leahy’s father, confirmed. He married Margaret Hanley in Manhattan on 14 Nov 1904. A NUMIDENT-derived index gives his birth as 6 Sep 1874 in County Tipperary. That is likely. Rathtown, the place on the civil index, is a lead only. A Find a Grave memorial makes his burial at Holy Cross, Colma, on 7 Jun 1955 likely, in the same plot as Margaret. His parents, Thomas Leahy and Hanorah Luby, are confirmed by the marriage, and a 1901 census household at Shronell-Bruis is a likely match for them.",
       "sources": [
         "sorted-nora",
         "fs-nora-numident",
@@ -2062,18 +2086,24 @@
         "fs-nyc-leahy-marriage",
         "fs-cullen-baptism",
         "fs-timothy-birth",
-        "fs-timothy-civil"
+        "fs-timothy-civil",
+        "fg-timothy-holy-cross"
       ],
       "inTree": true,
       "birth": {
-        "date": "5 Sep 1874",
-        "place": "Rathtown, County Tipperary, Ireland",
-        "note": "Likely. Ireland births and baptisms, and the civil registration, give 5 Sep 1874 at Rathtown and name his parents Thomas Leahy and Honora Looby. Looby and Luby are spelling variants of the same name. The 1904 marriage lists him as 27, about 1877. The 1920 census lists him as 42 and says he immigrated in 1897."
+        "date": "6 Sep 1874",
+        "place": "County Tipperary, Ireland",
+        "note": "Likely. A NUMIDENT-derived index gives 6 Sep 1874 in Tipperary. The civil index says 5 Sep 1874 and the place “Rathtown”, which is not a Tipperary townland that was found, so Rathtown is a lead only. The 1904 marriage lists him as 27, about 1877."
       },
       "facts": [
         "Ruled out: FamilySearch Q2ST-C3KB indexes a different Timothy Joseph Leahy, born 17 May 1876, on Mary Bessie Leahy’s 1939 naturalization. His wife there is not Margaret Hanley.",
         "FamilySearch tree profile only, not a record: profile M528-LC8 says he died in San Francisco in 1955 and was buried at Holy Cross, Colma. This page has no death record for him."
-      ]
+      ],
+      "death": {
+        "date": "7 Jun 1955",
+        "place": "San Francisco, California",
+        "note": "Likely. Find a Grave memorial 107257544 places him at Holy Cross Catholic Cemetery, Colma, with Margaret. The memorial does not name Hanley or Tipperary."
+      }
     },
     {
       "id": "margaret-hanley",
@@ -2085,7 +2115,7 @@
       "confidence": "confirmed",
       "role": "2nd great-grandmother",
       "relation": "Nora’s mother",
-      "story": "Nora Bridget Leahy’s mother, confirmed by Nora’s Social Security record, death record, and 1931 marriage. She married Timothy Leahy in Manhattan on 14 Nov 1904. That record names her parents as James Hanley and Bridget Power, and those parents are confirmed. No record gives her an Irish county. FamilySearch tree profile 94HL-4GZ only, not a record: it places her in the Cashel area of County Tipperary. Possible.",
+      "story": "Nora Bridget Leahy’s mother, confirmed. She married Timothy Leahy in Manhattan on 14 Nov 1904. Her burial at Holy Cross, Colma, on 25 May 1955 is likely, from a Find a Grave memorial that shares Timothy’s plot. Cashel is only a tree-profile place, and it is possible. The Kyle census does not list her.",
       "sources": [
         "sorted-nora",
         "sorted-hanley",
@@ -2093,13 +2123,19 @@
         "fs-nora-death",
         "fs-joseph-marriage-1931",
         "fs-1920-leahy",
-        "fs-nyc-leahy-marriage"
+        "fs-nyc-leahy-marriage",
+        "fg-margaret-holy-cross"
       ],
       "inTree": true,
       "birth": {
         "date": "about 1882",
         "place": "Ireland",
-        "note": "She was 38 in the 1920 census. The 1904 marriage lists her as 24, born in Ireland. FamilySearch tree profile 94HL-4GZ only, not a record: it says she was born 9 Nov 1877 in the Cashel area of Tipperary, and was in Kyle, Tipperary, in 1901. That place is possible. The profile’s immigration year of 1897 conflicts with her being in Ireland in 1901."
+        "note": "She was 38 in the 1920 census, and the 1904 marriage lists her as 24, born in Ireland. No record gives an Irish county. A FamilySearch tree profile, not a record, places her in the Cashel area. That is possible. She was not in the 1901 or 1911 Kyle household. Only James and Bridget Hanley are there, which is a possible match for her parents."
+      },
+      "death": {
+        "date": "25 May 1955",
+        "place": "San Francisco, California",
+        "note": "Likely. Find a Grave memorial 107311581 places her at Holy Cross Catholic Cemetery, Colma, in the same plot as Timothy, 13 days earlier. The memorial does not name Hanley or Tipperary."
       }
     },
     {
@@ -2502,7 +2538,7 @@
         "fs-1850-john"
       ],
       "textCitations": [],
-      "name": "Pvt. John W. Rushing",
+      "name": "John W. Rushing",
       "shortName": "John W. Rushing",
       "fanName": "John W.",
       "aka": [
@@ -2849,7 +2885,7 @@
         "date": "1843",
         "place": "Illinois"
       },
-      "story": "Joel Rushing’s first wife, named “Miss Susannah Hale” in the 1883 county history and in four Illinois marriage records of a son. The will does not say she was John W.’s mother, so that part stays likely. By 1876 Joel’s wife was Martha Y. Rushing, his second wife."
+      "story": "Joel Rushing’s first wife, strongly likely as John W.’s mother. The 1883 Perry County history names her, and four Illinois marriage records of a son name Joel Rushing and Susanna Haile. The will does not call her John W.’s mother, so that part stays likely rather than confirmed. By 1876 Joel’s wife was Martha Y. Rushing, his second wife."
     },
     {
       "id": "joseph-rushing-anson",
@@ -2903,11 +2939,11 @@
       "line": "deason",
       "confidence": "likely",
       "role": "6th great-grandmother",
-      "relation": "Joel’s probable mother",
+      "relation": "Joseph’s wife and Joel’s probable mother",
       "birth": {
         "place": "Anson County, North Carolina"
       },
-      "story": "Probably Joseph Rushing’s wife and Joel’s mother. The 1997 compilation and the Anson County Historical Society, citing Find a Grave, name her as Martha Deason, daughter of Enoch Deason and a wife named Rebecca. No record seen here names her as Joel’s mother, so she stays likely rather than confirmed. Rebecca is not drawn: the compilation gives no surname."
+      "story": "Likely Joseph Rushing’s wife and Joel’s mother. The 1883 Perry County history says Joseph, born in Anson County, North Carolina, moved to Bedford County, Tennessee, married Martha Deason, and is buried with her at the Enos Meeting House burying ground. The 1997 compilation names her father as Enoch Deason. Rebecca, named without a surname, is not drawn."
     },
     {
       "id": "robert-rushing",
@@ -2915,7 +2951,8 @@
       "inTree": true,
       "facts": [
         "Jemima, named only as a possible wife, stays a lead. WikiTree calls her Jemima Jackson. The 1997 compilation says “Unknown (Jemima Jackson?).”",
-        "A WikiTree note and a 1997 compilation say a Robert Rushing of Anson County furnished clothing for troops (DAR A131650) and received a 1773 land grant. The DAR entry and the grant image were not seen, so that service and the grant stay a lead only. He stays likely as Joseph’s father."
+        "An indexed copy of DAR A131650 lists North Carolina patriotic service: he furnished clothing, North Carolina Revolutionary Army Accounts, volume V, page 37, item 866. That service is likely. The DAR entry itself was not opened.",
+        "Six Anson County grants, 1773–1816, are cited for him. Grant 4197 stays a lead only, because the grant image was not seen."
       ],
       "sources": [
         "wikitree-rushing",
@@ -2937,7 +2974,7 @@
         "place": "Anson County, North Carolina",
         "note": "A Union County deed of 16 Nov 1836, quoted in a 1997 compilation, is made by his heirs. The deed images were not seen."
       },
-      "story": "Probably Joseph Rushing’s father. An Anson County deed of 27 Oct 1797, quoted in a 1997 compilation, calls Joseph “my son.” A Union County deed of 16 Nov 1836, also quoted there, is a sale by Robert’s heirs, including Joseph Rushing of Bedford County, Tennessee. The compilation cites Anson Deed Book L and M, page 84, and Union County Deed Book 4. The original images were not seen, so this is likely, not confirmed."
+      "story": "Likely Joseph Rushing’s father, from two deeds quoted in a 1997 compilation. An indexed DAR entry, A131650, makes his North Carolina patriotic service likely: he furnished clothing. Grant 4197, a 1773 land grant, stays a lead only. The original deed images and the DAR entry were not opened."
     },
     {
       "id": "jemima-jackson",
@@ -2993,19 +3030,21 @@
       "inTree": true,
       "facts": [],
       "sources": [
-        "wikitree-craig"
+        "wikitree-craig",
+        "fs-craig-crouch-marriage"
       ],
       "textCitations": [],
-      "name": "Rachel (Couch) Craig",
-      "shortName": "Rachel (Couch) Craig",
+      "name": "Rachel (Crouch) Craig",
+      "shortName": "Rachel (Crouch) Craig",
       "fanName": "Rachel",
       "aka": [
-        "Rachel Couch"
+        "Rachel Couch",
+        "Rachel Crouch"
       ],
       "line": "couch",
-      "confidence": "possible",
+      "confidence": "likely",
       "role": "4th great-grandmother",
-      "relation": "Alexander’s possible mother",
+      "relation": "Alexander’s probable mother",
       "birth": {
         "date": "1821"
       },
@@ -3013,7 +3052,7 @@
         "date": "1845",
         "place": "Randolph County, Illinois"
       },
-      "story": "Possibly Alexander Craig’s mother. She is said to have died in 1845, so she is not the Elizabeth Crouch, 67, in Joseph’s 1850 household. The 1850 census makes Joseph likely. Rachel stays possible."
+      "story": "Likely Alexander Craig’s mother. A Marion County, Illinois marriage on 22 Nov 1838 names Joseph Craig and Rachel Crouch. The tree profile spells the name Couch. She is said to have died in 1845, so she is not the Elizabeth Crouch, 67, in Joseph’s 1850 household."
     },
     {
       "id": "enoch-deason",
@@ -3217,7 +3256,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandfather",
       "relation": "Timothy Leahy’s father",
-      "story": "Timothy Leahy’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the groom’s father. FamilySearch tree profile only, not a record: a profile says he married Honora Looby on 25 Jan 1872 at Shronell, County Tipperary.",
+      "story": "Timothy Leahy’s father, confirmed by the 1904 marriage. The 1901 census at Shronell-Bruis lists a Thomas Leahy, born about 1850, with wife Hanorah and six younger children: John, Johanna, Michael, James, Patrick, and Mary. That household is a likely match. Timothy is not in it. A tree profile’s marriage date is not itself a record.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3231,6 +3270,7 @@
       "aka": [
         "Honora Luby",
         "Honora Looby",
+        "Honoria Looby",
         "Hanorah Luby",
         "Hanorah Looby"
       ],
@@ -3239,7 +3279,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandmother",
       "relation": "Timothy Leahy’s mother",
-      "story": "Timothy Leahy’s mother, confirmed. The 14 Nov 1904 marriage names her Hanorah Luby. His 1874 birth and baptism, and the civil registration, name her Honora Looby. Luby and Looby are spelling variants. FamilySearch tree profile only, not a record: a profile says she married Thomas Leahy on 25 Jan 1872 at Shronell, County Tipperary.",
+      "story": "Timothy Leahy’s mother, confirmed by the 1904 marriage, which names Hanorah Luby. Looby and Honoria are spelling variants. A 1901 Irish census household at Shronell-Bruis, Shronell, County Tipperary, lists Thomas Leahy and Hanorah, and is a likely match. A tree profile’s marriage on 25 Jan 1872 at Shronell is not itself a record.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3255,7 +3295,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandfather",
       "relation": "Margaret Hanley’s father",
-      "story": "Margaret Hanley’s father, confirmed. The New York City marriage of 14 Nov 1904, certificate 22947, names him as the bride’s father. FamilySearch tree profile only, not a record: a profile gives a marriage on 9 Feb 1869 at Kyle, County Tipperary, and the dates 1843–1920. Those dates are not a record.",
+      "story": "Margaret Hanley’s father, confirmed by the 1904 marriage. James and Bridget Hanley are a possible match for a 1901 and 1911 household at Kyle, County Tipperary. Margaret is not in that household.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3274,7 +3314,7 @@
       "confidence": "confirmed",
       "role": "3rd great-grandmother",
       "relation": "Margaret Hanley’s mother",
-      "story": "Margaret Hanley’s mother, confirmed. The same 14 Nov 1904 marriage names her Bridget Power. FamilySearch tree profile only, not a record: a profile gives a marriage on 9 Feb 1869 at Kyle, County Tipperary, and the dates 1845–1925. Those dates are not a record.",
+      "story": "Margaret Hanley’s mother, confirmed by the 1904 marriage. She and James are a possible match for the Kyle census. Margaret is not listed there. A tree profile’s 1869 marriage date is not itself a record.",
       "sources": [
         "fs-nyc-leahy-marriage"
       ],
@@ -3435,6 +3475,75 @@
         "fg-rueben-obituary"
       ],
       "inTree": true
+    },
+    {
+      "id": "rachael-earnest",
+      "name": "Rachael (Earnest) Taylor",
+      "shortName": "Rachael (Earnest) Taylor",
+      "fanName": "Rachael Earnest",
+      "aka": [
+        "Rachael Ernest"
+      ],
+      "living": false,
+      "line": "earnest",
+      "confidence": "likely",
+      "role": "5th great-grandmother",
+      "relation": "Jane Taylor’s probable mother",
+      "birth": {
+        "place": "Kentucky"
+      },
+      "story": "Likely Jane Taylor’s mother, named Rachael (Earnest) Taylor in the 1914 county history. Ernie’s blog spells the name Ernest and calls his account unverified. Both parents are described as natives of Kentucky. No vital record names her.",
+      "sources": [
+        "county-history"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "thomas-s-rushing-navarro",
+      "name": "Thomas S. Rushing",
+      "shortName": "Thomas S. Rushing",
+      "fanName": "Thomas S.",
+      "living": false,
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "Cousin",
+      "relation": "Likely son of Joel Rushing and Susanna Haile",
+      "birth": {
+        "date": "about 1840",
+        "place": "Perry County, Illinois"
+      },
+      "death": {
+        "date": "1900",
+        "place": "Navarro Ridge, Mendocino County, California"
+      },
+      "story": "Likely a son of Joel Rushing and Susanna Haile, not the Thomas Sylvester born in 1881. The 1914 Mendocino history says he married Clara Jackson in 1861, moved to California in 1876, farmed at Navarro Ridge, and died in 1900. His children are not drawn.",
+      "sources": [
+        "county-history-mendocino-1914"
+      ],
+      "inTree": false
+    },
+    {
+      "id": "joel-wilshire-rushing",
+      "name": "Joel Wilshire Rushing",
+      "shortName": "Joel Wilshire Rushing",
+      "fanName": "Joel Wilshire",
+      "living": false,
+      "line": "rushing",
+      "confidence": "likely",
+      "role": "Cousin",
+      "relation": "Son of Thomas S. Rushing of Navarro Ridge",
+      "birth": {
+        "date": "6 Nov 1862",
+        "place": "Pinckneyville, Illinois"
+      },
+      "death": {
+        "date": "1908"
+      },
+      "story": "Likely a Mendocino cousin. Born at Pinckneyville on 6 Nov 1862, died in 1908. He ran the South Side Hotel in Albion and in 1905 leased the Hotel Windsor in Fort Bragg. His children are not drawn.",
+      "sources": [
+        "county-history-mendocino-1914"
+      ],
+      "inTree": false
     }
   ],
   "unions": [
@@ -4180,7 +4289,14 @@
         }
       ],
       "confidence": "likely",
-      "note": "Joseph is likely, from the 1850 household that includes Alexander, age 5. Rachel, said to have died in 1845, stays possible."
+      "note": "Likely. A Marion County marriage on 22 Nov 1838 names Joseph Craig and Rachel Crouch. The tree profile spells her Couch. Joseph is also likely from the 1850 household that includes Alexander, age 5.",
+      "events": [
+        {
+          "label": "Marriage",
+          "confidence": "likely",
+          "text": "22 Nov 1838, Marion County, Illinois. Joseph Craig and Rachel Crouch. The tree profile spells the name Couch."
+        }
+      ]
     },
     {
       "id": "u-enoch-deason",
@@ -4276,7 +4392,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Timothy’s parents as Thomas Leahy and Hanorah Luby. A FamilySearch tree profile, not a record, says they married on 25 Jan 1872 at Shronell, County Tipperary."
+      "note": "Confirmed as Timothy’s parents by the 14 Nov 1904 New York marriage. A 1901 census household at Shronell-Bruis, with six younger children, is a likely match. A tree profile’s 25 Jan 1872 marriage at Shronell is not itself a record."
     },
     {
       "id": "u-james-bridget",
@@ -4291,7 +4407,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. The 14 Nov 1904 New York marriage, certificate 22947, names Margaret’s parents as James Hanley and Bridget Power. A FamilySearch tree profile, not a record, says they married on 9 Feb 1869 at Kyle, County Tipperary."
+      "note": "Confirmed as Margaret’s parents by the 14 Nov 1904 New York marriage. A 1901 and 1911 household at Kyle may be this couple. That is possible, and Margaret is not in it."
     },
     {
       "id": "u-biesalski-lentens",
@@ -4307,6 +4423,21 @@
       ],
       "confidence": "likely",
       "note": "Likely, surnames only. Augusta’s death index names her father’s surname as Biesalski and her mother’s maiden surname as Lentens. The Lentens spelling is uncertain. No given names were recorded."
+    },
+    {
+      "id": "u-benjamin-rachael",
+      "partners": [
+        "benjamin-taylor",
+        "rachael-earnest"
+      ],
+      "children": [
+        {
+          "id": "jane-taylor",
+          "confidence": "likely"
+        }
+      ],
+      "confidence": "likely",
+      "note": "Likely. The 1914 history names Capt. Benjamin Taylor and Rachael (Earnest) Taylor as Jane’s parents, both natives of Kentucky. Jane’s 1880 census birthplace, Missouri, agrees with the history."
     }
   ],
   "story": [
@@ -4361,7 +4492,7 @@
     },
     {
       "title": "Solis origins",
-      "text": "Elena was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 petition gives no town, and her admission date reads 26 Oct 1914, partly obscured, with no port. Still open: her town in Chihuahua, her father, and Jesus’s parents and exact birthplace."
+      "text": "Elena was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 petition, read zoomed in, gives admission on 26 Oct 1914, with no town and no port. Two 1924 El Paso index cards and the Parral lead QGCY-9YKP stay leads only. Jesus’s Social Security number was issued in Texas, which is likely. His parents and exact birthplace are still open."
     },
     {
       "title": "Leahy and Tynan origins",
@@ -4867,7 +4998,7 @@
         "solis"
       ],
       "site": "Turlock Journal",
-      "title": "Jesus “Jess” Solis, born 22 Oct 1933 in El Paso; sister Socorro (Jerry) McGowan",
+      "title": "Jesus “Jess” Solis, 22 Oct 1933, El Paso – 3 Apr 2010. The obituary names his parents Jesus and Elena and his sister Socorro (Jerry) McGowan.",
       "url": "https://www.turlockjournal.com/obits/jesus-jess-solis/"
     },
     {
@@ -6165,7 +6296,7 @@
         "hernandez"
       ],
       "site": "FamilySearch",
-      "title": "1973 naturalization petition of Elena Solis. Birth 24 Jul 1914, Chihuahua, Mexico, no town. Lawful admission reads 26 Oct 1914 and is partly obscured. No port is given.",
+      "title": "1973 naturalization petition of Elena Solis, read zoomed in. Birth 24 Jul 1914, Chihuahua, Mexico, no town. Lawful admission 26 Oct 1914. No port is given.",
       "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBVD-JQJ"
     },
     {
@@ -6315,6 +6446,107 @@
       "site": "FamilySearch",
       "title": "Ireland civil registration: Timothy Leahy, 5 Sep 1874, County Tipperary. Parents Thomas Leahy and Honora Looby. Likely.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QGYH-ND52"
+    },
+    {
+      "id": "fs-craig-crouch-marriage",
+      "lines": [
+        "craig",
+        "couch"
+      ],
+      "site": "FamilySearch",
+      "title": "Marion County, Illinois marriage, 22 Nov 1838: Joseph Craig and Rachel Crouch. Likely. The tree profile spells the name Couch.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK92-5ZH9"
+    },
+    {
+      "id": "cdnc-sonoma-democrat-1877",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Sonoma Democrat, 17 Feb 1877: Benjamin F. Branscomb installed as Worshipful Master at Sebastopol.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SD18770217.2.20"
+    },
+    {
+      "id": "cdnc-argus-1879",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Petaluma Weekly Argus, 13 Jun 1879: Benjamin Branscomb named Assessor.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=PEWA18790613.1.3"
+    },
+    {
+      "id": "cdnc-call-1898",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "San Francisco Call, 3 Dec 1898: a postmaster appointed at Branscomb in place of Mary A. Waldron.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SFC18981203.2.57"
+    },
+    {
+      "id": "cdnc-advocate-1923",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Fort Bragg Advocate, 10 Oct 1923: Benjamin Franklin Branscomb’s estate. John H. Branscomb appointed executor.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=FBA19231010.1.5"
+    },
+    {
+      "id": "cdnc-advocate-1925",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Fort Bragg Advocate, 25 Mar 1925: the estate report shows $79,768 received.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=FBA19250325.1.2"
+    },
+    {
+      "id": "cdnc-humboldt-1902",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Humboldt Times, 30 Mar 1902: Ed Branscomb of Long Valley visiting Mr. Taylor’s. Likely.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=HTS19020330.2.38"
+    },
+    {
+      "id": "cdnc-press-1941",
+      "lines": [
+        "branscomb"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Press Democrat, 26 Mar 1941: Mrs. Zarilde Branscomb, 70, wife of Ed Branscomb. Likely.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SRPD19410326.1.8"
+    },
+    {
+      "id": "fg-timothy-holy-cross",
+      "lines": [
+        "leahy"
+      ],
+      "site": "Find a Grave",
+      "title": "Timothy Leahy, died 7 Jun 1955, Holy Cross Catholic Cemetery, Colma. Memorial 107257544. Likely. The memorial does not name Hanley or Tipperary.",
+      "url": "https://www.findagrave.com/memorial/107257544"
+    },
+    {
+      "id": "fg-margaret-holy-cross",
+      "lines": [
+        "hanley"
+      ],
+      "site": "Find a Grave",
+      "title": "Margaret Leahy, died 25 May 1955, Holy Cross Catholic Cemetery, Colma, same plot as Timothy. Memorial 107311581. Likely.",
+      "url": "https://www.findagrave.com/memorial/107311581"
+    },
+    {
+      "id": "county-history-mendocino-1914",
+      "lines": [
+        "rushing",
+        "branscomb"
+      ],
+      "site": "1914 History of Mendocino and Lake Counties",
+      "title": "1914 county history: Benjamin Franklin Branscomb, and Thomas S. Rushing of Navarro Ridge and his son Joel Wilshire Rushing of the Hotel Windsor.",
+      "url": "https://archive.org/details/historyofmendoci00carp"
     }
   ],
   "notables": [
@@ -6413,6 +6645,18 @@
       "title": "County commissioner",
       "confidence": "likely",
       "text": "An 1894 biography says Joel Rushing, born in North Carolina in 1799, came to Perry County in 1833, served as county commissioner, and died in Pinckneyville on 10 Jul 1878."
+    },
+    {
+      "personId": "benjamin-franklin-branscomb",
+      "title": "Ferry, school, lodge, and estate",
+      "confidence": "likely",
+      "text": "The 1914 county history says he ran a ferry at Bidwell’s Landing his first winter, organized the Jackson school district, and was a Mason. Newspapers report him as Worshipful Master in 1877 and Assessor in 1879. A 1898 San Francisco Call item leaves the first-postmaster claim unsettled. The Fort Bragg Advocate in 1923 and 1925 reports his estate, including $79,768 received."
+    },
+    {
+      "personId": "thomas-s-rushing-navarro",
+      "title": "Mendocino cousins",
+      "confidence": "likely",
+      "text": "The 1914 History of Mendocino and Lake Counties describes Thomas S. Rushing of Navarro Ridge, about 1840–1900, and his son Joel Wilshire Rushing, 1862–1908, who leased the Hotel Windsor in Fort Bragg. They are likely cousins through Joel and Susanna. Joel Wilshire’s children are not drawn."
     }
   ],
   "legends": [
@@ -6655,14 +6899,14 @@
       "id": "leahy",
       "name": "Leahy and Hanley",
       "color": "#4a6780",
-      "summary": "Tipperary to New York, then San Francisco. The dashed line is Margaret’s possible Cashel origin, from a tree profile only.",
+      "summary": "County Tipperary to New York, then San Francisco. The dashed line is Margaret’s possible Cashel origin, from a tree profile only.",
       "stops": [
         {
-          "place": "Rathtown, County Tipperary",
-          "lat": 52.46,
-          "lng": -8.35,
+          "place": "County Tipperary, Ireland",
+          "lat": 52.47,
+          "lng": -8.16,
           "when": "1870s",
-          "who": "Timothy Leahy was born here on 5 Sep 1874. Likely. The records name his parents Thomas Leahy and Honora Looby."
+          "who": "Timothy Leahy was born here on 6 Sep 1874. Likely. Rathtown, on the civil index, is a lead only."
         },
         {
           "place": "Cashel, County Tipperary",
@@ -6682,14 +6926,14 @@
           "place": "San Francisco, California",
           "lat": 37.75,
           "lng": -122.44,
-          "when": "1920s",
-          "who": "They were in San Francisco by the 1920 census. A tree profile says Timothy died in 1955 and was buried at Holy Cross in Colma. That death is not a record."
+          "when": "1950s",
+          "who": "They lived here by 1920. Burials at Holy Cross in Colma, Timothy on 7 Jun 1955 and Margaret on 25 May 1955, are likely."
         }
       ],
       "paths": [
         {
           "places": [
-            "Rathtown, County Tipperary",
+            "County Tipperary, Ireland",
             "Manhattan, New York",
             "San Francisco, California"
           ]

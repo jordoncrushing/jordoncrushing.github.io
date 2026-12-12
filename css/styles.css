@@ -541,6 +541,9 @@ a { color: var(--gold-ink); }
   font-weight: 650;
 }
 .zoom-word { display: none; }
+.zoom .extend-btn { width: auto; min-width: 44px; height: 44px; padding: 0 12px; }
+.zoom .extend-btn .zoom-word { display: inline; }
+.zoom .extend-btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .legend {
   position: absolute;
   left: 10px;

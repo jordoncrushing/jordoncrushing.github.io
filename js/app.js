@@ -25,7 +25,7 @@
   var data = null;
   var byId = {};
   var layout = null;
-  var state = { view: "tree", person: null, q: "", collaterals: false };
+  var state = { view: "tree", person: null, q: "", collaterals: true };
   var treeView = null;
   var fanView = null;
   var suppress = false;
@@ -104,7 +104,7 @@
         data = json;
         byId = {};
         data.people.forEach(function (p) { byId[p.id] = p; });
-        layout = FamilyLayout.layout(data, { collaterals: false });
+        layout = FamilyLayout.layout(data, { collaterals: true });
         $("status").hidden = true;
         buildChrome();
         renderTree();
@@ -186,7 +186,7 @@
       var extra = el("button", {
         type: "button",
         class: "extend-btn",
-        "aria-pressed": "false",
+        "aria-pressed": "true",
         "aria-label": "Show siblings and extended relatives"
       });
       extra.appendChild(el("span", { class: "zoom-word", text: "Siblings" }));

@@ -2,7 +2,7 @@
   "meta": {
     "title": "Rushing–McGowan Family Tree",
     "subjectId": "jordon-rushing",
-    "updated": "2026-12-11",
+    "updated": "2026-12-18",
     "summary": "59 ancestors in this record: 44 confirmed, 11 likely, 2 possible, and 2 lead only. Charlie’s parents are confirmed. Benjamin and Jane Branscomb are confirmed. Timothy Leahy’s Tipperary birth and the Holy Cross burials are likely. Rathtown is a lead only. Living people are shown by name and relationship only. Jordon is shown as living, with no dates or records.",
     "privacy": "Anyone with no death date who could still be alive, including Sharon, is stored and shown as a name and a relationship only. No birth date, birthplace, divorce record, address, or record link is kept on that person.",
     "confidenceHelp": "A person’s badge is how sure the identification is. The line that connects a child to a parent uses the confidence of that link, which can be weaker than the badge.",
@@ -1357,13 +1357,14 @@
       "death": {
         "date": "18 Oct 1967",
         "place": "San Francisco, California",
-        "note": "Buried at Holy Cross Catholic Cemetery, Colma. He lived in San Francisco in 1950."
+        "note": "The shared headstone at Holy Cross Cemetery, Colma, reads 1900 – JOSEPH P. – 1967. This page keeps 18 Oct 1967. Find a Grave gives 20 Oct 1967, which may be the burial. BillionGraves agrees with 18 Oct 1967. The burial with Nora is confirmed."
       },
-      "story": "Born in San Francisco on 15 Aug 1900, died there on 18 Oct 1967. Married Nora Bridget Leahy in San Francisco on 20 May 1931. Buried at Holy Cross Catholic Cemetery, Colma. Lived in San Francisco in 1950. A family-submitted genealogy post names his parents as Peter J. McGowan and Annie Tynan, who married in San Francisco in 1894.",
+      "story": "Born in San Francisco on 15 Aug 1900. Died 18 Oct 1967. Married Nora Bridget Leahy there on 20 May 1931. He and Nora share a headstone at Holy Cross Cemetery, Colma: McGOWAN, 1900 – JOSEPH P. – 1967, 1905 – NORA L. – 1981, IN GOD'S CARE. The stone and the matching birth years make that burial confirmed.",
       "sources": [
         "jordon-family",
         "fs-joseph",
-        "gen-mcgowan"
+        "gen-mcgowan",
+        "fg-joseph-nora-stone"
       ],
       "textCitations": [
         "Family knowledge, per Jordon Rushing (Dec 2026)",
@@ -1388,13 +1389,15 @@
         "note": "She was born in San Francisco, so there is no Irish immigration record for her. If her parents came from Ireland, that origin is still unknown."
       },
       "death": {
-        "date": "1981"
+        "date": "1981",
+        "note": "The shared headstone shows 1905–1981 and no day. BillionGraves gives 15 Apr 1981 and Find a Grave 20 Apr 1981. Buried with Joseph at Holy Cross Cemetery, Colma. That burial is confirmed."
       },
-      "story": "Jerry’s mother, confirmed by Jordon. Her Social Security record names her parents as Timothy Leahy and Margaret Hanley, and that parent link is confirmed. Timothy and Margaret married in Manhattan in 1904, then lived in San Francisco. Their own parents are likely.",
+      "story": "Jerry’s mother, confirmed. Her records name her parents as Timothy Leahy and Margaret Hanley. She shares Joseph’s headstone at Holy Cross Cemetery, Colma, marked 1905–1981. Her siblings James V. Leahy and Helen (Leahy) Deasy are likely matches for the 1920 census and her obituary.",
       "sources": [
         "jordon-family",
         "sorted-nora",
-        "fs-joseph"
+        "fs-joseph",
+        "fg-joseph-nora-stone"
       ],
       "textCitations": [
         "Family knowledge, per Jordon Rushing (Dec 2026)",
@@ -1415,24 +1418,26 @@
       "relation": "Joseph Peter’s father",
       "birth": {
         "date": "about 1868",
-        "place": "Ireland",
-        "note": "A family-submitted post says he was born in Queens County, now County Laois. That county is unproven. He died 5 Aug 1906 in San Francisco."
+        "place": "County Roscommon, Ireland",
+        "note": "Likely. His 1906 newspaper death notice calls him a native of County Roscommon, Ireland, aged 38. A genealogy post had said Queens County, and that claim is superseded."
       },
-      "story": "Joseph Peter McGowan’s father, confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan. Peter was born about 1868 in Ireland and died 5 Aug 1906 in San Francisco. A family post says Queens County, now County Laois. That county is unproven. The 1910 census says Joseph’s father was born in Ohio, and the 1930 census says the Irish Free State. The marriage record is the one followed here.",
+      "story": "Joseph Peter McGowan’s father, confirmed by Joseph’s 1931 marriage record. A newspaper death notice on his Find a Grave memorial calls him the husband of Annie and the father of Mary, Thomas, Teresa, Joseph, and Catherine, a native of County Roscommon, Ireland, who died in San Francisco on 6 Aug 1906, aged 38. That date and that county are likely. The notice does not name its newspaper. A genealogy post’s earlier date and county are superseded. The 1910 census says Joseph’s father was born in Ohio, and the 1930 census says the Irish Free State. The death notice is the one followed for his origin.",
       "textCitations": [
         "FamilySearch tree summary"
       ],
       "inTree": true,
       "death": {
-        "date": "5 Aug 1906",
-        "place": "San Francisco, California"
+        "date": "6 Aug 1906",
+        "place": "San Francisco, California",
+        "note": "Likely. The death notice says August 6, 1906. A genealogy post had said 5 August. Buried at Holy Cross Cemetery, Colma, with no headstone (Find a Grave 105069035)."
       },
       "sources": [
         "gen-mcgowan",
         "sorted-peter",
         "fs-joseph-marriage-1931",
         "fs-1910-annie",
-        "fs-1930-joseph-annie"
+        "fs-1930-joseph-annie",
+        "fg-peter-1906"
       ]
     },
     {
@@ -1450,7 +1455,7 @@
         "place": "Ireland",
         "note": "She was 39 in 1910 and 59 in 1930. Both censuses say Ireland."
       },
-      "story": "Joseph Peter McGowan’s mother, confirmed by his 1931 marriage record and by his California death record, which gives her maiden name as Tynan. She was a widow in 1910, born in Ireland, with Joseph in her San Francisco household.",
+      "story": "Joseph Peter McGowan’s mother, confirmed by his 1931 marriage record and by his California death record, which gives her maiden name as Tynan. She was a widow in 1910, born in Ireland. A 1942 obituary on her Find a Grave memorial says Mrs. Annie T. McGowan, a native of Ireland, died in San Francisco on 17 Jul 1942. It names her surviving children as Thomas T., Joseph P., Mrs. Mary Conlon, Mrs. Anne T. Roche, and Mrs. Cecilia Kelly. She shares a grave at Holy Cross, Colma, with her daughter Mary.",
       "textCitations": [
         "FamilySearch tree summary"
       ],
@@ -1461,8 +1466,14 @@
         "fs-joseph-marriage-1931",
         "fs-joseph-death-tynan",
         "fs-1910-annie",
-        "fs-1930-joseph-annie"
-      ]
+        "fs-1930-joseph-annie",
+        "fg-annie-1942"
+      ],
+      "death": {
+        "date": "17 Jul 1942",
+        "place": "San Francisco, California",
+        "note": "Likely. Find a Grave 105058941. Buried at Holy Cross Cemetery, Colma, in the same grave as her daughter Mary T. (McGowan) Conlon."
+      }
     },
     {
       "id": "socorro-solis",
@@ -2060,11 +2071,16 @@
         "date": "30 May 1895",
         "place": "San Francisco, California"
       },
-      "story": "A Social Security-derived entry names her parents as Peter McGowan and Anna Tynan. She is a sister of Joseph Peter McGowan on that account. No death date was found. Born in 1895, so this record shows the birth.",
+      "story": "Joseph Peter McGowan’s sister, named Mary in their father’s 1906 death notice and Mrs. Mary Conlon in their mother’s 1942 obituary. Find a Grave gives 30 May 1895 to 10 Mar 1961 and places her in Annie’s grave at Holy Cross, Colma.",
       "sources": [
-        "sorted-peter"
+        "sorted-peter",
+        "fg-mary-conlon"
       ],
-      "inTree": true
+      "inTree": true,
+      "death": {
+        "date": "10 Mar 1961",
+        "note": "Likely. Find a Grave 104863536. Buried in the same grave at Holy Cross Cemetery, Colma, as her mother Annie."
+      }
     },
     {
       "id": "timothy-leahy",
@@ -2087,7 +2103,9 @@
         "fs-cullen-baptism",
         "fs-timothy-birth",
         "fs-timothy-civil",
-        "fg-timothy-holy-cross"
+        "fg-timothy-holy-cross",
+        "fs-oceanic-timothy",
+        "cdnc-aoh-1913"
       ],
       "inTree": true,
       "birth": {
@@ -2097,12 +2115,14 @@
       },
       "facts": [
         "Ruled out: FamilySearch Q2ST-C3KB indexes a different Timothy Joseph Leahy, born 17 May 1876, on Mary Bessie Leahy’s 1939 naturalization. His wife there is not Margaret Hanley.",
-        "FamilySearch tree profile only, not a record: profile M528-LC8 says he died in San Francisco in 1955 and was buried at Holy Cross, Colma. This page has no death record for him."
+        "Possible: a Timothy Leahy, 26, a machinist, is on the SS Oceanic manifest that arrived in New York on 10 Nov 1904, four days before the Manhattan marriage.",
+        "Lead only: an 1897 SS Etruria passenger named Timothy Leahy. Nothing ties that man to this family.",
+        "Lead only: the San Francisco Call of 3 Feb 1913 lists a Timothy Leahy as a delegate for Ancient Order of Hibernians Division No. 2, beside a P. J. McGowan. Peter J. McGowan had died in 1906, so that P. J. may be someone else."
       ],
       "death": {
         "date": "7 Jun 1955",
         "place": "San Francisco, California",
-        "note": "Likely. Find a Grave memorial 107257544 places him at Holy Cross Catholic Cemetery, Colma, with Margaret. The memorial does not name Hanley or Tipperary."
+        "note": "Likely. The shared headstone at Holy Cross Cemetery, Colma, reads LEAHY, MARGARET 1879 – 1955, TIMOTHY 1874 – 1955. Find a Grave 107257544 gives 7 Jun 1955."
       }
     },
     {
@@ -2124,7 +2144,8 @@
         "fs-joseph-marriage-1931",
         "fs-1920-leahy",
         "fs-nyc-leahy-marriage",
-        "fg-margaret-holy-cross"
+        "fg-margaret-holy-cross",
+        "fs-oceanic-margt"
       ],
       "inTree": true,
       "birth": {
@@ -2135,8 +2156,11 @@
       "death": {
         "date": "25 May 1955",
         "place": "San Francisco, California",
-        "note": "Likely. Find a Grave memorial 107311581 places her at Holy Cross Catholic Cemetery, Colma, in the same plot as Timothy, 13 days earlier. The memorial does not name Hanley or Tipperary."
-      }
+        "note": "Likely. The shared headstone reads MARGARET 1879 – 1955. Find a Grave 107311581 gives 25 May 1955, in the same plot as Timothy."
+      },
+      "facts": [
+        "Lead only: a Margt Hanley, age 20, with Julia and Helen Hanley, is on the SS Oceanic manifest that arrived in New York on 10 Nov 1904. Nothing shows she is this Margaret."
+      ]
     },
     {
       "id": "thomas-mcgowan",
@@ -2148,7 +2172,7 @@
       "confidence": "likely",
       "role": "3rd great-grandfather",
       "relation": "Father of Peter J. McGowan, from a family post",
-      "story": "A family-submitted genealogy post names him, with Mary O’Reilly, as Peter J. McGowan’s father, in Queens County (now County Laois), Ireland, not Sligo. No dates were found.",
+      "story": "A family-submitted post names him, with Mary O’Reilly, as Peter J. McGowan’s father. Peter’s 1906 death notice says County Roscommon, so the post’s earlier county claim is superseded. No dates were found. He is not the Peter of Sligo who was dropped.",
       "sources": [
         "gen-mcgowan"
       ],
@@ -3387,9 +3411,10 @@
       "birth": {
         "date": "1890"
       },
-      "story": "Named in a San Francisco naturalization index. No link to Bill Rathjens is shown. Lead only.",
+      "story": "Named in a San Francisco naturalization index, born 1890. The San Francisco Call of 2 Sep 1909 calls P. F. Rathjens a San Francisco man who won a Schuetzen Verein honor. Nothing links him to Bill or to the sausage business. Lead only.",
       "sources": [
-        "fs-peter-rathjens"
+        "fs-peter-rathjens",
+        "loc-rathjens-1909"
       ],
       "inTree": false
     },
@@ -3539,11 +3564,98 @@
       "death": {
         "date": "1908"
       },
-      "story": "Likely a Mendocino cousin. Born at Pinckneyville on 6 Nov 1862, died in 1908. He ran the South Side Hotel in Albion and in 1905 leased the Hotel Windsor in Fort Bragg. His children are not drawn.",
+      "story": "Likely a Mendocino cousin. Born at Pinckneyville on 6 Nov 1862, died in 1908. He ran the South Side Hotel in Albion and in 1905 leased the Hotel Windsor in Fort Bragg. His children are not drawn. Newspapers mention Mrs. E. J. (Esther Joyce) Rushing running the Hotel Windsor after his death. A 1926 Fort Bragg Advocate item reports the San Francisco wedding of a daughter, Joyce, and George Long.",
       "sources": [
-        "county-history-mendocino-1914"
+        "county-history-mendocino-1914",
+        "cdnc-windsor-search",
+        "cdnc-joyce-1926",
+        "cdnc-cecil-1946",
+        "cdnc-pinkney-1908"
       ],
-      "inTree": false
+      "inTree": false,
+      "facts": [
+        "Not this man: the Siskiyou News of 14 Jun 1946 reports a Joel Rushing, 45, a former Fort Bragg hotel owner, who died in a fall at the Cecil Hotel in San Francisco. He was born about 1901.",
+        "Lead only: the Cloverdale Reveille of 15 Feb 1908 has an obituary of Joel Pinkney Rushing of Yorkville, a native of Tennessee. Nothing ties him to this family."
+      ]
+    },
+    {
+      "id": "ann-theresa-roach",
+      "name": "Ann Theresa (Teresa) (McGowan) Roach",
+      "shortName": "Ann Theresa Roach",
+      "fanName": "Teresa Roach",
+      "aka": [
+        "Teresa McGowan",
+        "Ann Theresa McGowan"
+      ],
+      "living": false,
+      "line": "mcgowan",
+      "confidence": "confirmed",
+      "role": "Joseph’s sister",
+      "relation": "Daughter of Peter J. McGowan and Annie Tynan",
+      "birth": {
+        "date": "23 Sep 1897",
+        "place": "San Francisco, California"
+      },
+      "death": {
+        "date": "12 Dec 1965",
+        "note": "Buried at Holy Cross Cemetery, Colma. Find a Grave 105058763."
+      },
+      "story": "Confirmed sister of Joseph P. McGowan. The 1906 death notice names a daughter Teresa. Her 1965 obituary calls her the loving sister of Joseph P. McGowan of San Francisco and Thomas McGowan of San Mateo, a native of San Francisco, aged 68.",
+      "sources": [
+        "fg-ann-theresa"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "james-v-leahy",
+      "name": "James V. Leahy",
+      "shortName": "James V. Leahy",
+      "fanName": "James V.",
+      "living": false,
+      "line": "leahy",
+      "confidence": "likely",
+      "role": "Nora’s brother",
+      "relation": "Likely son of Timothy Leahy and Margaret Hanley",
+      "birth": {
+        "date": "22 Mar 1917"
+      },
+      "death": {
+        "date": "15 Nov 1990",
+        "note": "Buried at Holy Cross Cemetery, Colma. Find a Grave 105291973. A gravesite note calls him the twin brother of Timothy Leahy and Margaret Wynn."
+      },
+      "story": "Likely Nora’s brother. The 1920 census lists twins Timothy and James, age 2, and a Social Security record for James names Margaret A. Hanley. His own family is not listed.",
+      "sources": [
+        "fg-james-v-leahy",
+        "fs-1920-leahy"
+      ],
+      "inTree": true
+    },
+    {
+      "id": "helen-leahy-deasy",
+      "name": "Helen A. (Leahy) Deasy",
+      "shortName": "Helen (Leahy) Deasy",
+      "fanName": "Helen Deasy",
+      "aka": [
+        "Ellen Leahy"
+      ],
+      "living": false,
+      "line": "leahy",
+      "confidence": "likely",
+      "role": "Nora’s sister",
+      "relation": "Likely daughter of Timothy Leahy and Margaret Hanley",
+      "birth": {
+        "date": "1910"
+      },
+      "death": {
+        "date": "1 Mar 1973",
+        "note": "Buried at Holy Cross Cemetery, Colma. Find a Grave 104789038."
+      },
+      "story": "Likely Nora’s sister Helen Deasy, named in Nora’s 1981 obituary, and a likely match for Ellen, age 9, in the 1920 census. The match rests on the names. Her own family is not listed.",
+      "sources": [
+        "fg-helen-deasy",
+        "fs-1920-leahy"
+      ],
+      "inTree": true
     }
   ],
   "unions": [
@@ -3836,10 +3948,14 @@
         {
           "id": "mary-conlon",
           "confidence": "likely"
+        },
+        {
+          "id": "ann-theresa-roach",
+          "confidence": "confirmed"
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed. Joseph’s 1931 marriage record names his parents as Peter J. McGowan and Annie Tynan.",
+      "note": "Confirmed. Joseph’s 1931 marriage names Peter J. McGowan and Annie Tynan. The 1906 death notice names the children Mary, Thomas, Teresa, Joseph, and Catherine.",
       "events": [
         {
           "label": "Marriage",
@@ -4007,6 +4123,14 @@
         {
           "id": "nora-leahy",
           "confidence": "confirmed"
+        },
+        {
+          "id": "james-v-leahy",
+          "confidence": "likely"
+        },
+        {
+          "id": "helen-leahy-deasy",
+          "confidence": "likely"
         }
       ],
       "confidence": "confirmed",
@@ -4032,7 +4156,7 @@
         }
       ],
       "confidence": "likely",
-      "note": "Family-submitted post. Queens County (now County Laois), Ireland. The Sligo Peter born about 1828 is a different, dropped lead."
+      "note": "Family-submitted post. Peter’s 1906 death notice says County Roscommon, which supersedes the post’s earlier county claim. The Sligo Peter born about 1828 is a different, dropped lead."
     },
     {
       "id": "u-manuel-socorro",
@@ -4442,7 +4566,7 @@
   ],
   "story": [
     "Sharon’s family were pioneers of the Laytonville and Long Valley area in Mendocino County. Her great-great-grandfather Benjamin Franklin Branscomb crossed the plains in 1857 and founded the town of Branscomb. Her father Everett drove a truck for a sawmill, and his grandfather Joseph Edmond was the Long Valley constable. Her mother Elsie’s father, Bill Rathjens, came from Elmshorn by way of Hamburg, Philadelphia, and Portland, managed the Rancho Primero ranch, and ran a service station.",
-    "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, who came from Queens County (Laois), Ireland, and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California.",
+    "Jordon’s mother’s family is a San Francisco, Pacifica, and El Paso story. Joseph Peter McGowan was born in San Francisco in 1900 to Peter J. McGowan, whose 1906 death notice calls him a native of County Roscommon, Ireland (likely), and Annie Tynan. Nora Leahy was born in San Francisco in 1905. Jesus and Elena Solis were raising children in El Paso, Texas, by 1933, before moving to California.",
     "Jordon’s grandfather Charlie’s family were Illinois people, and before that North Carolina people. The 1940 census confirms Rueben Rushing and Aileen Wood as his parents. Rueben, from Pinckneyville, was a telephone-company manager and a Second World War Army veteran, and Aileen came from Tuscola. Joel Thomas Rushing and Mollie Brooks are confirmed, and the line goes back through John W. Rushing, born in Tennessee in 1824, to Joel Rushing, born in North Carolina in 1799. Joel’s will names John W. among his sons."
   ],
   "questions": [
@@ -6547,6 +6671,144 @@
       "site": "1914 History of Mendocino and Lake Counties",
       "title": "1914 county history: Benjamin Franklin Branscomb, and Thomas S. Rushing of Navarro Ridge and his son Joel Wilshire Rushing of the Hotel Windsor.",
       "url": "https://archive.org/details/historyofmendoci00carp"
+    },
+    {
+      "id": "fg-peter-1906",
+      "lines": [
+        "mcgowan"
+      ],
+      "site": "Find a Grave",
+      "title": "Peter J. McGowan, about 1868, County Roscommon, died 6 Aug 1906, San Francisco. Holy Cross Cemetery, Colma. Memorial 105069035. The photo is a newspaper death notice naming Annie and the children Mary, Thomas, Teresa, Joseph, and Catherine. Likely.",
+      "url": "https://www.findagrave.com/memorial/105069035"
+    },
+    {
+      "id": "fg-annie-1942",
+      "lines": [
+        "tynan",
+        "mcgowan"
+      ],
+      "site": "Find a Grave",
+      "title": "Annie T. McGowan, died 17 Jul 1942, Holy Cross Cemetery, Colma, same grave as Mary T. (McGowan) Conlon. Memorial 105058941.",
+      "url": "https://www.findagrave.com/memorial/105058941"
+    },
+    {
+      "id": "fg-mary-conlon",
+      "lines": [
+        "mcgowan"
+      ],
+      "site": "Find a Grave",
+      "title": "Mary T. (McGowan) Conlon, 30 May 1895 – 10 Mar 1961, same grave as Annie. Memorial 104863536.",
+      "url": "https://www.findagrave.com/memorial/104863536"
+    },
+    {
+      "id": "fg-joseph-nora-stone",
+      "lines": [
+        "mcgowan",
+        "leahy"
+      ],
+      "site": "Find a Grave",
+      "title": "Shared headstone at Holy Cross Cemetery, Colma: Joseph P. McGowan 1900–1967 and Nora L. McGowan 1905–1981. Memorials 105065597 and 105068433.",
+      "url": "https://www.findagrave.com/memorial/105065597"
+    },
+    {
+      "id": "fg-ann-theresa",
+      "lines": [
+        "mcgowan"
+      ],
+      "site": "Find a Grave",
+      "title": "Ann Theresa (Teresa) McGowan Roach, 23 Sep 1897 – 12 Dec 1965, Holy Cross, Colma. Memorial 105058763. The obituary names her as a sister of Joseph P. McGowan.",
+      "url": "https://www.findagrave.com/memorial/105058763"
+    },
+    {
+      "id": "fg-james-v-leahy",
+      "lines": [
+        "leahy"
+      ],
+      "site": "Find a Grave",
+      "title": "James V. Leahy, 22 Mar 1917 – 15 Nov 1990, Holy Cross, Colma. Memorial 105291973. Likely Nora’s brother.",
+      "url": "https://www.findagrave.com/memorial/105291973/james-v-leahy"
+    },
+    {
+      "id": "fg-helen-deasy",
+      "lines": [
+        "leahy"
+      ],
+      "site": "Find a Grave",
+      "title": "Helen A. (Leahy) Deasy, 1910 – 1 Mar 1973, Holy Cross, Colma. Memorial 104789038. Likely Nora’s sister.",
+      "url": "https://www.findagrave.com/memorial/104789038/helen-a-deasy"
+    },
+    {
+      "id": "fs-oceanic-timothy",
+      "lines": [
+        "leahy"
+      ],
+      "site": "FamilySearch",
+      "title": "Possible: SS Oceanic manifest, arrived New York 10 Nov 1904, Timothy Leahy, 26, machinist.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G16B-LRW"
+    },
+    {
+      "id": "fs-oceanic-margt",
+      "lines": [
+        "hanley"
+      ],
+      "site": "FamilySearch",
+      "title": "Lead only: SS Oceanic manifest, arrived New York 10 Nov 1904, Margt Hanley, age 20, with Julia and Helen Hanley.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-916B-GK1"
+    },
+    {
+      "id": "cdnc-aoh-1913",
+      "lines": [
+        "leahy",
+        "mcgowan"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Lead only: San Francisco Call, 3 Feb 1913, Timothy Leahy listed as an Ancient Order of Hibernians Division No. 2 delegate.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SFC19130203.1.14"
+    },
+    {
+      "id": "cdnc-windsor-search",
+      "lines": [
+        "rushing"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Mentions of Mrs. E. J. (Esther Joyce) Rushing running the Hotel Windsor in Fort Bragg.",
+      "url": "https://cdnc.ucr.edu/?a=q&txq=%22E.+J.+Rushing%22"
+    },
+    {
+      "id": "cdnc-joyce-1926",
+      "lines": [
+        "rushing"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Fort Bragg Advocate, 6 Jan 1926: wedding of Joyce Rushing and George Long in San Francisco.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=FBA19260106.1.1"
+    },
+    {
+      "id": "cdnc-cecil-1946",
+      "lines": [
+        "rushing"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Siskiyou News, 14 Jun 1946: a Joel Rushing, 45, former Fort Bragg hotel owner, died in a fall at the Cecil Hotel in San Francisco. Not Joel Wilshire.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=SVN19460614.1.8"
+    },
+    {
+      "id": "cdnc-pinkney-1908",
+      "lines": [
+        "rushing"
+      ],
+      "site": "California Digital Newspaper Collection",
+      "title": "Lead only: Cloverdale Reveille, 15 Feb 1908, obituary of Joel Pinkney Rushing of Yorkville. Not tied to this family.",
+      "url": "https://cdnc.ucr.edu/?a=d&d=CWR19080215.1.1"
+    },
+    {
+      "id": "loc-rathjens-1909",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "Chronicling America",
+      "title": "Lead only: San Francisco Call, 2 Sep 1909, p. 9, P. F. Rathjens Is King of the Shoot. No link to Bill Rathjens.",
+      "url": "https://chroniclingamerica.loc.gov/lccn/sn85066387/1909-09-02/ed-1/seq-9/"
     }
   ],
   "notables": [
@@ -6656,7 +6918,7 @@
       "personId": "thomas-s-rushing-navarro",
       "title": "Mendocino cousins",
       "confidence": "likely",
-      "text": "The 1914 History of Mendocino and Lake Counties describes Thomas S. Rushing of Navarro Ridge, about 1840–1900, and his son Joel Wilshire Rushing, 1862–1908, who leased the Hotel Windsor in Fort Bragg. They are likely cousins through Joel and Susanna. Joel Wilshire’s children are not drawn."
+      "text": "The 1914 History of Mendocino and Lake Counties describes Thomas S. Rushing of Navarro Ridge, about 1840–1900, and his son Joel Wilshire Rushing, 1862–1908, who leased the Hotel Windsor in Fort Bragg. They are likely cousins through Joel and Susanna. Joel Wilshire’s children are not drawn. Later newspapers mention Mrs. E. J. Rushing at the Hotel Windsor, Joyce Rushing’s 1926 wedding, a 1946 death of a different Joel Rushing, 45, at the Cecil Hotel in San Francisco, and, as a lead only, Joel Pinkney Rushing of Yorkville in 1908."
     }
   ],
   "legends": [
@@ -6768,11 +7030,11 @@
       "summary": "Ireland, then New York, then San Francisco.",
       "stops": [
         {
-          "place": "County Laois, Ireland",
-          "lat": 53.03,
-          "lng": -7.3,
+          "place": "County Roscommon, Ireland",
+          "lat": 53.63,
+          "lng": -8.19,
           "when": "1860s",
-          "who": "Peter J. McGowan was born in Queens County, now County Laois."
+          "who": "Peter J. McGowan’s 1906 death notice calls him a native of County Roscommon. Likely."
         },
         {
           "place": "Ireland",
@@ -6793,7 +7055,7 @@
           "lat": 37.77,
           "lng": -122.42,
           "when": "1890s–1900s",
-          "who": "Peter died here in 1906. Joseph Peter McGowan and Nora Leahy were born here."
+          "who": "Peter J. McGowan died here on 6 Aug 1906. Likely. Joseph Peter McGowan and Nora Leahy were born here."
         }
       ]
     },

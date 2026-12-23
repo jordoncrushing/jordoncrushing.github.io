@@ -548,6 +548,7 @@ function lastName(person) {
       requestAnimationFrame(function () {
         paintQueued = false;
         paint();
+        if (view === treeView) markClippedCards();
       });
     }
     function stopCoast() {
@@ -560,7 +561,10 @@ function lastName(person) {
       stopCoast();
       stage.style.transition = animate ? "transform .42s cubic-bezier(.22,.7,.2,1)" : "none";
       paint();
-      if (view === treeView) placeGenLabels();
+      if (view === treeView) {
+        placeGenLabels();
+        markClippedCards();
+      }
     }
     view.apply = apply;
     view.requestPaint = requestPaint;
@@ -871,97 +875,321 @@ function lastName(person) {
     var subjectId = data.meta.subjectId;
     var parentLink = layout.graph.parentsOf[subjectId];
     var parentIds = parentLink ? parentLink.union.partners.filter(function (id) { return layout.positions[id]; }) : [];
+    var sharon = layout.positions["sharon-branscomb"];
+    var nextRow = Object.keys(layout.positions).filter(function (id) {
+      return layout.positions[id].gen === 3;
+    }).map(function (id) { return layout.positions[id]; });
     var near = Object.keys(layout.positions).filter(function (id) {
       var pos = layout.positions[id];
       return pos.gen === 0 || pos.gen === 1 || parentIds.indexOf(id) !== -1;
     }).map(function (id) { return layout.positions[id]; });
-    var core = Object.keys(layout.positions).filter(function (id) {
+    var coreIds = {};
+    Object.keys(layout.positions).forEach(function (id) {
       var pos = layout.positions[id];
-      return pos.gen === 0 || parentIds.indexOf(id) !== -1;
-    }).map(function (id) { return layout.positions[id]; });
-    var grandparents = Object.keys(layout.positions).filter(function (id) {
-      var pos = layout.positions[id];
-      return pos.gen === 2 && pos.direct;
-    }).map(function (id) { return layout.positions[id]; });
+      if (pos.gen === 0 || parentIds.indexOf(id) !== -1 || id === "sharon-branscomb") coreIds[id] = true;
+    });
+    if (sharon) {
+      var sharonParents = layout.graph.parentsOf["sharon-branscomb"];
+      if (sharonParents) sharonParents.union.partners.forEach(function (id) { coreIds[id] = true; });
+    }
+    var core = Object.keys(coreIds).filter(function (id) { return layout.positions[id]; }).map(function (id) { return layout.positions[id]; });
     if (!near.length) return;
-    var frame = near;
-    var minX = Math.min.apply(null, frame.map(function (pos) { return pos.x; }));
-    var maxX = Math.max.apply(null, frame.map(function (pos) { return pos.x + pos.w; }));
-    var minY = Math.min.apply(null, frame.concat(grandparents).map(function (pos) { return pos.y; }));
-    var maxY = Math.max.apply(null, frame.map(function (pos) { return pos.y + pos.h; }));
-    var padX = narrow ? 28 : 48;
-    var padRight = narrow ? 28 : 88;
+    var phoneFrame = Object.keys(layout.positions).filter(function (id) {
+      var pos = layout.positions[id];
+      return pos.gen === 0 || parentIds.indexOf(id) !== -1 || id === "sharon-branscomb";
+    }).map(function (id) { return layout.positions[id]; });
+    var frame = narrow ? phoneFrame : near;
+    var tall = frame.concat(nextRow);
+    var padX = narrow ? 18 : 28;
+    var padRight = narrow ? 18 : 108;
     var controls = narrow ? 112 : 28;
-    var topPad = narrow ? 12 : 18;
+    var topPad = 16;
     var room = rect.height - controls;
-    var scale = Math.min((rect.width - padX - padRight) / (maxX - minX), (room - topPad) / (maxY - minY));
-    scale = clamp(scale, narrow ? 0.42 : 0.5, narrow ? 0.86 : 0.64);
-    if ((maxX - minX) * scale > rect.width - 24) {
-      frame = core;
-      minX = Math.min.apply(null, frame.map(function (pos) { return pos.x; }));
-      maxX = Math.max.apply(null, frame.map(function (pos) { return pos.x + pos.w; }));
-      maxY = Math.max.apply(null, frame.map(function (pos) { return pos.y + pos.h; }));
-      scale = Math.min((rect.width - padX - padRight) / (maxX - minX), (room - topPad) / (maxY - minY));
-      scale = clamp(scale, narrow ? 0.42 : 0.5, narrow ? 0.86 : 0.64);
-      if ((maxX - minX) * scale > rect.width - 24) scale = (rect.width - 24) / (maxX - minX);
+    function bounds(cards) {
+      return {
+        minX: Math.min.apply(null, cards.map(function (pos) { return pos.x; })),
+        maxX: Math.max.apply(null, cards.map(function (pos) { return pos.x + pos.w; })),
+        minY: Math.min.apply(null, cards.map(function (pos) { return pos.y; })),
+        maxY: Math.max.apply(null, cards.map(function (pos) { return pos.y + pos.h; }))
+      };
+    }
+    var box = bounds(frame);
+    var tallBox = bounds(tall);
+    var scale = Math.min((rect.width - padX - padRight) / (box.maxX - box.minX), (room - topPad) / (tallBox.maxY - tallBox.minY));
+    scale = clamp(scale, narrow ? 0.42 : 0.56, narrow ? 0.62 : 0.64);
+    if ((box.maxX - box.minX) * scale > rect.width - padX - padRight) {
+      scale = (rect.width - padX - padRight) / (box.maxX - box.minX);
     }
     treeView.scale = scale;
-    treeView.tx = padX + (rect.width - padX - padRight - (maxX - minX) * scale) / 2 - minX * scale;
-    snapTreeEdges(rect.width, scale, frame);
-    var drawn = (maxY - minY) * scale;
-    treeView.ty = topPad + Math.max(0, (room - topPad - drawn) / 2) - minY * scale;
+    treeView.tx = padX + (rect.width - padX - padRight - (box.maxX - box.minX) * scale) / 2 - box.minX * scale;
+    var drawn = (tallBox.maxY - tallBox.minY) * scale;
+    if (drawn > room - topPad) {
+      tallBox = bounds(frame);
+      drawn = (tallBox.maxY - tallBox.minY) * scale;
+    }
+    treeView.ty = topPad - tallBox.minY * scale;
+    clearTreeEdges(rect.width, rect.height, frame, topPad, room, narrow ? 0.38 : 0.54, tallBox.minY);
     var subject = layout.positions[subjectId];
     var zoom = $("tree-zoom");
     if (subject && zoom) {
       var zoomBox = zoom.getBoundingClientRect();
-      var subjectLeft = treeView.tx + subject.x * scale;
-      var subjectRight = subjectLeft + subject.w * scale;
+      var subjectLeft = treeView.tx + subject.x * treeView.scale;
+      var subjectRight = subjectLeft + subject.w * treeView.scale;
       var coversSubject = subjectRight > zoomBox.left && subjectLeft < zoomBox.right;
       if (coversSubject) {
         var limit = zoomBox.top - rect.top - 8;
-        var subjectBottom = treeView.ty + (subject.y + subject.h) * scale;
+        var subjectBottom = treeView.ty + (subject.y + subject.h) * treeView.scale;
         if (subjectBottom > limit) treeView.ty -= subjectBottom - limit;
       }
     }
+    clearTreeEdges(rect.width, rect.height, frame, topPad, room, narrow ? 0.38 : 0.54, tallBox.minY);
+    revealNextRow(rect.height, topPad, room, tallBox.minY, frame);
+    treeView.apply(false);
+    settleNameEdges(rect.width, frame);
+    fitWholeCards(rect.width, frame, topPad, tallBox.minY);
     treeView.apply(!instant);
+    markClippedCards();
     markCard(subjectId);
   }
 
-  function snapTreeEdges(viewWidth, scale, required) {
+  function clearTreeEdges(viewWidth, viewHeight, required, topPad, room, minScale, topY) {
     var cards = Object.keys(layout.positions).map(function (id) { return layout.positions[id]; });
-    var start = treeView.tx;
-    function requiredSafe(tx) {
+    var inset = 12;
+    function box(pos) {
+      var left = treeView.tx + pos.x * treeView.scale;
+      var top = treeView.ty + pos.y * treeView.scale;
+      return { left: left, right: left + pos.w * treeView.scale, top: top, bottom: top + pos.h * treeView.scale };
+    }
+    function requiredSafe() {
       return required.every(function (pos) {
-        var left = tx + pos.x * scale;
-        var right = left + pos.w * scale;
-        return left >= 12 && right <= viewWidth - 12;
+        var b = box(pos);
+        return b.left >= inset && b.right <= viewWidth - inset && b.top >= topPad && b.bottom <= room;
       });
     }
-    function cuts(tx) {
+    function partials() {
+      return cards.filter(function (pos) {
+        var b = box(pos);
+        var seen = b.right > 0 && b.left < viewWidth && b.bottom > 0 && b.top < viewHeight;
+        return seen && (b.left < 8 || b.right > viewWidth - 8 || b.top < 8 || b.bottom > viewHeight - 4);
+      });
+    }
+    function place(scale) {
+      treeView.scale = scale;
+      var minX = Math.min.apply(null, required.map(function (pos) { return pos.x; }));
+      var maxX = Math.max.apply(null, required.map(function (pos) { return pos.x + pos.w; }));
+      var minY = Math.min.apply(null, required.map(function (pos) { return pos.y; }));
+      var maxY = Math.max.apply(null, required.map(function (pos) { return pos.y + pos.h; }));
+      treeView.tx = (viewWidth - (maxX - minX) * scale) / 2 - minX * scale;
+      var drawn = (maxY - minY) * scale;
+      treeView.ty = topPad - topY * scale;
+    }
+    function search() {
+      var startTx = treeView.tx;
+      var startTy = treeView.ty;
+      var best = null;
+      for (var dx = -220; dx <= 220; dx += 2) {
+        treeView.tx = startTx + dx;
+        if (!requiredSafe()) continue;
+        for (var dy = -80; dy <= 40; dy += 2) {
+          treeView.ty = startTy + dy;
+          if (!requiredSafe()) continue;
+          var n = partials().length;
+          var dist = Math.abs(dx) + Math.abs(dy);
+          if (!best || n < best.n || (n === best.n && dist < best.dist)) best = { tx: treeView.tx, ty: treeView.ty, n: n, dist: dist };
+          if (n === 0) break;
+        }
+        if (best && best.n === 0) break;
+      }
+      treeView.tx = best ? best.tx : startTx;
+      treeView.ty = best ? best.ty : startTy;
+      return best ? best.n : partials().length;
+    }
+    var scale = treeView.scale;
+    var cuts = search();
+    while (cuts && scale > minScale) {
+      scale = Math.max(minScale, scale - 0.02);
+      place(scale);
+      treeView.ty = topPad - topY * scale;
+      cuts = search();
+    }
+    partials().forEach(function (pos) {
+      var b = box(pos);
+      var saved = treeView.tx;
+      if (b.left < 8) treeView.tx += 12 - b.left;
+      else if (b.right > viewWidth - 8) treeView.tx -= b.right - (viewWidth - 12);
+      if (!requiredSafe()) {
+        treeView.tx = saved;
+        if (b.left < 8) treeView.tx -= b.right + 12;
+        else treeView.tx += viewWidth + 12 - b.left;
+        if (!requiredSafe()) treeView.tx = saved;
+      }
+    });
+    var guard = 0;
+    while (partials().length && guard < 16) {
+      guard += 1;
+      var before = partials().length;
+      var card = partials()[0];
+      var b = box(card);
+      var saved = treeView.tx;
+      var options = [];
+      if (b.left < 8) {
+        options.push(saved + (12 - b.left));
+        options.push(saved - (b.right + 12));
+      }
+      if (b.right > viewWidth - 8) {
+        options.push(saved - (b.right - (viewWidth - 12)));
+        options.push(saved + (viewWidth + 12 - b.left));
+      }
+      var chosen = null;
+      options.forEach(function (tx) {
+        treeView.tx = tx;
+        if (!requiredSafe()) return;
+        var n = partials().length;
+        if (chosen == null || n < chosen.n) chosen = { tx: tx, n: n };
+      });
+      treeView.tx = chosen ? chosen.tx : saved;
+      if (!chosen || chosen.n >= before) break;
+    }
+  }
+
+  function settleNameEdges(viewWidth, required) {
+    var canvas = treeView.el.getBoundingClientRect();
+    var cards = Array.prototype.map.call(document.querySelectorAll("#tree-stage .card"), function (node) {
+      var box = node.getBoundingClientRect();
+      var name = node.querySelector(".card-name").getBoundingClientRect();
+      return {
+        left: box.left,
+        right: box.right,
+        top: box.top,
+        bottom: box.bottom,
+        nameLeft: name.left,
+        nameRight: name.right
+      };
+    });
+    var requiredBoxes = required.map(function (pos) {
+      var left = canvas.left + treeView.tx + pos.x * treeView.scale;
+      return { left: left, right: left + pos.w * treeView.scale };
+    });
+    function safe(dx) {
+      return requiredBoxes.every(function (box) {
+        return box.left + dx >= 10 && box.right + dx <= viewWidth - 10;
+      });
+    }
+    function textCuts(dx) {
       var n = 0;
-      cards.forEach(function (pos) {
-        var left = tx + pos.x * scale;
-        var right = left + pos.w * scale;
-        var visible = Math.min(right, viewWidth) - Math.max(left, 0);
-        if (visible > 6 && (left < 2 || right > viewWidth - 2)) n += 1;
+      cards.forEach(function (card) {
+        if (card.bottom < canvas.top || card.top > canvas.bottom) return;
+        var nameLeft = card.nameLeft + dx;
+        var nameRight = card.nameRight + dx;
+        if (nameRight <= 0 || nameLeft >= viewWidth) return;
+        if (nameLeft < 2 || nameRight > viewWidth - 2) n += 1;
       });
       return n;
     }
-    var best = start;
-    var bestCuts = cuts(start);
-    var bestDist = 0;
-    for (var delta = -180; delta <= 180; delta += 2) {
-      var tx = start + delta;
-      if (!requiredSafe(tx)) continue;
-      var n = cuts(tx);
-      var dist = Math.abs(delta);
-      if (n < bestCuts || (n === bestCuts && dist < bestDist)) {
-        best = tx;
+    function partials(dx) {
+      var n = 0;
+      cards.forEach(function (card) {
+        if (card.bottom < canvas.top || card.top > canvas.bottom) return;
+        var left = card.left + dx;
+        var right = card.right + dx;
+        if (right <= 0 || left >= viewWidth) return;
+        if (left < 2 || right > viewWidth - 2) n += 1;
+      });
+      return n;
+    }
+    var bestDx = 0;
+    var bestCuts = textCuts(0);
+    var bestPartials = partials(0);
+    for (var dx = -180; dx <= 180; dx += 1) {
+      if (!safe(dx)) continue;
+      var n = textCuts(dx);
+      var p = partials(dx);
+      if (n < bestCuts || (n === bestCuts && p < bestPartials) || (n === bestCuts && p === bestPartials && Math.abs(dx) < Math.abs(bestDx))) {
+        bestDx = dx;
         bestCuts = n;
-        bestDist = dist;
+        bestPartials = p;
       }
     }
-    treeView.tx = best;
+    treeView.tx += bestDx;
+  }
+
+  function fitWholeCards(viewWidth, required, topPad, topY) {
+    function snapshot() {
+      treeView.apply(false);
+      var canvas = treeView.el.getBoundingClientRect();
+      var cards = Array.prototype.map.call(document.querySelectorAll("#tree-stage .card"), function (node) {
+        var box = node.getBoundingClientRect();
+        var name = node.querySelector(".card-name").getBoundingClientRect();
+        return { left: box.left, right: box.right, top: box.top, bottom: box.bottom, nameLeft: name.left, nameRight: name.right };
+      });
+      var requiredBoxes = required.map(function (pos) {
+        var left = canvas.left + treeView.tx + pos.x * treeView.scale;
+        return { left: left, right: left + pos.w * treeView.scale };
+      });
+      return { canvas: canvas, cards: cards, requiredBoxes: requiredBoxes, tx: treeView.tx };
+    }
+    function score(state, dx) {
+      var safe = state.requiredBoxes.every(function (box) {
+        return box.left + dx >= 8 && box.right + dx <= viewWidth - 8;
+      });
+      if (!safe) return null;
+      var cuts = 0;
+      var partial = 0;
+      state.cards.forEach(function (card) {
+        if (card.bottom < state.canvas.top || card.top > state.canvas.bottom) return;
+        var left = card.left + dx;
+        var right = card.right + dx;
+        var nameLeft = card.nameLeft + dx;
+        var nameRight = card.nameRight + dx;
+        if (right <= 0 || left >= viewWidth) return;
+        if (left < 4 || right > viewWidth - 4) partial += 1;
+        if (nameRight > 0 && nameLeft < viewWidth && (nameLeft < 2 || nameRight > viewWidth - 2)) cuts += 1;
+      });
+      return { cuts: cuts, partial: partial, dx: dx };
+    }
+    function bestShift(state) {
+      var best = score(state, 0);
+      for (var dx = -160; dx <= 160; dx += 1) {
+        var next = score(state, dx);
+        if (!next) continue;
+        if (!best || next.cuts < best.cuts || (next.cuts === best.cuts && next.partial < best.partial) || (next.cuts === best.cuts && next.partial === best.partial && Math.abs(dx) < Math.abs(best.dx))) best = next;
+      }
+      return best;
+    }
+    var guard = 0;
+    while (guard < 5) {
+      var state = snapshot();
+      var best = bestShift(state);
+      if (best) treeView.tx = state.tx + best.dx;
+      treeView.apply(false);
+      if (best && best.cuts === 0 && best.partial === 0) return;
+      if (treeView.scale <= 0.35) return;
+      treeView.scale = Math.max(0.35, +(treeView.scale - 0.01).toFixed(2));
+      treeView.ty = topPad - topY * treeView.scale;
+      guard += 1;
+    }
+  }
+
+  function markClippedCards() {
+    var canvas = treeView.el.getBoundingClientRect();
+    var width = canvas.width;
+    document.querySelectorAll("#tree-stage .card").forEach(function (node) {
+      var box = node.getBoundingClientRect();
+      var clipped = box.bottom > canvas.top && box.top < canvas.bottom && box.right > 0 && box.left < width && (box.left < 1 || box.right > width - 1);
+      node.classList.toggle("is-clipped", clipped);
+    });
+  }
+
+  function revealNextRow(viewHeight, topPad, room, topY, required) {
+    var scale = treeView.scale;
+    var nextTop = treeView.ty + topY * scale;
+    if (nextTop >= topPad) return;
+    var shift = topPad - nextTop;
+    var lowest = Math.max.apply(null, required.map(function (pos) {
+      return treeView.ty + (pos.y + pos.h) * scale;
+    }));
+    if (lowest + shift > room) shift = Math.max(0, room - lowest);
+    if (shift > 0) treeView.ty += shift;
   }
 
   function focusGeneration(gen) {

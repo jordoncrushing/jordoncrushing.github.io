@@ -253,11 +253,11 @@ a { color: var(--gold-ink); }
   position: absolute;
   left: 0;
   right: 0;
-  top: 68px;
+  top: 80px;
   bottom: 0;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 42px, #000 calc(100% - 42px), transparent);
-  mask-image: linear-gradient(to right, transparent, #000 42px, #000 calc(100% - 42px), transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 22px, #000 calc(100% - 22px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 22px, #000 calc(100% - 22px), transparent);
   touch-action: none;
   overscroll-behavior: none;
   cursor: grab;
@@ -333,6 +333,10 @@ a { color: var(--gold-ink); }
 }
 :root[data-theme="dark"] .card {
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+.card.is-clipped {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
 }
 .card::before {
   content: "";
@@ -1000,7 +1004,7 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
 
 @media (max-width: 879px), (max-height: 559px) {
   body { font-size: 16px; }
-  .canvas { top: 68px; }
+  .canvas { top: 80px; }
   .panel { padding-bottom: 96px; }
   .map-key { max-height: 38%; padding: 8px 16px 88px; }
   .zoom {
@@ -1046,7 +1050,7 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
 @media (max-height: 500px) {
   :root { --top: 48px; --tab: 48px; }
   .brand-kicker { display: none; }
-  .canvas { top: 60px; }
+  .canvas { top: 72px; }
   .fan-note { display: none; }
   .sheet { max-height: 100%; border-radius: 16px 16px 0 0; }
 }

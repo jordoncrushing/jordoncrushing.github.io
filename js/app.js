@@ -898,7 +898,11 @@ function lastName(person) {
       var pos = layout.positions[id];
       return pos.gen === 0 || parentIds.indexOf(id) !== -1 || id === "sharon-branscomb";
     }).map(function (id) { return layout.positions[id]; });
-    var frame = narrow ? phoneFrame : near;
+    if (narrow) {
+      openPhoneHome(instant, rect, subjectId, phoneFrame);
+      return;
+    }
+    var frame = near;
     var tall = frame.concat(nextRow);
     var padX = narrow ? 18 : 28;
     var padRight = narrow ? 18 : 108;
@@ -950,6 +954,67 @@ function lastName(person) {
     treeView.apply(!instant);
     markClippedCards();
     markCard(subjectId);
+  }
+
+  function openPhoneHome(instant, rect, subjectId, required) {
+    var topPad = 16;
+    var scale = 0.455;
+    var grandRow = Object.keys(layout.positions).filter(function (id) {
+      return layout.positions[id].gen === 2;
+    }).map(function (id) { return layout.positions[id]; });
+    var topY = Math.min.apply(null, (grandRow.length ? grandRow : required).map(function (pos) { return pos.y; }));
+    var minX = Math.min.apply(null, required.map(function (pos) { return pos.x; }));
+    var maxX = Math.max.apply(null, required.map(function (pos) { return pos.x + pos.w; }));
+    treeView.scale = scale;
+    treeView.tx = (rect.width - (maxX - minX) * scale) / 2 - minX * scale;
+    treeView.ty = topPad - topY * scale;
+    treeView.apply(false);
+    keepPhoneNamesClear(rect.width, required);
+    treeView.apply(!instant);
+    markClippedCards();
+    markCard(subjectId);
+  }
+
+  function keepPhoneNamesClear(viewWidth, required) {
+    var canvas = treeView.el.getBoundingClientRect();
+    function snapshot() {
+      treeView.apply(false);
+      return Array.prototype.map.call(document.querySelectorAll("#tree-stage .card"), function (node) {
+        var box = node.getBoundingClientRect();
+        var name = node.querySelector(".card-name").getBoundingClientRect();
+        return { left: box.left, right: box.right, top: box.top, bottom: box.bottom, nameLeft: name.left, nameRight: name.right };
+      });
+    }
+    function requiredSafe(dx) {
+      return required.every(function (pos) {
+        var left = canvas.left + treeView.tx + dx + pos.x * treeView.scale;
+        var right = left + pos.w * treeView.scale;
+        return left >= 8 && right <= viewWidth - 8;
+      });
+    }
+    function nameCuts(cards, dx) {
+      var n = 0;
+      cards.forEach(function (card) {
+        if (card.bottom < canvas.top || card.top > canvas.bottom) return;
+        var nameLeft = card.nameLeft + dx;
+        var nameRight = card.nameRight + dx;
+        if (nameRight <= 0 || nameLeft >= viewWidth) return;
+        if (nameLeft < 2 || nameRight > viewWidth - 2) n += 1;
+      });
+      return n;
+    }
+    var cards = snapshot();
+    var bestDx = 0;
+    var bestCuts = nameCuts(cards, 0);
+    for (var dx = -220; dx <= 220; dx += 1) {
+      if (!requiredSafe(dx)) continue;
+      var n = nameCuts(cards, dx);
+      if (n < bestCuts || (n === bestCuts && Math.abs(dx) < Math.abs(bestDx))) {
+        bestDx = dx;
+        bestCuts = n;
+      }
+    }
+    treeView.tx += bestDx;
   }
 
   function clearTreeEdges(viewWidth, viewHeight, required, topPad, room, minScale, topY) {
@@ -1175,8 +1240,22 @@ function lastName(person) {
     var width = canvas.width;
     document.querySelectorAll("#tree-stage .card").forEach(function (node) {
       var box = node.getBoundingClientRect();
+      var name = node.querySelector(".card-name");
+      var nameBox = name ? name.getBoundingClientRect() : box;
       var clipped = box.bottom > canvas.top && box.top < canvas.bottom && box.right > 0 && box.left < width && (box.left < 1 || box.right > width - 1);
       node.classList.toggle("is-clipped", clipped);
+      if (!clipped) {
+        node.style.removeProperty("--clip-fade-left");
+        node.style.removeProperty("--clip-fade-right");
+        return;
+      }
+      var nameOnScreen = nameBox.left >= 0 && nameBox.right <= width;
+      var fadeLeft = 0;
+      var fadeRight = 0;
+      if (box.left < 1) fadeLeft = nameOnScreen ? Math.max(0, nameBox.left - box.left - 1) : 14;
+      if (box.right > width - 1) fadeRight = nameOnScreen ? Math.max(0, box.right - nameBox.right - 1) : 14;
+      node.style.setProperty("--clip-fade-left", fadeLeft + "px");
+      node.style.setProperty("--clip-fade-right", fadeRight + "px");
     });
   }
 

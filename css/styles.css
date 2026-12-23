@@ -335,8 +335,8 @@ a { color: var(--gold-ink); }
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
 }
 .card.is-clipped {
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
-  mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--clip-fade-left, 0px), #000 calc(100% - var(--clip-fade-right, 0px)), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 var(--clip-fade-left, 0px), #000 calc(100% - var(--clip-fade-right, 0px)), transparent);
 }
 .card::before {
   content: "";

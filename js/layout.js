@@ -295,6 +295,51 @@
     }
     place(graph.subject, 24);
 
+    // Parents otherwise sit at the center of two wide ancestor fans, which
+    // leaves a phone looking at empty space between them. Draw the parents
+    // and their siblings in toward Jordon so the near family can be read.
+    (function pullNearFamily() {
+      var subject = graph.subject;
+      if (!pos[subject]) return;
+      var parents = directParents(subject).filter(function (id) { return pos[id]; });
+      if (parents.length !== 2) return;
+      parents.sort(function (a, b) { return pos[a].x - pos[b].x; });
+      var seam = pos[subject].x + pos[subject].w / 2;
+      var gap = 36;
+      function groupOf(id) {
+        var ids = [id].concat(sidePeople(id)).filter(function (sid) { return pos[sid]; });
+        ids.sort(function (a, b) { return pos[a].x - pos[b].x; });
+        return ids;
+      }
+      var left = groupOf(parents[0]).filter(function (id) { return id !== parents[0]; });
+      var right = groupOf(parents[1]).filter(function (id) { return id !== parents[1]; });
+      var x = seam - gap / 2;
+      x -= pos[parents[0]].w;
+      pos[parents[0]].x = x;
+      for (var i = left.length - 1; i >= 0; i--) {
+        x -= SIB_GAP + pos[left[i]].w;
+        pos[left[i]].x = x;
+      }
+      x = seam + gap / 2;
+      pos[parents[1]].x = x;
+      x += pos[parents[1]].w;
+      right.forEach(function (id) {
+        x += SIB_GAP;
+        pos[id].x = x;
+        x += pos[id].w;
+      });
+      var kids = [subject].concat(sidePeople(subject)).filter(function (id) { return pos[id]; });
+      kids.sort(function (a, b) { return pos[a].x - pos[b].x; });
+      var mid = (pos[parents[0]].x + pos[parents[0]].w / 2 + pos[parents[1]].x + pos[parents[1]].w / 2) / 2;
+      var total = 0;
+      kids.forEach(function (id, index) { total += pos[id].w + (index ? SIB_GAP : 0); });
+      var kx = mid - total / 2;
+      kids.forEach(function (id) {
+        pos[id].x = kx;
+        kx += pos[id].w + SIB_GAP;
+      });
+    })();
+
     function path(points) {
       return points.map(function (pt, i) {
         return (i ? "L " : "M ") + Math.round(pt[0]) + " " + Math.round(pt[1]);

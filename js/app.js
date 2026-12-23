@@ -295,7 +295,7 @@
     placeBits(person).forEach(function (bit) {
       kids.push(el("span", { class: "card-place", text: bit }));
     });
-    if (person.confidence) {
+    if (person.confidence && !person.living) {
       kids.push(el("span", { class: "badge " + person.confidence, text: confLabel(person.confidence) }));
     }
     var btn = el("button", {
@@ -303,8 +303,8 @@
       class: "card" + (pos.direct ? "" : " is-side") + (person.id === data.meta.subjectId ? " is-root" : ""),
       "data-id": person.id,
       "data-line": person.line,
-      "data-confidence": person.confidence,
-      "aria-label": person.name + ", " + (person.relation || "") + ", " + confLabel(person.confidence)
+      "data-confidence": person.living ? "" : person.confidence,
+      "aria-label": person.living ? person.name + ", " + (person.relation || person.role || "") : person.name + ", " + (person.relation || "") + ", " + confLabel(person.confidence)
     }, kids);
     btn.style.left = pos.x + "px";
     btn.style.top = pos.y + "px";
@@ -868,23 +868,51 @@ function lastName(person) {
     var rect = treeView.el.getBoundingClientRect();
     if (!rect.width) return;
     var narrow = rect.width < 720;
-    var subject = layout.positions[data.meta.subjectId];
+    var subjectId = data.meta.subjectId;
+    var parentLink = layout.graph.parentsOf[subjectId];
+    var parentIds = parentLink ? parentLink.union.partners.filter(function (id) { return layout.positions[id]; }) : [];
     var near = Object.keys(layout.positions).filter(function (id) {
       var pos = layout.positions[id];
-      return pos.direct && pos.gen <= 2;
+      return pos.gen === 0 || parentIds.indexOf(id) !== -1;
     }).map(function (id) { return layout.positions[id]; });
+    if (!near.length) return;
+    var minX = Math.min.apply(null, near.map(function (pos) { return pos.x; }));
+    var maxX = Math.max.apply(null, near.map(function (pos) { return pos.x + pos.w; }));
     var minY = Math.min.apply(null, near.map(function (pos) { return pos.y; }));
     var maxY = Math.max.apply(null, near.map(function (pos) { return pos.y + pos.h; }));
-    var scale = narrow ? 0.74 : 0.58;
-    var controls = narrow ? 72 : 24;
+    Object.keys(layout.positions).forEach(function (id) {
+      var pos = layout.positions[id];
+      if (pos.gen === 2 && pos.direct) minY = Math.min(minY, pos.y);
+    });
+    var hello = $("hello");
+    var helloRoom = hello && !hello.hidden ? hello.getBoundingClientRect().bottom - rect.top + 10 : 0;
+    var padX = narrow ? 12 : 40;
+    var padRight = narrow ? 12 : 78;
+    var controls = narrow ? 112 : 28;
+    var topPad = Math.max(narrow ? 8 : 16, helloRoom);
     var room = rect.height - controls;
-    if ((maxY - minY) * scale > room) scale = room / (maxY - minY);
-    scale = clamp(scale, narrow ? 0.55 : 0.42, narrow ? 0.86 : 0.62);
+    var scale = Math.min((rect.width - padX - padRight) / (maxX - minX), (room - topPad) / (maxY - minY));
+    scale = clamp(scale, 0.42, narrow ? 0.86 : 0.64);
+    if ((maxX - minX) * scale > rect.width - 8) scale = (rect.width - 8) / (maxX - minX);
     treeView.scale = scale;
-    treeView.tx = rect.width / 2 - (subject.x + subject.w / 2) * scale;
-    treeView.ty = room - maxY * scale;
+    treeView.tx = padX + (rect.width - padX - padRight - (maxX - minX) * scale) / 2 - minX * scale;
+    var drawn = (maxY - minY) * scale;
+    treeView.ty = topPad + Math.max(0, (room - topPad - drawn) / 2) - minY * scale;
+    var subject = layout.positions[subjectId];
+    var zoom = $("tree-zoom");
+    if (subject && zoom) {
+      var zoomBox = zoom.getBoundingClientRect();
+      var subjectLeft = treeView.tx + subject.x * scale;
+      var subjectRight = subjectLeft + subject.w * scale;
+      var coversSubject = subjectRight > zoomBox.left && subjectLeft < zoomBox.right;
+      if (coversSubject) {
+        var limit = zoomBox.top - rect.top - 8;
+        var subjectBottom = treeView.ty + (subject.y + subject.h) * scale;
+        if (subjectBottom > limit) treeView.ty -= subjectBottom - limit;
+      }
+    }
     treeView.apply(!instant);
-    markCard(data.meta.subjectId);
+    markCard(subjectId);
   }
 
   function focusGeneration(gen) {
@@ -1507,6 +1535,7 @@ function lastName(person) {
       helloDismiss.addEventListener("click", function () {
         hello.hidden = true;
         try { localStorage.setItem("rushing-hello", "off"); } catch (err2) { /* ignore */ }
+        if (state.view === "tree") openTreeHome(true);
       });
     }
     $("backdrop").addEventListener("click", function () { closePerson(false); });

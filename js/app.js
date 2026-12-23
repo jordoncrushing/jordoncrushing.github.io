@@ -115,7 +115,7 @@
         renderSummary();
         bindGlobal();
         applyHash(true);
-        requestAnimationFrame(function () { focusTree(data.meta.subjectId, true); });
+        requestAnimationFrame(function () { openTreeHome(true); });
       })
       .catch(function (err) {
         console.error(err);
@@ -179,10 +179,13 @@
     host.appendChild(control("Zoom in", "+", plusIcon(), function () { zoomBy(getView(), 1.18); }));
     host.appendChild(control("Zoom out", "−", minusIcon(), function () { zoomBy(getView(), 1 / 1.18); }));
     host.appendChild(control("Fit the whole tree", "Fit", fitIcon(), onFit));
-    host.appendChild(control("Center on Jordon", "Jordon", focusIcon(), onReset));
+    host.appendChild(control("Center the near family", "Family", focusIcon(), function () { openTreeHome(false); }));
     if (host.id === "tree-zoom") {
       var key = el("button", { type: "button", class: "key-btn", "aria-label": "Show the key", text: "Key" });
-      key.addEventListener("click", function () { $("legend").classList.toggle("show"); });
+      key.addEventListener("click", function () {
+        $("legend").classList.toggle("show");
+        $("legend").hidden = !$("legend").classList.contains("show");
+      });
       host.appendChild(key);
       var extra = el("button", {
         type: "button",
@@ -855,9 +858,33 @@ function lastName(person) {
     var scale = rect.width < 720 ? 0.9 : 0.62;
     treeView.scale = scale;
     treeView.tx = rect.width / 2 - (pos.x + pos.w / 2) * scale;
-    treeView.ty = rect.height * (rect.width < 720 ? 0.58 : 0.7) - (pos.y + pos.h / 2) * scale;
+    treeView.ty = rect.height * (rect.width < 720 ? 0.62 : 0.55) - (pos.y + pos.h / 2) * scale;
     treeView.apply(!instant);
     markCard(id);
+  }
+
+  function openTreeHome(instant) {
+    if (!treeView || !layout) return;
+    var rect = treeView.el.getBoundingClientRect();
+    if (!rect.width) return;
+    var narrow = rect.width < 720;
+    var subject = layout.positions[data.meta.subjectId];
+    var near = Object.keys(layout.positions).filter(function (id) {
+      var pos = layout.positions[id];
+      return pos.direct && pos.gen <= 2;
+    }).map(function (id) { return layout.positions[id]; });
+    var minY = Math.min.apply(null, near.map(function (pos) { return pos.y; }));
+    var maxY = Math.max.apply(null, near.map(function (pos) { return pos.y + pos.h; }));
+    var scale = narrow ? 0.74 : 0.58;
+    var controls = narrow ? 72 : 24;
+    var room = rect.height - controls;
+    if ((maxY - minY) * scale > room) scale = room / (maxY - minY);
+    scale = clamp(scale, narrow ? 0.55 : 0.42, narrow ? 0.86 : 0.62);
+    treeView.scale = scale;
+    treeView.tx = rect.width / 2 - (subject.x + subject.w / 2) * scale;
+    treeView.ty = room - maxY * scale;
+    treeView.apply(!instant);
+    markCard(data.meta.subjectId);
   }
 
   function focusGeneration(gen) {
@@ -1503,7 +1530,7 @@ function lastName(person) {
     });
     window.addEventListener("hashchange", function () { if (!suppress) applyHash(true); });
     window.addEventListener("resize", function () {
-      if (state.view === "tree" && !state.person) focusTree(data.meta.subjectId, true);
+      if (state.view === "tree" && !state.person) openTreeHome(true);
     });
   }
 
@@ -1573,40 +1600,65 @@ function lastName(person) {
   }
 
   function artifactsFor(id) {
-    return (data.artifacts || []).filter(function (art) {
-      return (art.people || []).indexOf(id) !== -1 && art.kind === "image";
+    var names = {
+      "joseph-peter-mcgowan": ["Joseph P. McGowan", "Joseph Peter McGowan"],
+      "nora-leahy": ["Nora L. McGowan", "Nora Bridget (Leahy) McGowan"],
+      "timothy-leahy": ["Timothy Leahy"],
+      "margaret-hanley": ["Margaret (Hanley) Leahy"],
+      "peter-j-mcgowan": ["Peter J. McGowan"],
+      "annie-tynan": ["Annie T. (Tynan) McGowan", "Annie McGowan"],
+      "mary-conlon": ["Mary T. (McGowan) Conlon"]
+    };
+    return (data.gallery || []).filter(function (art) {
+      return (names[id] || []).some(function (name) { return (art.peopleNames || []).indexOf(name) !== -1; });
     });
   }
 
   function artifactById(id) {
-    return (data.artifacts || []).filter(function (art) { return art.id === id; })[0];
+    var image = (data.gallery || []).filter(function (art) { return art.id === id; })[0];
+    if (image) return image;
+    return (data.galleryDocs || []).filter(function (art) { return art.id === id; })[0];
   }
 
   function renderArtifacts() {
     var root = $("artifacts-view");
     root.textContent = "";
-    var head = el("div", { class: "record-head" }, [
+    root.appendChild(el("div", { class: "record-head" }, [
       el("p", { class: "kicker", text: "Documents and stones" }),
       el("h2", { text: "Artifacts" }),
-      el("p", { text: "Headstones and the 1906 death notice, then the citations already on this record. Each card opens the source." })
-    ]);
-    root.appendChild(head);
+      el("p", { text: "The stones, the death notice, and the ship lists come first. The source cards below are grouped by family side." })
+    ]));
     var grid = el("div", { class: "artifact-grid" });
-    (data.artifacts || []).forEach(function (art) {
-      var card = el("button", { type: "button", class: "artifact-card" + (art.kind === "image" ? " image-card" : " doc-card") });
-      if (art.kind === "image") {
-        card.appendChild(el("img", { src: art.image, alt: art.alt || art.title }));
-      }
-      var copy = el("div", { class: "artifact-copy" });
-      copy.appendChild(el("p", { class: "kicker", text: art.kind === "image" ? "Image" : "Document" }));
-      copy.appendChild(el("h3", { text: art.kind === "image" ? art.title : (sourceById(art.sourceId) || {}).site || "Source" }));
-      copy.appendChild(el("p", { text: art.kind === "image" ? art.caption : art.title }));
-      if (art.confidence) copy.appendChild(el("span", { class: "badge " + art.confidence, text: confLabel(art.confidence) }));
-      card.appendChild(copy);
-      card.addEventListener("click", function () { openArtifact(art.id); });
-      grid.appendChild(card);
+    (data.gallery || []).forEach(function (art) {
+      grid.appendChild(artifactCard(art, true));
     });
     root.appendChild(grid);
+    [
+      ["rushing", "Rushing side"],
+      ["branscomb", "Branscomb and Rathjens"],
+      ["mcgowan", "McGowan and Leahy"],
+      ["solis", "Solis and Hernandez"]
+    ].forEach(function (side) {
+      var section = el("section", { class: "doc-group" });
+      section.appendChild(el("h3", { text: side[1] }));
+      (data.galleryDocs || []).filter(function (doc) { return doc.side === side[0]; }).forEach(function (doc) {
+        section.appendChild(artifactCard(doc, false));
+      });
+      root.appendChild(section);
+    });
+  }
+
+  function artifactCard(art, image) {
+    var card = el("button", { type: "button", class: "artifact-card" + (image ? " image-card" : " doc-card") });
+    if (image) card.appendChild(el("img", { src: art.image, alt: art.alt || art.title }));
+    var copy = el("div", { class: "artifact-copy" });
+    copy.appendChild(el("p", { class: "kicker", text: image ? "Image" : (art.when || "Document") }));
+    copy.appendChild(el("h3", { text: art.title }));
+    copy.appendChild(el("p", { text: art.caption }));
+    if (art.confidence) copy.appendChild(el("span", { class: "badge " + art.confidence, text: confLabel(art.confidence) }));
+    card.appendChild(copy);
+    card.addEventListener("click", function () { openArtifact(art.id); });
+    return card;
   }
 
   function openArtifact(id) {
@@ -1617,23 +1669,15 @@ function lastName(person) {
     body.appendChild(el("h2", { id: "viewer-title", text: art.title }));
     if (art.image) body.appendChild(el("img", { src: art.image, alt: art.alt || art.title }));
     body.appendChild(el("p", { text: art.caption }));
+    if (art.peopleText) body.appendChild(el("p", { class: "fine", text: art.peopleText }));
     if (art.confidence) body.appendChild(el("span", { class: "badge " + art.confidence, text: confLabel(art.confidence) }));
-    var names = el("div", { class: "who" });
-    (art.people || []).forEach(function (pid) {
-      var person = byId[pid];
-      if (!person || person.living) return;
-      var btn = el("button", { type: "button", class: "linkish", text: person.shortName || person.name });
-      btn.addEventListener("click", function () { closeViewer(); openPerson(pid); });
-      names.appendChild(btn);
-    });
-    if (names.childNodes.length) {
+    if (art.peopleNames && art.peopleNames.length) {
       body.appendChild(el("h3", { text: "People named" }));
-      body.appendChild(names);
+      body.appendChild(el("p", { text: art.peopleNames.join(", ") }));
     }
-    var src = sourceById(art.sourceId);
-    if (src && src.url) {
+    if (art.url) {
       body.appendChild(el("p", null, [
-        el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: "Open the source: " + src.site })
+        el("a", { href: art.url, target: "_blank", rel: "noopener noreferrer", text: "Open the source" })
       ]));
     }
     $("viewer").hidden = false;
@@ -1650,32 +1694,22 @@ function lastName(person) {
     root.appendChild(el("div", { class: "record-head" }, [
       el("p", { class: "kicker", text: "Dated events" }),
       el("h2", { text: "Timeline" }),
-      el("p", { text: "Births, marriages, deaths, arrivals, and civic roles already in the record. Living people are not listed." })
+      el("p", { text: "Dated events for deceased people, beginning with Robert Rushing’s birth before 1755. Living people are not listed." })
     ]));
     var feed = el("div", { class: "timeline-feed" });
-    var lastYear = null;
     (data.timeline || []).forEach(function (event) {
-      if (event.year !== lastYear) {
-        feed.appendChild(el("h3", { class: "time-year", text: String(event.year) }));
-        lastYear = event.year;
-      }
       var card = el("article", { class: "time-card" });
-      card.appendChild(el("p", { class: "kicker", text: event.kind }));
+      card.appendChild(el("p", { class: "kicker", text: event.when }));
       card.appendChild(el("h3", { text: event.title }));
       card.appendChild(el("p", { text: event.text }));
       if (event.confidence) card.appendChild(el("span", { class: "badge " + event.confidence, text: confLabel(event.confidence) }));
+      if (event.peopleNames && event.peopleNames.length) {
+        card.appendChild(el("p", { class: "fine", text: event.peopleNames.join(", ") }));
+      }
       var who = el("div", { class: "who" });
-      (event.people || []).forEach(function (pid) {
-        var person = byId[pid];
-        if (!person || person.living) return;
-        var btn = el("button", { type: "button", text: person.shortName || person.name });
-        btn.addEventListener("click", function () { openPerson(pid); });
-        who.appendChild(btn);
-      });
-      (event.sources || []).forEach(function (sid) {
-        var src = sourceById(sid);
-        if (!src || !src.url) return;
-        who.appendChild(el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: src.site }));
+      (event.sources || []).forEach(function (src) {
+        if (!src.url) return;
+        who.appendChild(el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: src.title }));
       });
       if (who.childNodes.length) card.appendChild(who);
       feed.appendChild(card);
@@ -1689,25 +1723,37 @@ function lastName(person) {
     root.appendChild(el("div", { class: "record-head" }, [
       el("p", { class: "kicker", text: "Four sides" }),
       el("h2", { text: "Summary" }),
-      el("p", { text: "One chapter for each side of the family. The notes point to the sources." })
+      el("p", { text: "One chapter for each side of the family. The small numbers open the sources." })
     ]));
-    var list = el("div", { class: "chapter-list" });
-    var note = 1;
+    var nav = el("nav", { class: "chapter-nav", "aria-label": "Chapters" });
     (data.chapters || []).forEach(function (chapter) {
-      var article = el("article", { class: "chapter", style: "--line:" + cssVar(chapter.line) });
+      var btn = el("button", { type: "button", class: "chip", text: chapter.title.replace(/^The /, "").replace(/ Side$/, "") });
+      btn.addEventListener("click", function () {
+        var target = document.getElementById("chapter-" + chapter.id);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      nav.appendChild(btn);
+    });
+    root.appendChild(nav);
+    var list = el("div", { class: "chapter-list" });
+    (data.chapters || []).forEach(function (chapter) {
+      var article = el("article", { class: "chapter", id: "chapter-" + chapter.id, style: "--line:" + cssVar(chapter.line) });
       article.appendChild(el("h3", { text: chapter.title }));
-      (chapter.paragraphs || []).forEach(function (para) {
-        var p = el("p");
-        p.appendChild(document.createTextNode(para.text));
-        (para.sources || []).forEach(function (sid) {
-          var src = sourceById(sid);
-          if (!src || !src.url) return;
-          var sup = el("sup");
-          sup.appendChild(el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: String(note) }));
-          p.appendChild(sup);
-          note += 1;
+      (chapter.sections || []).forEach(function (section) {
+        if (section.heading) article.appendChild(el("h4", { text: section.heading }));
+        (section.paragraphs || []).forEach(function (para) {
+          var p = el("p");
+          p.appendChild(document.createTextNode(para.text + " "));
+          (para.notes || []).forEach(function (num) {
+            var note = (data.footnotes || {})[num];
+            if (!note || !note.url) return;
+            var sup = el("sup");
+            var a = el("a", { href: note.url, target: "_blank", rel: "noopener noreferrer", text: num, title: note.site || "Source" });
+            sup.appendChild(a);
+            p.appendChild(sup);
+          });
+          article.appendChild(p);
         });
-        article.appendChild(p);
       });
       list.appendChild(article);
     });
@@ -1751,6 +1797,7 @@ function lastName(person) {
     var close = el("button", { type: "button", text: "Close" });
     close.addEventListener("click", function () { panel.hidden = true; });
     panel.appendChild(close);
+    panel.scrollTop = 0;
   }
 
   window.addEventListener("beforeprint", function () {

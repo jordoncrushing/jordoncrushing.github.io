@@ -253,7 +253,7 @@ a { color: var(--gold-ink); }
   position: absolute;
   left: 0;
   right: 0;
-  top: 50px;
+  top: 128px;
   bottom: 0;
   overflow: hidden;
   touch-action: none;
@@ -545,6 +545,7 @@ a { color: var(--gold-ink); }
 .zoom .extend-btn .zoom-word { display: inline; }
 .zoom .extend-btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .legend {
+  display: none;
   position: absolute;
   left: 10px;
   bottom: 12px;
@@ -1018,22 +1019,24 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
   .sheet.open { transform: translateX(0); }
   .sheet-handle { display: none; }
   .zoom { bottom: 18px; right: 18px; }
-  .key-btn { display: none; }
+  .key-btn { display: inline-flex; }
   .legend { left: 18px; bottom: 18px; }
+  .legend.show { display: block; }
 }
 
 @media (max-width: 879px), (max-height: 559px) {
   body { font-size: 16px; }
-  .canvas { top: 60px; }
+  .canvas { top: 128px; }
   .zoom {
     top: auto;
     bottom: 8px;
     left: 8px;
     right: 8px;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     max-width: calc(100% - 16px);
   }
+  .zoom button, .zoom .key-btn { min-width: 40px; padding: 0 8px; }
   .zoom button, .zoom .key-btn {
     width: auto;
     min-width: 44px;
@@ -1069,7 +1072,7 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
   .brand-kicker { display: none; }
   .hello { top: 52px; padding: 8px 10px; }
   .hello p { margin-bottom: 6px; }
-  .canvas { top: 52px; }
+  .canvas { top: 116px; }
   .fan-note { display: none; }
   .sheet { max-height: 100%; border-radius: 16px 16px 0 0; }
 }
@@ -1169,18 +1172,43 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
 .viewer h2 { font-family: Fraunces, Georgia, serif; font-weight: 560; }
 .place-panel {
   position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 10px;
-  max-height: 46%;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  max-height: min(62%, calc(100% - 72px));
   overflow: auto;
   background: var(--card);
   border: 1px solid var(--rule);
   border-radius: 16px;
-  padding: 14px;
-  z-index: 5;
+  padding: 16px 16px 18px;
+  z-index: 1200;
   box-shadow: var(--shadow);
 }
+.place-panel h3, .place-panel p, .place-panel button { margin-left: 0; }
+.place-panel button { margin: 6px 6px 0 0; min-height: 44px; }
+.chapter-nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  max-width: 760px;
+  margin: 0 auto 16px;
+  padding-bottom: 4px;
+}
+.chapter h4 {
+  margin: 18px 0 8px;
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 560;
+  font-size: 22px;
+}
+.doc-group { max-width: 760px; margin: 28px auto 0; }
+.doc-group h3 {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 560;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+.doc-group .artifact-card { margin-bottom: 10px; min-height: 72px; }
+.artifact-card { min-height: 72px; }
 .place-panel h3 { margin: 0 0 8px; font-family: Fraunces, Georgia, serif; }
 .map-panel { position: relative; }
 .filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 auto 16px; max-width: 760px; }

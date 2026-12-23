@@ -610,7 +610,7 @@ function lastName(person) {
     }, { passive: false });
 
     viewport.addEventListener("dblclick", function (event) {
-      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip, .hello")) return;
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
       event.preventDefault();
       stopCoast();
       zoomByFactor(event.clientX, event.clientY, event.shiftKey ? 1 / 1.65 : 1.65, true);
@@ -663,7 +663,7 @@ function lastName(person) {
       viewport.addEventListener(name, function (event) { event.preventDefault(); }, { passive: false });
     });
     viewport.addEventListener("pointerdown", function (event) {
-      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip, .hello")) return;
+      if (event.target.closest && event.target.closest(".zoom, .gen-jump, .line-jump, .legend, .fan-note, .chip")) return;
       event.preventDefault();
       stopCoast();
       stage.style.transition = "none";
@@ -873,29 +873,41 @@ function lastName(person) {
     var parentIds = parentLink ? parentLink.union.partners.filter(function (id) { return layout.positions[id]; }) : [];
     var near = Object.keys(layout.positions).filter(function (id) {
       var pos = layout.positions[id];
+      return pos.gen === 0 || pos.gen === 1 || parentIds.indexOf(id) !== -1;
+    }).map(function (id) { return layout.positions[id]; });
+    var core = Object.keys(layout.positions).filter(function (id) {
+      var pos = layout.positions[id];
       return pos.gen === 0 || parentIds.indexOf(id) !== -1;
     }).map(function (id) { return layout.positions[id]; });
-    if (!near.length) return;
-    var minX = Math.min.apply(null, near.map(function (pos) { return pos.x; }));
-    var maxX = Math.max.apply(null, near.map(function (pos) { return pos.x + pos.w; }));
-    var minY = Math.min.apply(null, near.map(function (pos) { return pos.y; }));
-    var maxY = Math.max.apply(null, near.map(function (pos) { return pos.y + pos.h; }));
-    Object.keys(layout.positions).forEach(function (id) {
+    var grandparents = Object.keys(layout.positions).filter(function (id) {
       var pos = layout.positions[id];
-      if (pos.gen === 2 && pos.direct) minY = Math.min(minY, pos.y);
-    });
-    var hello = $("hello");
-    var helloRoom = hello && !hello.hidden ? hello.getBoundingClientRect().bottom - rect.top + 10 : 0;
-    var padX = narrow ? 12 : 40;
-    var padRight = narrow ? 12 : 78;
+      return pos.gen === 2 && pos.direct;
+    }).map(function (id) { return layout.positions[id]; });
+    if (!near.length) return;
+    var frame = near;
+    var minX = Math.min.apply(null, frame.map(function (pos) { return pos.x; }));
+    var maxX = Math.max.apply(null, frame.map(function (pos) { return pos.x + pos.w; }));
+    var minY = Math.min.apply(null, frame.concat(grandparents).map(function (pos) { return pos.y; }));
+    var maxY = Math.max.apply(null, frame.map(function (pos) { return pos.y + pos.h; }));
+    var padX = narrow ? 28 : 48;
+    var padRight = narrow ? 28 : 88;
     var controls = narrow ? 112 : 28;
-    var topPad = Math.max(narrow ? 8 : 16, helloRoom);
+    var topPad = narrow ? 12 : 18;
     var room = rect.height - controls;
     var scale = Math.min((rect.width - padX - padRight) / (maxX - minX), (room - topPad) / (maxY - minY));
-    scale = clamp(scale, 0.42, narrow ? 0.86 : 0.64);
-    if ((maxX - minX) * scale > rect.width - 8) scale = (rect.width - 8) / (maxX - minX);
+    scale = clamp(scale, narrow ? 0.42 : 0.5, narrow ? 0.86 : 0.64);
+    if ((maxX - minX) * scale > rect.width - 24) {
+      frame = core;
+      minX = Math.min.apply(null, frame.map(function (pos) { return pos.x; }));
+      maxX = Math.max.apply(null, frame.map(function (pos) { return pos.x + pos.w; }));
+      maxY = Math.max.apply(null, frame.map(function (pos) { return pos.y + pos.h; }));
+      scale = Math.min((rect.width - padX - padRight) / (maxX - minX), (room - topPad) / (maxY - minY));
+      scale = clamp(scale, narrow ? 0.42 : 0.5, narrow ? 0.86 : 0.64);
+      if ((maxX - minX) * scale > rect.width - 24) scale = (rect.width - 24) / (maxX - minX);
+    }
     treeView.scale = scale;
     treeView.tx = padX + (rect.width - padX - padRight - (maxX - minX) * scale) / 2 - minX * scale;
+    snapTreeEdges(rect.width, scale, frame);
     var drawn = (maxY - minY) * scale;
     treeView.ty = topPad + Math.max(0, (room - topPad - drawn) / 2) - minY * scale;
     var subject = layout.positions[subjectId];
@@ -913,6 +925,43 @@ function lastName(person) {
     }
     treeView.apply(!instant);
     markCard(subjectId);
+  }
+
+  function snapTreeEdges(viewWidth, scale, required) {
+    var cards = Object.keys(layout.positions).map(function (id) { return layout.positions[id]; });
+    var start = treeView.tx;
+    function requiredSafe(tx) {
+      return required.every(function (pos) {
+        var left = tx + pos.x * scale;
+        var right = left + pos.w * scale;
+        return left >= 12 && right <= viewWidth - 12;
+      });
+    }
+    function cuts(tx) {
+      var n = 0;
+      cards.forEach(function (pos) {
+        var left = tx + pos.x * scale;
+        var right = left + pos.w * scale;
+        var visible = Math.min(right, viewWidth) - Math.max(left, 0);
+        if (visible > 6 && (left < 2 || right > viewWidth - 2)) n += 1;
+      });
+      return n;
+    }
+    var best = start;
+    var bestCuts = cuts(start);
+    var bestDist = 0;
+    for (var delta = -180; delta <= 180; delta += 2) {
+      var tx = start + delta;
+      if (!requiredSafe(tx)) continue;
+      var n = cuts(tx);
+      var dist = Math.abs(delta);
+      if (n < bestCuts || (n === bestCuts && dist < bestDist)) {
+        best = tx;
+        bestCuts = n;
+        bestDist = dist;
+      }
+    }
+    treeView.tx = best;
   }
 
   function focusGeneration(gen) {
@@ -1526,18 +1575,6 @@ function lastName(person) {
 
   function bindGlobal() {
     $("sheet-close").addEventListener("click", function () { closePerson(false); });
-    var hello = $("hello");
-    var helloDismiss = $("hello-dismiss");
-    if (hello && helloDismiss) {
-      try {
-        if (localStorage.getItem("rushing-hello") === "off") hello.hidden = true;
-      } catch (err) { /* storage unavailable */ }
-      helloDismiss.addEventListener("click", function () {
-        hello.hidden = true;
-        try { localStorage.setItem("rushing-hello", "off"); } catch (err2) { /* ignore */ }
-        if (state.view === "tree") openTreeHome(true);
-      });
-    }
     $("backdrop").addEventListener("click", function () { closePerson(false); });
     $("search-open").addEventListener("click", openSearch);
     $("theme-toggle").addEventListener("click", toggleTheme);

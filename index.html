@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Rushing–McGowan Family Tree</title>
-  <meta name="description" content="An interactive family record for Jordon Rushing: the Rushing, Branscomb, McGowan, and Solis lines, with confidence marked on every link." />
+  <meta name="description" content="A family record for the Rushing, Branscomb, Rathjens, McGowan, Leahy, and Solis lines, with confidence marked on every link." />
   <meta property="og:title" content="Rushing–McGowan Family Tree" />
-  <meta property="og:description" content="The family of Jordon Rushing — Rushing, Branscomb, Rathjens, McGowan, and Solis — in an interactive record. Confidence is marked on every link." />
+  <meta property="og:description" content="The Rushing, Branscomb, Rathjens, McGowan, and Solis lines, in an interactive record. Confidence is marked on every link." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#f3eee6" media="(prefers-color-scheme: light)" />
@@ -40,14 +40,6 @@
         <h1>Jordon <em>Rushing</em></h1>
       </div>
     </div>
-    <nav class="views" aria-label="Sections">
-      <button type="button" data-view="tree">Tree</button>
-      <button type="button" data-view="fan">Fan</button>
-      <button type="button" data-view="map">Map</button>
-      <button type="button" data-view="story">Story</button>
-      <button type="button" data-view="notables">Notables</button>
-      <button type="button" data-view="sources">Sources</button>
-    </nav>
     <div class="spacer"></div>
     <button type="button" class="icon-btn" id="search-open" aria-label="Search the family">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4" stroke-linecap="round"/></svg>
@@ -55,16 +47,13 @@
     <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2"/></svg>
     </button>
-    <button type="button" class="icon-btn" id="print-btn" aria-label="Print">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg>
-    </button>
   </header>
 
   <main class="main" id="main">
     <section id="tree-view" class="viewport" aria-label="Ancestor tree">
       <div class="gen-jump" id="gen-jump" role="toolbar" aria-label="Jump to a generation"></div>
       <aside class="hello" id="hello">
-        <p>This is Jordon’s family tree. Drag with one finger. Pinch with two fingers to zoom. Tap a name to read about that person.</p>
+        <p>This is the family tree. Drag with one finger. Pinch with two fingers to zoom. Tap a name to read about that person.</p>
         <p class="hello-lines">
           <span><i class="swatch solid"></i> Solid means confirmed</span>
           <span><i class="swatch dashed"></i> Dashed means likely</span>
@@ -95,32 +84,33 @@
       <div class="canvas" id="fan-canvas">
         <div class="stage" id="fan-stage"></div>
       </div>
-      <p class="fan-note">Each color is one ancestor. Pinch with two fingers, or tap a name, to read the outer rings. Jordon is in the center.</p>
+      <p class="fan-note">Each color is one ancestor. Pinch with two fingers, or tap a name. The center is left unnamed.</p>
       <div class="zoom" id="fan-zoom"></div>
     </section>
 
-    <section id="map-view" class="panel map-panel" hidden>
+    <section id="artifacts-view" class="panel" hidden></section>
+    <section id="timeline-view" class="panel" hidden></section>
+
+    <section id="places-view" class="panel map-panel" hidden>
       <div class="map-head">
-        <h2>Where we came from</h2>
-        <p>Pinch to look closer. Tap a colored dot, or a family name below.</p>
+        <h2>Places</h2>
+        <p>Tap a place to see the people and events tied to it. Living people are not plotted.</p>
       </div>
       <div id="family-map" role="application" aria-label="Map of family places"></div>
       <div class="map-key" id="map-key"></div>
+      <div class="place-panel" id="place-panel" hidden></div>
     </section>
 
-    <section id="story-view" class="panel" hidden></section>
-    <section id="notables-view" class="panel" hidden></section>
-    <section id="sources-view" class="panel" hidden></section>
+    <section id="summary-view" class="panel" hidden></section>
     <p class="status" id="status" hidden>Opening the record…</p>
   </main>
 
   <nav class="tabbar" aria-label="Sections">
     <button type="button" data-view="tree">Tree</button>
-    <button type="button" data-view="fan">Fan</button>
-    <button type="button" data-view="map">Map</button>
-    <button type="button" data-view="story">Story</button>
-    <button type="button" data-view="notables">Notables</button>
-    <button type="button" data-view="sources">Sources</button>
+    <button type="button" data-view="artifacts">Artifacts</button>
+    <button type="button" data-view="timeline">Timeline</button>
+    <button type="button" data-view="places">Places</button>
+    <button type="button" data-view="summary">Summary</button>
   </nav>
 
   <div class="backdrop" id="backdrop" hidden></div>
@@ -129,6 +119,11 @@
     <button type="button" class="sheet-close" id="sheet-close">Close</button>
     <div class="sheet-scroll" id="sheet-body"></div>
   </aside>
+
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title" hidden>
+    <button type="button" class="sheet-close" id="viewer-close">Close</button>
+    <div class="viewer-scroll" id="viewer-body"></div>
+  </div>
 
   <div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
     <input id="search-input" type="search" placeholder="Search a name, a line, a place" autocomplete="off" />

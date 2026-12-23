@@ -7,7 +7,8 @@
     lead: { label: "Lead only" }
   };
 
-  var VIEWS = ["tree", "fan", "map", "story", "notables", "sources"];
+  var VIEWS = ["tree", "fan", "artifacts", "timeline", "places", "summary"];
+  var sheetTab = "story";
 
   var DASH = {
     confirmed: null,
@@ -109,9 +110,9 @@
         buildChrome();
         renderTree();
         renderFan();
-        renderStory();
-        renderNotables();
-        renderSources();
+        renderArtifacts();
+        renderTimeline();
+        renderSummary();
         bindGlobal();
         applyHash(true);
         requestAnimationFrame(function () { focusTree(data.meta.subjectId, true); });
@@ -198,6 +199,9 @@
         if (treeView) fitTree();
       });
       host.appendChild(extra);
+      var fanBtn = el("button", { type: "button", class: "key-btn", "aria-label": "Open the fan chart", text: "Fan" });
+      fanBtn.addEventListener("click", function () { show("fan", state.person, false); });
+      host.appendChild(fanBtn);
     }
   }
 
@@ -1129,6 +1133,7 @@ function lastName(person) {
     var person = byId[id];
     if (!person) return;
     state.person = id;
+    if (!fromHash) sheetTab = "story";
     if (!fromHash) writeHash(false);
     renderSheet(person);
     $("sheet").hidden = false;
@@ -1167,6 +1172,12 @@ function lastName(person) {
       body.appendChild(el("p", { class: "life", text: "Living" }));
       return;
     }
+    if (person.living) {
+      body.appendChild(el("div", { class: "sheet-top", style: "background:" + cssVar(person.line) }));
+      body.appendChild(el("h2", { id: "sheet-title", text: person.name }));
+      body.appendChild(el("p", { class: "life", text: person.relation || person.role || "" }));
+      return;
+    }
     body.appendChild(el("div", { class: "sheet-top", style: "background:" + cssVar(person.line) }));
     body.appendChild(el("p", { class: "eyebrow", text: (person.relation || person.role || "") + (lineName(person.line) ? " · " + lineName(person.line) : "") }));
     var h = el("h2", { id: "sheet-title", text: person.name });
@@ -1186,7 +1197,34 @@ function lastName(person) {
       if (person.birth && person.birth.note) body.appendChild(el("p", { class: "place", text: person.birth.note }));
       if (person.death && person.death.note && person.death.note !== life) body.appendChild(el("p", { class: "place", text: person.death.note }));
     }
-    if (person.story) body.appendChild(el("p", { class: "story", text: person.story }));
+    var tabs = el("div", { class: "sheet-tabs", role: "tablist" });
+    ["story", "family", "sources"].forEach(function (name) {
+      var label = name === "story" ? "Story" : name === "family" ? "Family" : "Sources";
+      var btn = el("button", { type: "button", role: "tab", text: label, "aria-selected": sheetTab === name ? "true" : "false" });
+      btn.addEventListener("click", function () { sheetTab = name; renderSheet(person); });
+      tabs.appendChild(btn);
+    });
+    body.appendChild(tabs);
+
+    if (sheetTab === "story") {
+      if (person.story) body.appendChild(el("p", { class: "story", text: person.story }));
+      var events = lifeEvents(person);
+      if (events.length) {
+        body.appendChild(el("h3", { text: "Life events" }));
+        var lifeList = el("ul", { class: "life-events" });
+        events.forEach(function (item) { lifeList.appendChild(el("li", { text: item })); });
+        body.appendChild(lifeList);
+      }
+      var linked = artifactsFor(person.id);
+      if (linked.length) {
+        body.appendChild(el("h3", { text: "Artifacts" }));
+        linked.forEach(function (art) {
+          var open = el("button", { type: "button", class: "linkish", text: art.title });
+          open.addEventListener("click", function () { openArtifact(art.id); });
+          body.appendChild(open);
+        });
+      }
+    }
 
     var link = layout.graph.parentsOf[person.id];
     if (link && link.confidence && link.confidence !== person.confidence) {
@@ -1194,7 +1232,7 @@ function lastName(person) {
     }
 
     var rel = relatives(person.id);
-    if (rel.parents.length || rel.spouses.length || rel.children.length || rel.siblings.length) {
+    if (sheetTab === "family" && (rel.parents.length || rel.spouses.length || rel.children.length || rel.siblings.length)) {
       body.appendChild(el("h3", { text: "Family" }));
       var row = el("div", { class: "rel" });
       rel.parents.forEach(function (id) { row.appendChild(personChip(id, "parent")); });
@@ -1204,7 +1242,7 @@ function lastName(person) {
       body.appendChild(row);
     }
 
-    if (!person.living) {
+    if (!person.living && sheetTab === "story") {
       var union = unionsFor(person.id);
       var events = [];
       union.forEach(function (u) { (u.events || []).forEach(function (event) { events.push(event); }); });
@@ -1240,6 +1278,9 @@ function lastName(person) {
           body.appendChild(box);
         });
       }
+    }
+
+    if (sheetTab === "sources") {
       var cites = person.sources || [];
       var texts = person.textCitations || [];
       if (cites.length || texts.length || person.namedBy) {
@@ -1252,15 +1293,10 @@ function lastName(person) {
           sl.appendChild(el("div", null, [a, el("div", { class: "fine", text: src.site })]));
         });
         texts.forEach(function (text) { sl.appendChild(el("div", { class: "fine", text: text })); });
-        if (person.namedBy && !person.living) sl.appendChild(el("div", { class: "fine", text: person.namedBy }));
+        if (person.namedBy) sl.appendChild(el("div", { class: "fine", text: person.namedBy }));
         body.appendChild(sl);
-      }
-    } else {
-      var spoken = (person.textCitations || []).filter(function (text) { return text.indexOf("http") === -1; });
-      if (spoken.length || person.namedBy) {
-        body.appendChild(el("h3", { text: "Source" }));
-        spoken.forEach(function (text) { body.appendChild(el("p", { class: "fine", text: text })); });
-        if (!spoken.length && person.namedBy) body.appendChild(el("p", { class: "fine", text: "Named by " + person.namedBy + "." }));
+      } else {
+        body.appendChild(el("p", { class: "fine", text: "No source link is stored for this person." }));
       }
     }
   }
@@ -1373,7 +1409,7 @@ function lastName(person) {
             keyboard: true,
             title: stop.place
           });
-          marker.bindPopup("<strong>" + stop.place + "</strong><br>" + stop.when + "<br>" + stop.who, { maxWidth: 220, autoPanPadding: [12, 12] });
+          marker.on("click", function () { openPlace(stop, journey); });
           marker.addTo(familyMap);
           bounds.push([stop.lat, stop.lng]);
         });
@@ -1404,7 +1440,7 @@ function lastName(person) {
     });
     if (view === "tree" && treeView) requestAnimationFrame(function () { treeView.apply(false); placeGenLabels(); });
     if (view === "fan" && fanView && fanView.scale === 1 && fanView.tx === 0) requestAnimationFrame(focusFan);
-    if (view === "map") requestAnimationFrame(renderMap);
+    if (view === "places") requestAnimationFrame(renderMap);
     writeHash(replace);
     if (!person && state.person) { /* keep sheet */ }
   }
@@ -1422,7 +1458,9 @@ function lastName(person) {
   function applyHash(replace) {
     var raw = (location.hash || "#tree").replace(/^#/, "");
     var bits = raw.split("/").filter(Boolean);
-    var view = VIEWS.indexOf(bits[0]) !== -1 ? bits[0] : "tree";
+    var alias = { map: "places", story: "summary", notables: "summary", sources: "artifacts" };
+    var viewName = alias[bits[0]] || bits[0];
+    var view = VIEWS.indexOf(viewName) !== -1 ? viewName : "tree";
     var person = bits[1] && byId[bits[1]] ? bits[1] : (byId[bits[0]] ? bits[0] : null);
     if (byId[bits[0]] && VIEWS.indexOf(bits[0]) === -1) view = state.view || "tree";
     state.view = view;
@@ -1447,8 +1485,8 @@ function lastName(person) {
     $("backdrop").addEventListener("click", function () { closePerson(false); });
     $("search-open").addEventListener("click", openSearch);
     $("theme-toggle").addEventListener("click", toggleTheme);
-    $("print-btn").addEventListener("click", function () { window.print(); });
     $("theme-toggle").setAttribute("aria-pressed", document.documentElement.dataset.theme === "dark" ? "true" : "false");
+    $("viewer-close").addEventListener("click", closeViewer);
     $("search-input").addEventListener("input", function () { renderSearch($("search-input").value); });
     document.addEventListener("keydown", function (event) {
       if (event.key === "/" && !event.metaKey && !event.ctrlKey && event.target.tagName !== "INPUT") {
@@ -1456,6 +1494,7 @@ function lastName(person) {
         openSearch();
       } else if (event.key === "Escape") {
         if (!$("search").hidden) closeSearch();
+        else if (!$("viewer").hidden) closeViewer();
         else if (state.person) closePerson(false);
       } else if (event.key === "0" && event.target.tagName !== "INPUT") {
         if (state.view === "fan") focusFan();
@@ -1518,6 +1557,200 @@ function lastName(person) {
     else document.documentElement.dataset.theme = "dark";
     localStorage.setItem("rushing-theme", next === "dark" ? "dark" : "light");
     $("theme-toggle").setAttribute("aria-pressed", next === "dark" ? "true" : "false");
+  }
+
+  function lifeEvents(person) {
+    var items = [];
+    if (person.birth && person.birth.date) items.push("Born " + person.birth.date + (person.birth.place ? ", " + person.birth.place : ""));
+    unionsFor(person.id).forEach(function (u) {
+      if ((u.partners || []).indexOf(person.id) === -1) return;
+      (u.events || []).forEach(function (event) {
+        items.push((event.label || "Event") + ": " + event.text);
+      });
+    });
+    if (person.death && person.death.date) items.push("Died " + person.death.date + (person.death.place ? ", " + person.death.place : ""));
+    return items;
+  }
+
+  function artifactsFor(id) {
+    return (data.artifacts || []).filter(function (art) {
+      return (art.people || []).indexOf(id) !== -1 && art.kind === "image";
+    });
+  }
+
+  function artifactById(id) {
+    return (data.artifacts || []).filter(function (art) { return art.id === id; })[0];
+  }
+
+  function renderArtifacts() {
+    var root = $("artifacts-view");
+    root.textContent = "";
+    var head = el("div", { class: "record-head" }, [
+      el("p", { class: "kicker", text: "Documents and stones" }),
+      el("h2", { text: "Artifacts" }),
+      el("p", { text: "Headstones and the 1906 death notice, then the citations already on this record. Each card opens the source." })
+    ]);
+    root.appendChild(head);
+    var grid = el("div", { class: "artifact-grid" });
+    (data.artifacts || []).forEach(function (art) {
+      var card = el("button", { type: "button", class: "artifact-card" + (art.kind === "image" ? " image-card" : " doc-card") });
+      if (art.kind === "image") {
+        card.appendChild(el("img", { src: art.image, alt: art.alt || art.title }));
+      }
+      var copy = el("div", { class: "artifact-copy" });
+      copy.appendChild(el("p", { class: "kicker", text: art.kind === "image" ? "Image" : "Document" }));
+      copy.appendChild(el("h3", { text: art.kind === "image" ? art.title : (sourceById(art.sourceId) || {}).site || "Source" }));
+      copy.appendChild(el("p", { text: art.kind === "image" ? art.caption : art.title }));
+      if (art.confidence) copy.appendChild(el("span", { class: "badge " + art.confidence, text: confLabel(art.confidence) }));
+      card.appendChild(copy);
+      card.addEventListener("click", function () { openArtifact(art.id); });
+      grid.appendChild(card);
+    });
+    root.appendChild(grid);
+  }
+
+  function openArtifact(id) {
+    var art = artifactById(id);
+    if (!art) return;
+    var body = $("viewer-body");
+    body.textContent = "";
+    body.appendChild(el("h2", { id: "viewer-title", text: art.title }));
+    if (art.image) body.appendChild(el("img", { src: art.image, alt: art.alt || art.title }));
+    body.appendChild(el("p", { text: art.caption }));
+    if (art.confidence) body.appendChild(el("span", { class: "badge " + art.confidence, text: confLabel(art.confidence) }));
+    var names = el("div", { class: "who" });
+    (art.people || []).forEach(function (pid) {
+      var person = byId[pid];
+      if (!person || person.living) return;
+      var btn = el("button", { type: "button", class: "linkish", text: person.shortName || person.name });
+      btn.addEventListener("click", function () { closeViewer(); openPerson(pid); });
+      names.appendChild(btn);
+    });
+    if (names.childNodes.length) {
+      body.appendChild(el("h3", { text: "People named" }));
+      body.appendChild(names);
+    }
+    var src = sourceById(art.sourceId);
+    if (src && src.url) {
+      body.appendChild(el("p", null, [
+        el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: "Open the source: " + src.site })
+      ]));
+    }
+    $("viewer").hidden = false;
+    $("viewer-close").focus();
+  }
+
+  function closeViewer() {
+    $("viewer").hidden = true;
+  }
+
+  function renderTimeline() {
+    var root = $("timeline-view");
+    root.textContent = "";
+    root.appendChild(el("div", { class: "record-head" }, [
+      el("p", { class: "kicker", text: "Dated events" }),
+      el("h2", { text: "Timeline" }),
+      el("p", { text: "Births, marriages, deaths, arrivals, and civic roles already in the record. Living people are not listed." })
+    ]));
+    var feed = el("div", { class: "timeline-feed" });
+    var lastYear = null;
+    (data.timeline || []).forEach(function (event) {
+      if (event.year !== lastYear) {
+        feed.appendChild(el("h3", { class: "time-year", text: String(event.year) }));
+        lastYear = event.year;
+      }
+      var card = el("article", { class: "time-card" });
+      card.appendChild(el("p", { class: "kicker", text: event.kind }));
+      card.appendChild(el("h3", { text: event.title }));
+      card.appendChild(el("p", { text: event.text }));
+      if (event.confidence) card.appendChild(el("span", { class: "badge " + event.confidence, text: confLabel(event.confidence) }));
+      var who = el("div", { class: "who" });
+      (event.people || []).forEach(function (pid) {
+        var person = byId[pid];
+        if (!person || person.living) return;
+        var btn = el("button", { type: "button", text: person.shortName || person.name });
+        btn.addEventListener("click", function () { openPerson(pid); });
+        who.appendChild(btn);
+      });
+      (event.sources || []).forEach(function (sid) {
+        var src = sourceById(sid);
+        if (!src || !src.url) return;
+        who.appendChild(el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: src.site }));
+      });
+      if (who.childNodes.length) card.appendChild(who);
+      feed.appendChild(card);
+    });
+    root.appendChild(feed);
+  }
+
+  function renderSummary() {
+    var root = $("summary-view");
+    root.textContent = "";
+    root.appendChild(el("div", { class: "record-head" }, [
+      el("p", { class: "kicker", text: "Four sides" }),
+      el("h2", { text: "Summary" }),
+      el("p", { text: "One chapter for each side of the family. The notes point to the sources." })
+    ]));
+    var list = el("div", { class: "chapter-list" });
+    var note = 1;
+    (data.chapters || []).forEach(function (chapter) {
+      var article = el("article", { class: "chapter", style: "--line:" + cssVar(chapter.line) });
+      article.appendChild(el("h3", { text: chapter.title }));
+      (chapter.paragraphs || []).forEach(function (para) {
+        var p = el("p");
+        p.appendChild(document.createTextNode(para.text));
+        (para.sources || []).forEach(function (sid) {
+          var src = sourceById(sid);
+          if (!src || !src.url) return;
+          var sup = el("sup");
+          sup.appendChild(el("a", { href: src.url, target: "_blank", rel: "noopener noreferrer", text: String(note) }));
+          p.appendChild(sup);
+          note += 1;
+        });
+        article.appendChild(p);
+      });
+      list.appendChild(article);
+    });
+    root.appendChild(list);
+  }
+
+  function placeMatches(place, personPlace) {
+    if (!place || !personPlace) return false;
+    var a = place.toLowerCase();
+    var b = personPlace.toLowerCase();
+    if (b.indexOf(a) !== -1 || a.indexOf(b) !== -1) return true;
+    var token = a.split(",")[0].trim();
+    return token.length > 4 && b.indexOf(token) !== -1;
+  }
+
+  function openPlace(stop, journey) {
+    var panel = $("place-panel");
+    panel.hidden = false;
+    panel.textContent = "";
+    panel.appendChild(el("h3", { text: stop.place }));
+    panel.appendChild(el("p", { text: (stop.when ? stop.when + ". " : "") + (stop.who || "") }));
+    panel.appendChild(el("p", { class: "fine", text: journey.name }));
+    var peopleHere = data.people.filter(function (person) {
+      if (person.living) return false;
+      var birth = person.birth && person.birth.place;
+      var death = person.death && person.death.place;
+      return placeMatches(stop.place, birth) || placeMatches(stop.place, death);
+    });
+    if (!peopleHere.length) panel.appendChild(el("p", { text: "No deceased person in this record has this place written as a birthplace or a death place." }));
+    peopleHere.forEach(function (person) {
+      var btn = el("button", { type: "button", text: person.name });
+      btn.addEventListener("click", function () { openPerson(person.id); });
+      panel.appendChild(btn);
+    });
+    var events = (data.timeline || []).filter(function (event) {
+      return event.place && placeMatches(stop.place, event.place);
+    }).slice(0, 8);
+    events.forEach(function (event) {
+      panel.appendChild(el("p", { class: "fine", text: event.year + " · " + event.title }));
+    });
+    var close = el("button", { type: "button", text: "Close" });
+    close.addEventListener("click", function () { panel.hidden = true; });
+    panel.appendChild(close);
   }
 
   window.addEventListener("beforeprint", function () {

@@ -1777,7 +1777,7 @@ function lastName(person) {
       }
       var text = el("span");
       text.appendChild(el("strong", { text: journey.name }));
-      text.appendChild(document.createTextNode(" · " + journey.summary));
+      text.appendChild(document.createTextNode(" · " + datedJourneySummary(journey)));
       button.appendChild(text);
       button.addEventListener("click", function () { focusJourney(journey); });
       key.appendChild(button);
@@ -1813,7 +1813,7 @@ function lastName(person) {
           var marker = L.marker([stop.lat, stop.lng], {
             icon: L.divIcon({
               className: "",
-              html: "<div class='map-pin'><span style='background:" + journey.color + "'></span></div>",
+              html: "<div class='map-pin'><span style='background:" + journey.color + "'></span>" + (stop.when ? "<em class='map-when' style='--pin:" + journey.color + "'>" + escapeHtml(stop.when) + "</em>" : "") + "</div>",
               iconSize: [44, 44],
               iconAnchor: [22, 22]
             }),
@@ -1826,12 +1826,182 @@ function lastName(person) {
         });
       });
       familyMap._familyBounds = bounds;
+      familyMap.on("zoomend moveend", placeMapLabels);
     }
     familyMap.invalidateSize();
     if (familyMap._familyBounds && familyMap._familyBounds.length) {
       var home = familyMap._familyBounds.filter(function (point) { return point[1] < -70; });
       familyMap.fitBounds(home.length ? home : familyMap._familyBounds, { padding: [24, 24], maxZoom: 5 });
     }
+    placeMapLabels();
+  }
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, function (ch) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch];
+    });
+  }
+
+  function stopWhen(journey, place) {
+    var stop = journey.stops.filter(function (item) { return item.place === place; })[0];
+    return stop && stop.when ? stop.when : "";
+  }
+
+  function datedJourneySummary(journey) {
+    var when = function (place) {
+      var value = stopWhen(journey, place);
+      return value ? " (" + value + ")" : "";
+    };
+    if (journey.id === "rushing") {
+      return "North Carolina" + when("Anson County, North Carolina") + ", then Tennessee" + when("Bedford County, Tennessee") + ", then Perry County, Illinois" + when("Perry County, Illinois") + ", and later California" + when("Northern California") + ".";
+    }
+    if (journey.id === "branscomb") {
+      return "Virginia" + when("Henry County, Virginia") + ", then Maysville, Missouri" + when("Maysville, DeKalb County, Missouri") + ", then Long Valley in Mendocino" + when("Long Valley, Mendocino County") + ".";
+    }
+    if (journey.id === "mcgowan") {
+      var ireland = [stopWhen(journey, "County Roscommon, Ireland"), stopWhen(journey, "Ireland")].filter(Boolean);
+      return "Ireland" + (ireland.length ? " (" + ireland.join(", ") + ")" : "") + ", then New York" + when("Manhattan, New York") + ", then San Francisco" + when("San Francisco, California") + ".";
+    }
+    if (journey.id === "solis") {
+      return "Chihuahua" + when("Chihuahua, Mexico") + " to El Paso" + when("El Paso, Texas") + ", then San Francisco" + when("San Francisco, California") + ".";
+    }
+    if (journey.id === "rathjens") {
+      return "Elmshorn" + when("Elmshorn, Germany") + " to Laytonville" + when("Laytonville, California") + ". The dashed line is Augusta’s possible route from Metz" + when("Metz, France") + ".";
+    }
+    if (journey.id === "leahy") {
+      return "County Tipperary" + when("County Tipperary, Ireland") + " to New York" + when("Manhattan, New York") + ", then San Francisco" + when("San Francisco, California") + ". The dashed line is Margaret’s possible Cashel origin" + when("Cashel, County Tipperary") + ", from a tree profile only.";
+    }
+    return journey.summary;
+  }
+
+  function placeMapLabels() {
+    var host = $("family-map");
+    if (!host) return;
+    var mapBox = host.getBoundingClientRect();
+    var zoom = host.querySelector(".leaflet-control-zoom");
+    var zoomBox = zoom ? zoom.getBoundingClientRect() : null;
+    var pins = Array.prototype.map.call(host.querySelectorAll(".leaflet-marker-icon .map-pin"), function (pin) {
+      var dot = pin.querySelector("span");
+      var label = pin.querySelector(".map-when");
+      if (!dot || !label) return null;
+      var box = dot.getBoundingClientRect();
+      label.hidden = false;
+      label.style.left = "auto";
+      label.style.right = "auto";
+      label.style.top = "auto";
+      label.style.transform = "none";
+      return {
+        pin: pin,
+        label: label,
+        x: box.left + box.width / 2,
+        y: box.top + box.height / 2,
+        pinBox: box
+      };
+    }).filter(Boolean);
+    var visible = pins.filter(function (item) {
+      var onMap = item.x >= mapBox.left + 4 && item.x <= mapBox.right - 4 && item.y >= mapBox.top + 4 && item.y <= mapBox.bottom - 4;
+      if (!onMap) item.label.hidden = true;
+      return onMap;
+    });
+    var clusters = [];
+    visible.forEach(function (item) {
+      var home = null;
+      clusters.forEach(function (cluster) {
+        if (home) return;
+        if (cluster.some(function (other) { return Math.hypot(other.x - item.x, other.y - item.y) < 30; })) home = cluster;
+      });
+      if (home) home.push(item);
+      else clusters.push([item]);
+    });
+    var occupied = visible.map(function (item) { return item.pinBox; });
+    if (zoomBox) occupied.push(zoomBox);
+    clusters.forEach(function (cluster) {
+      cluster.sort(function (a, b) { return a.y - b.y || a.x - b.x; });
+      if (cluster.length === 1) placeOneLabel(cluster[0], occupied, mapBox);
+      else placeClusterLabels(cluster, occupied, mapBox);
+    });
+    visible.forEach(function (item) {
+      if (item.label.hidden) placeOneLabel(item, occupied, mapBox);
+    });
+  }
+
+  function boxesOverlap(a, b, pad) {
+    return a.left < b.right + pad && a.right > b.left - pad && a.top < b.bottom + pad && a.bottom > b.top - pad;
+  }
+
+  function labelFits(box, occupied, mapBox) {
+    if (box.left < mapBox.left + 2 || box.right > mapBox.right - 2 || box.top < mapBox.top + 2 || box.bottom > mapBox.bottom - 2) return false;
+    return occupied.every(function (other) { return !boxesOverlap(box, other, 2); });
+  }
+
+  function setLabelPoint(item, left, top) {
+    var pinBox = item.pin.getBoundingClientRect();
+    item.label.style.left = (left - pinBox.left) + "px";
+    item.label.style.top = (top - pinBox.top) + "px";
+    item.label.style.transform = "none";
+  }
+
+  function placeOneLabel(item, occupied, mapBox) {
+    item.label.hidden = false;
+    var labelBox = item.label.getBoundingClientRect();
+    var w = labelBox.width;
+    var h = labelBox.height;
+    var gaps = [8, 16, 26, 38];
+    for (var g = 0; g < gaps.length; g++) {
+      var gap = gaps[g];
+      var spots = [
+        [item.x + gap, item.y - h / 2],
+        [item.x - gap - w, item.y - h / 2],
+        [item.x - w / 2, item.y - gap - h],
+        [item.x - w / 2, item.y + gap],
+        [item.x + gap, item.y - gap - h],
+        [item.x - gap - w, item.y - gap - h],
+        [item.x + gap, item.y + gap],
+        [item.x - gap - w, item.y + gap]
+      ];
+      for (var i = 0; i < spots.length; i++) {
+        setLabelPoint(item, spots[i][0], spots[i][1]);
+        var box = item.label.getBoundingClientRect();
+        if (labelFits(box, occupied, mapBox)) {
+          occupied.push(box);
+          return;
+        }
+      }
+    }
+    item.label.hidden = true;
+  }
+
+  function placeClusterLabels(cluster, occupied, mapBox) {
+    var left = Math.min.apply(null, cluster.map(function (item) { return item.pinBox.left; }));
+    var right = Math.max.apply(null, cluster.map(function (item) { return item.pinBox.right; }));
+    var top = Math.min.apply(null, cluster.map(function (item) { return item.y; }));
+    var gap = 3;
+    var heights = cluster.map(function (item) { return item.label.getBoundingClientRect().height; });
+    var stackH = heights.reduce(function (sum, h) { return sum + h; }, 0) + gap * (cluster.length - 1);
+    var width = Math.max.apply(null, cluster.map(function (item) { return item.label.getBoundingClientRect().width; }));
+    var sides = [
+      { x: right + 8, y: top - stackH / 2 },
+      { x: left - 8 - width, y: top - stackH / 2 },
+      { x: (left + right) / 2 - width / 2, y: top - 10 - stackH },
+      { x: (left + right) / 2 - width / 2, y: Math.max.apply(null, cluster.map(function (item) { return item.pinBox.bottom; })) + 8 }
+    ];
+    for (var s = 0; s < sides.length; s++) {
+      var y = sides[s].y;
+      var trial = [];
+      var ok = true;
+      for (var i = 0; i < cluster.length; i++) {
+        setLabelPoint(cluster[i], sides[s].x, y);
+        var box = cluster[i].label.getBoundingClientRect();
+        if (!labelFits(box, occupied.concat(trial), mapBox)) { ok = false; break; }
+        trial.push(box);
+        y += heights[i] + gap;
+      }
+      if (ok) {
+        trial.forEach(function (box) { occupied.push(box); });
+        return;
+      }
+    }
+    cluster.forEach(function (item) { placeOneLabel(item, occupied, mapBox); });
   }
 
   function focusJourney(journey) {

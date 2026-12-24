@@ -958,7 +958,30 @@ mark { background: #ead7b4; color: inherit; border-radius: 3px; }
   height: 44px;
   display: grid;
   place-items: center;
+  position: relative;
+  overflow: visible;
 }
+.map-when {
+  position: absolute;
+  left: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: rgba(255, 252, 246, 0.94);
+  color: #241e1a;
+  border: 1px solid color-mix(in srgb, var(--pin, #8e3b3a) 55%, #d9cfc2);
+  box-shadow: 0 1px 2px rgba(36, 30, 26, 0.16);
+  pointer-events: none;
+  z-index: 3;
+}
+.map-when[hidden] { display: none; }
+.leaflet-marker-icon { overflow: visible !important; }
 .map-pin span {
   width: 16px;
   height: 16px;

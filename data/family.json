@@ -1391,11 +1391,11 @@
       "role": "2nd great-grandmother",
       "relation": "Joseph Peter’s mother",
       "birth": {
-        "date": "about 1871",
+        "date": "1 Jul 1872",
         "place": "Ireland",
-        "note": "She was 39 in 1910 and 59 in 1930. Both censuses say Ireland."
+        "note": "Likely. The California Death Index for Annie Tynan McGowan, who died 17 Jul 1942 in San Francisco, gives her birth as 1 Jul 1872 and her birthplace as Other Country. It gives her father’s surname as Tynan and her mother’s surname as Dunne, with no first names and no Irish county. She was 39 in 1910 and 59 in 1930. Both censuses say Ireland."
       },
-      "story": "Joseph Peter McGowan’s mother, confirmed by his 1931 marriage record and by his California death record, which gives her maiden name as Tynan. She was a widow in 1910, born in Ireland. A 1942 obituary on her Find a Grave memorial says Mrs. Annie T. McGowan, a native of Ireland, died in San Francisco on 17 Jul 1942. It names her surviving children as Thomas T., Joseph P., Mrs. Mary Conlon, Mrs. Anne T. Roche, and Mrs. Cecilia Kelly. She shares a grave at Holy Cross, Colma, with her daughter Mary.",
+      "story": "Joseph Peter McGowan’s mother, confirmed by his 1931 marriage record and by his California death record, which gives her maiden name as Tynan. She was a widow in 1910, born in Ireland. The California Death Index for Annie Tynan McGowan, died 17 Jul 1942 in San Francisco, gives her birth as 1 Jul 1872 and her birthplace as Other Country. That index is Likely. It gives her father’s surname as Tynan and her mother’s surname as Dunne, and it gives no Irish county and no parents’ first names. A 1942 obituary on her Find a Grave memorial says Mrs. Annie T. McGowan, a native of Ireland, died in San Francisco on 17 Jul 1942. It names her surviving children as Thomas T., Joseph P., Mrs. Mary Conlon, Mrs. Anne T. Roche, and Mrs. Cecilia Kelly. She shares a grave at Holy Cross, Colma, with her daughter Mary.",
       "textCitations": [
         "FamilySearch tree summary"
       ],
@@ -1407,7 +1407,8 @@
         "fs-joseph-death-tynan",
         "fs-1910-annie",
         "fs-1930-joseph-annie",
-        "fg-annie-1942"
+        "fg-annie-1942",
+        "fs-annie-death"
       ],
       "death": {
         "date": "17 Jul 1942",
@@ -2027,7 +2028,7 @@
       "confidence": "confirmed",
       "role": "2nd great-grandfather",
       "relation": "Nora’s father",
-      "story": "Nora Bridget Leahy’s father, confirmed. He married Margaret Hanley in Manhattan on 14 Nov 1904. A NUMIDENT-derived index gives his birth as 6 Sep 1874 in County Tipperary. That is likely. Rathtown, the place on the civil index, is a lead only. A Find a Grave memorial makes his burial at Holy Cross, Colma, on 7 Jun 1955 likely, in the same plot as Margaret. His parents, Thomas Leahy and Hanorah Luby, are confirmed by the marriage, and a 1901 census household at Shronell-Bruis is a likely match for them.",
+      "story": "Nora Bridget Leahy’s father, confirmed. He married Margaret Hanley in Manhattan on 14 Nov 1904. A NUMIDENT-derived index gives his birth as 6 Sep 1874 in County Tipperary. That is likely. Rathtown, the place on the civil index, is a lead only. A second FamilySearch index of the same film and image, film 255910, image 464, Ireland, Births and Baptisms 1620-1881, writes his birthplace as Emly, Tipp, Ire, born 5 Sep 1874, parents Thomas Leahy and Honora Looby. Emly is a registrar’s district in the Tipperary poor law union, a registration district, not a townland. A Find a Grave memorial makes his burial at Holy Cross, Colma, on 7 Jun 1955 likely, in the same plot as Margaret. His parents, Thomas Leahy and Hanorah Luby, are confirmed by the marriage, and a 1901 census household at Shronell-Bruis is a likely match for them.",
       "sources": [
         "sorted-nora",
         "fs-nora-numident",
@@ -2037,6 +2038,7 @@
         "fs-nyc-leahy-marriage",
         "fs-cullen-baptism",
         "fs-timothy-birth",
+        "fs-timothy-emly",
         "fs-timothy-civil",
         "fg-timothy-holy-cross",
         "fs-oceanic-timothy",
@@ -2046,13 +2048,14 @@
       "birth": {
         "date": "6 Sep 1874",
         "place": "County Tipperary, Ireland",
-        "note": "Likely. A NUMIDENT-derived index gives 6 Sep 1874 in Tipperary. The civil index says 5 Sep 1874 and the place “Rathtown”, which is not a Tipperary townland that was found, so Rathtown is a lead only. The 1904 marriage lists him as 27, about 1877."
+        "note": "Likely. A NUMIDENT-derived index gives 6 Sep 1874 in Tipperary. The civil index says 5 Sep 1874 and the place “Rathtown”, which is not a Tipperary townland that was found, so Rathtown is a lead only. A second FamilySearch index of the same film and image, film 255910, image 464, writes the birthplace as “Emly, Tipp, Ire”, born 5 Sep 1874, parents Thomas Leahy and Honora Looby. Emly is a registration district in the Tipperary poor law union, not a townland. The 1904 marriage lists him as 27, about 1877."
       },
       "facts": [
         "Ruled out: FamilySearch Q2ST-C3KB indexes a different Timothy Joseph Leahy, born 17 May 1876, on Mary Bessie Leahy’s 1939 naturalization. His wife there is not Margaret Hanley.",
         "Possible: a Timothy Leahy, 26, a machinist, is on the SS Oceanic manifest that arrived in New York on 10 Nov 1904, four days before the Manhattan marriage.",
         "Lead only: an 1897 SS Etruria passenger named Timothy Leahy. Nothing ties that man to this family.",
-        "Lead only: the San Francisco Call of 3 Feb 1913 lists a Timothy Leahy as a delegate for Ancient Order of Hibernians Division No. 2, beside a P. J. McGowan. Peter J. McGowan had died in 1906, so that P. J. may be someone else."
+        "Lead only: the San Francisco Call of 3 Feb 1913 lists a Timothy Leahy as a delegate for Ancient Order of Hibernians Division No. 2, beside a P. J. McGowan. Peter J. McGowan had died in 1906, so that P. J. may be someone else.",
+        "A second FamilySearch index of film 255910, image 464, Ireland, Births and Baptisms 1620-1881, writes Timothy Leahy’s birthplace as Emly, Tipp, Ire, born 5 Sep 1874, parents Thomas Leahy and Honora Looby. Emly is a registration district in the Tipperary poor law union, not a townland. Rathtown stays a lead only."
       ],
       "death": {
         "date": "7 Jun 1955",
@@ -4555,7 +4558,7 @@
     },
     {
       "title": "Leahy and Tynan origins",
-      "text": "Timothy’s birth on 5 Sep 1874 at Rathtown, County Tipperary, is likely. Margaret’s Cashel place, the Shronell and Kyle marriages, and a 1955 San Francisco death for Timothy are FamilySearch tree profiles only, not records. Annie Tynan’s county is still unknown."
+      "text": "Timothy’s Tipperary birth on 5 Sep 1874 is likely. Rathtown, the place on the civil index, stays a lead only. A second index of the same film and image writes his birthplace as Emly, Tipp, Ire; Emly is a registration district in the Tipperary poor law union, not a townland. Margaret’s Cashel place, the Shronell and Kyle marriages, and a 1955 San Francisco death for Timothy are FamilySearch tree profiles only, not records. The California Death Index gives Annie Tynan McGowan’s birth as 1 Jul 1872, birthplace Other Country, father’s surname Tynan, and mother’s surname Dunne. That index is Likely, and it gives no Irish county."
     },
     {
       "title": "Augusta Rathjens",
@@ -6508,6 +6511,16 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:F51M-LBV"
     },
     {
+      "id": "fs-timothy-emly",
+      "lines": [
+        "leahy",
+        "luby"
+      ],
+      "site": "FamilySearch",
+      "title": "Ireland, Births and Baptisms 1620-1881: Timothy Leahy, born 5 Sep 1874, birthplace Emly, Tipp, Ire; parents Thomas Leahy and Honora Looby; film 255910, image 464",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FPBF-XF8"
+    },
+    {
       "id": "fs-timothy-civil",
       "lines": [
         "leahy",
@@ -6636,6 +6649,16 @@
       "site": "Find a Grave",
       "title": "Annie T. McGowan, died 17 Jul 1942, Holy Cross Cemetery, Colma, same grave as Mary T. (McGowan) Conlon. Memorial 105058941.",
       "url": "https://www.findagrave.com/memorial/105058941"
+    },
+    {
+      "id": "fs-annie-death",
+      "lines": [
+        "tynan",
+        "mcgowan"
+      ],
+      "site": "FamilySearch",
+      "title": "California Death Index: Annie Tynan McGowan, died 17 Jul 1942, San Francisco; born 1 Jul 1872, Other Country; father Tynan, mother Dunne. Likely.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VPVT-51P"
     },
     {
       "id": "fg-mary-conlon",
@@ -6987,7 +7010,7 @@
           "lat": 53.35,
           "lng": -6.26,
           "when": "1870s",
-          "who": "Annie Tynan was born in Ireland. No county is confirmed for her."
+          "who": "Annie Tynan was born in Ireland. The California Death Index gives her birth as 1 Jul 1872 and her birthplace as Other Country. Likely. No county is confirmed for her."
         },
         {
           "place": "Manhattan, New York",
@@ -7114,7 +7137,7 @@
           "lat": 52.47,
           "lng": -8.16,
           "when": "1870s",
-          "who": "Timothy Leahy was born here on 6 Sep 1874. Likely. Rathtown, on the civil index, is a lead only."
+          "who": "Timothy Leahy was born here on 6 Sep 1874. Likely. Rathtown, on the civil index, is a lead only. A second index of the same film and image writes Emly, a registration district in the Tipperary poor law union, not a townland."
         },
         {
           "place": "Cashel, County Tipperary",
@@ -10628,7 +10651,7 @@
       "when": "5 Sep 1874",
       "year": 1874,
       "title": "Birth of Timothy Leahy in County Tipperary",
-      "text": "Two Irish records give Timothy's birth as 5 September 1874 in County Tipperary, naming his parents Thomas Leahy and Honora Looby. The 1904 marriage gives his age as 27, which would point to about 1877.",
+      "text": "Two Irish records give Timothy's birth as 5 September 1874 in County Tipperary, naming his parents Thomas Leahy and Honora Looby. A second FamilySearch index of the same film and image writes his birthplace as Emly, Tipp, Ire. Emly is a registration district in the Tipperary poor law union, not a townland. Rathtown stays a lead only. The 1904 marriage gives his age as 27, which would point to about 1877.",
       "peopleNames": [
         "Timothy Leahy",
         "Thomas Leahy",
@@ -10642,6 +10665,10 @@
         {
           "title": "Ireland, Civil Registration",
           "url": "https://www.familysearch.org/ark:/61903/1:1:QGYH-ND52"
+        },
+        {
+          "title": "Ireland, Births and Baptisms, second index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FPBF-XF8"
         }
       ],
       "confidence": "likely"
@@ -11522,7 +11549,7 @@
       "when": "17 Jul 1942",
       "year": 1942,
       "title": "Death of Annie B. (Tynan) McGowan",
-      "text": "Annie died on 17 July 1942 and is buried at Holy Cross, Colma, in the same grave as her daughter Mary. The burial is Likely.",
+      "text": "Annie died on 17 July 1942 and is buried at Holy Cross, Colma, in the same grave as her daughter Mary. The burial is Likely. The California Death Index for Annie Tynan McGowan gives her birth as 1 July 1872, birthplace Other Country, father’s surname Tynan, and mother’s surname Dunne. That index is Likely and gives no Irish county.",
       "peopleNames": [
         "Annie B. (Tynan) McGowan"
       ],
@@ -11530,6 +11557,10 @@
         {
           "title": "Find a Grave memorial 105058941",
           "url": "https://www.findagrave.com/memorial/105058941/annie-t-mcgowan"
+        },
+        {
+          "title": "California Death Index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VPVT-51P"
         }
       ],
       "confidence": "confirmed"
@@ -12122,12 +12153,13 @@
           "heading": "From County Roscommon",
           "paragraphs": [
             {
-              "text": "Joseph's father, Peter J. McGowan, was born about 1868 and died on 6 August 1906 in San Francisco. A newspaper death notice reads: \"McGOWAN—In this city, August 6, 1906, Peter J., beloved husband of Annie McGowan, and loving father of Mary, Thomas, Teresa, Joseph and Catherine McGowan, a native of County Roscommon, Ireland, aged 38 years.\" The notice makes his County Roscommon origin and his 6 August death date likely, superseding a genealogy post that gave Queens County (now Laois) and 5 August. He is buried at Holy Cross, Colma, in a grave marked \"No headstone.\" Peter and Annie married in San Francisco in 1894. Annie was born in Ireland about 1872, and in 1910 she was a widow. She died on 17 July 1942 and is buried at Holy Cross in the same grave as her daughter Mary T. (McGowan) Conlon (likely). Her obituary, headed \"Mother Of Local Man Dies In S.F.,\" calls her a native of Ireland and a longtime resident of San Francisco. Another daughter, Ann Theresa (Teresa) McGowan Roach (1897–1965), is confirmed as Joseph's sister by her obituary, which calls her the \"loving sister of Joseph P. McGowan.\"",
+              "text": "Joseph's father, Peter J. McGowan, was born about 1868 and died on 6 August 1906 in San Francisco. A newspaper death notice reads: \"McGOWAN—In this city, August 6, 1906, Peter J., beloved husband of Annie McGowan, and loving father of Mary, Thomas, Teresa, Joseph and Catherine McGowan, a native of County Roscommon, Ireland, aged 38 years.\" The notice makes his County Roscommon origin and his 6 August death date likely, superseding a genealogy post that gave Queens County (now Laois) and 5 August. He is buried at Holy Cross, Colma, in a grave marked \"No headstone.\" Peter and Annie married in San Francisco in 1894. Annie was born in Ireland, and in 1910 she was a widow. The California Death Index for Annie Tynan McGowan, who died in San Francisco on 17 July 1942, gives her birth as 1 July 1872 and her birthplace as Other Country, with father’s surname Tynan and mother’s surname Dunne (likely). It gives no Irish county and no parents’ first names. She is buried at Holy Cross in the same grave as her daughter Mary T. (McGowan) Conlon (likely). Her obituary, headed \"Mother Of Local Man Dies In S.F.,\" calls her a native of Ireland and a longtime resident of San Francisco. Another daughter, Ann Theresa (Teresa) McGowan Roach (1897–1965), is confirmed as Joseph's sister by her obituary, which calls her the \"loving sister of Joseph P. McGowan.\"",
               "notes": [
                 "81",
                 "81",
                 "81",
                 "82",
+                "112",
                 "83",
                 "83",
                 "84"
@@ -12139,12 +12171,13 @@
           "heading": "From County Tipperary",
           "paragraphs": [
             {
-              "text": "Nora's parents, Timothy Leahy and Margaret (Hanley) Leahy, were both born in Ireland. A New York City marriage record shows Timothy Leahy and \"Margt. Hanley\" marrying on 14 November 1904 in Manhattan (confirmed). It names Timothy's parents as Thomas Leahy and Hanorah Luby and Margaret's as James Hanley and Bridget Power. The Leahys were in New York before San Francisco: the route runs from Ireland to New York to San Francisco. Two Irish records give Timothy's birth as 5 September 1874 in County Tipperary, with parents Thomas Leahy and Honora Looby, so his Tipperary birth is likely. The 1904 marriage gives his age as 27, which would point to about 1877. A baptism of a Timothy Leahy at Cullen, County Tipperary, on 6 September 1874 names the same parents (likely). In 1901, Thomas and Hanorah (Honoria Looby) Leahy were living at Shronell-Bruis, Shronell, County Tipperary, with six younger children (likely Timothy's parents' household).",
+              "text": "Nora's parents, Timothy Leahy and Margaret (Hanley) Leahy, were both born in Ireland. A New York City marriage record shows Timothy Leahy and \"Margt. Hanley\" marrying on 14 November 1904 in Manhattan (confirmed). It names Timothy's parents as Thomas Leahy and Hanorah Luby and Margaret's as James Hanley and Bridget Power. The Leahys were in New York before San Francisco: the route runs from Ireland to New York to San Francisco. Two Irish records give Timothy's birth as 5 September 1874 in County Tipperary, with parents Thomas Leahy and Honora Looby, so his Tipperary birth is likely. A second FamilySearch index of the same film and image, film 255910, image 464, writes his birthplace as Emly, Tipp, Ire. Emly is a registration district in the Tipperary poor law union, not a townland. Rathtown stays a lead only. The 1904 marriage gives his age as 27, which would point to about 1877. A baptism of a Timothy Leahy at Cullen, County Tipperary, on 6 September 1874 names the same parents (likely). In 1901, Thomas and Hanorah (Honoria Looby) Leahy were living at Shronell-Bruis, Shronell, County Tipperary, with six younger children (likely Timothy's parents' household).",
               "notes": [
                 "85",
                 "86",
                 "86",
                 "87",
+                "111",
                 "88",
                 "89",
                 "90"
@@ -12781,6 +12814,16 @@
       "title": "1950 census schedule, San Francisco, ED 38-736, sheet 11: Jesus M. Solis, line 4, and Elena H. Solis, line 5",
       "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-142335%2F43290879-California-142335-0012.jpg/full/2400,/0/default.jpg",
       "site": "National Archives"
+    },
+    "111": {
+      "title": "Ireland, Births and Baptisms 1620-1881: Timothy Leahy, born 5 Sep 1874, birthplace Emly, Tipp, Ire; parents Thomas Leahy and Honora Looby; film 255910, image 464",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FPBF-XF8",
+      "site": "FamilySearch"
+    },
+    "112": {
+      "title": "California Death Index: Annie Tynan McGowan, died 17 Jul 1942, San Francisco; born 1 Jul 1872, Other Country; father Tynan, mother Dunne",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VPVT-51P",
+      "site": "FamilySearch"
     }
   },
   "gallery": [
@@ -14049,6 +14092,28 @@
       "url": "https://www.genealogy.com/forum/surnames/topics/mcgowan/101/",
       "caption": "Forum posts giving a death date of 5 Aug and Queen's County, both now superseded by the 1906 notice (Lead only).",
       "site": "Source"
+    },
+    {
+      "id": "doc-m25",
+      "kind": "document",
+      "side": "mcgowan",
+      "title": "Ireland births and baptisms, second index",
+      "peopleText": "Timothy Leahy, Thomas Leahy, Honora Looby",
+      "when": "5 Sep 1874",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FPBF-XF8",
+      "caption": "Same film 255910, image 464. Birthplace written Emly, Tipp, Ire. Emly is a registration district in the Tipperary poor law union, not a townland.",
+      "site": "FamilySearch"
+    },
+    {
+      "id": "doc-m26",
+      "kind": "document",
+      "side": "mcgowan",
+      "title": "California Death Index: Annie Tynan McGowan",
+      "peopleText": "Annie B. (Tynan) McGowan",
+      "when": "17 Jul 1942",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VPVT-51P",
+      "caption": "Born 1 Jul 1872, Other Country. Father’s surname Tynan, mother’s surname Dunne. Likely. No Irish county.",
+      "site": "FamilySearch"
     },
     {
       "id": "doc-s1",

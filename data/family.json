@@ -388,7 +388,6 @@
         "fs-ssdi",
         "fs-public-records",
         "archive-ssdi",
-        "spokeo",
         "findagrave-stockton",
         "findagrave-cherokee",
         "interment-manteca",
@@ -404,8 +403,7 @@
       ],
       "textCitations": [
         "Family knowledge, per Jordon Rushing (Dec 2026)",
-        "Confirmed by Jordon",
-        "PeopleWin"
+        "Confirmed by Jordon"
       ],
       "inTree": true
     },
@@ -980,15 +978,16 @@
       "role": "5th great-grandfather",
       "relation": "Benjamin Franklin’s probable father",
       "birth": {
+        "date": "9 Oct 1816",
         "place": "Henry County, Virginia",
-        "note": "A Find a Grave index, not checked against a stone, gives 1816 as his birth. He is Benjamin Franklin’s probable father, and the grandfather of the Joseph Edmond born in 1865. His own parents are unresolved."
+        "note": "The Missouri Law Enforcement Memorial gives his birth as 9 Oct 1816. That exact day is Likely, because the memorial is a compilation, not a vital record. A Find a Grave index, not checked against a stone, gives 1816 as his birth. He is Benjamin Franklin’s probable father, and the grandfather of the Joseph Edmond born in 1865. His own parents are unresolved."
       },
       "death": {
         "date": "August 1865",
         "place": "Maysville, DeKalb County, Missouri",
-        "note": "The 1888 History of Andrew and De Kalb Counties says Joseph E. Branscom, ex-sheriff, was shot and killed in Maysville in August 1865. The law-enforcement memorial gives 31 Jul 1865."
+        "note": "The 1888 History of Andrew and De Kalb Counties says Joseph E. Branscom, ex-sheriff, was shot and killed in Maysville in August 1865. The Missouri Law Enforcement Memorial says he was shot on 8 Jul 1865 in M. E. Hewitt & Son’s store in Maysville and died of his wounds 23 days later, on 31 Jul 1865."
       },
-      "story": "Sheriff of DeKalb County, Missouri, from 1862 to 1864, confirmed by the 1888 History of Andrew and De Kalb Counties, which spells the name Branscom. That history says he was killed in Maysville in August 1865. His link as Benjamin Franklin’s father stays likely: the 1914 county history names him, and no second record does. He is not the Joseph Edmond born in 1865. His own parents are unresolved.",
+      "story": "Sheriff of DeKalb County, Missouri, from 1862 to 1864, confirmed by the 1888 History of Andrew and De Kalb Counties, which spells the name Branscom. That history says he was killed in Maysville in August 1865. The Missouri Law Enforcement Memorial gives his birth as 9 Oct 1816, a day marked Likely because the memorial is a compilation, not a vital record. The memorial says he was shot on 8 Jul 1865 in M. E. Hewitt & Son’s store in Maysville and died of his wounds 23 days later, on 31 Jul 1865. His link as Benjamin Franklin’s father stays likely: the 1914 county history names him, and no second record does. He is not the Joseph Edmond born in 1865. His own parents are unresolved.",
       "sources": [
         "county-history",
         "ernie-genealogy",
@@ -999,6 +998,8 @@
       "inTree": true,
       "facts": [
         "The 1888 history lists the sheriffs as William Orr, 1861–62; Joseph E. Branscom, 1862–64; William Orr, 1864–66.",
+        "The Missouri Law Enforcement Memorial gives his birth as 9 Oct 1816. The exact day is Likely, because the memorial is a compilation, not a vital record.",
+        "The memorial says he was shot on 8 Jul 1865 in M. E. Hewitt & Son’s store in Maysville and died of his wounds 23 days later, on 31 Jul 1865. The 1888 county history says August 1865.",
         "Diana (Pierce) Branscomb is named with him in the 1914 history. Her identification stays possible."
       ],
       "notable": "Sheriff"
@@ -1152,17 +1153,18 @@
       "birth": {
         "date": "30 Sep 1889",
         "place": "Metz, Alsace-Lorraine",
-        "note": "Likely, from Bill’s 1921 declaration and 1925 petition. Metz was then part of Germany. The 1930 census says Germany. The 1940 and 1950 censuses say Denmark. The death index says Other Country. A blog commenter reads the 1920 census as Lorraine."
+        "note": "Likely, from Bill’s 1921 declaration and 1925 petition. Metz was then part of Germany. The 1930 census says Germany. The 1940 census says Denmark. The 1950 census schedule itself, not only the county index, writes her birthplace as Denmark. The death index says Other Country. A blog commenter reads the 1920 census as Lorraine."
       },
       "death": {
         "date": "27 Aug 1953",
         "place": "Mendocino County, California",
         "note": "California Death Index, 27 Aug 1953, Mendocino County. A family account gives 1957. The index gives her father’s surname as Biesalski and her mother’s maiden surname as Lentens, which may be garbled."
       },
-      "story": "Elsie’s mother, confirmed. Bill’s naturalization papers name his wife as Augusta, or Auguste Maria, and the 1930 census lists Elsie as their daughter. She was born 30 Sep 1889 at Metz, Alsace-Lorraine, then part of Germany. That birthplace is likely, and the censuses disagree: Germany in 1930, Denmark in 1940 and 1950. The death index says she died 27 Aug 1953 in Mendocino County. A family account gives 1957. She is buried at Ukiah Cemetery. A 1913 arrival at Philadelphia of an Auguste Biesalski, age 24, on the Prinz Adalbert is possible only. An index card says 1914.",
+      "story": "Elsie’s mother, confirmed. Bill’s naturalization papers name his wife as Augusta, or Auguste Maria, and the 1930 census lists Elsie as their daughter. She was born 30 Sep 1889 at Metz, Alsace-Lorraine, then part of Germany. That birthplace is likely, and the censuses disagree: Germany in 1930, Denmark in 1940 and 1950. The 1950 census schedule itself, not only the county index, lists Augusta Rathjens, age 60, married, as a patient at Mendocino State Hospital, Ukiah Township, Mendocino County, enumeration district 23-42, sheet 70A, line 7, and writes her birthplace as Denmark. The death index says she died 27 Aug 1953 in Mendocino County. A family account gives 1957. She is buried at Ukiah Cemetery. A 1913 arrival at Philadelphia of an Auguste Biesalski, age 24, on the Prinz Adalbert is possible only. An index card says 1914.",
       "sources": [
         "cadeath-augusta",
         "mendocino-1950-r",
+        "nara-1950-augusta",
         "ernie-bill",
         "fs-1930-rathjens",
         "fs-rathjens-nat-1921",
@@ -1174,6 +1176,9 @@
       ],
       "textCitations": [
         "Cemetery index"
+      ],
+      "facts": [
+        "The 1950 census schedule itself, not only the county index, lists Augusta Rathjens, age 60, married, as a patient at Mendocino State Hospital, Ukiah Township, Mendocino County, enumeration district 23-42, sheet 70A, line 7, and writes her birthplace as Denmark."
       ],
       "inTree": true,
       "aka": [
@@ -1444,7 +1449,7 @@
         "date": "17 Jan 1982",
         "place": "San Francisco, California"
       },
-      "story": "Socorro’s father. He registered for the draft in San Francisco on 16 Oct 1940 and gave his birth as 7 Dec 1912 in Mexico. The death index gives the same birth day and a Texas birthplace, and says he died 17 Jan 1982 in San Francisco. In 1940 the family had been in El Paso in 1935.",
+      "story": "Socorro’s father. He registered for the draft in San Francisco on 16 Oct 1940 and gave his birth as 7 Dec 1912 in Mexico. The death index gives the same birth day and a Texas birthplace, and says he died 17 Jan 1982 in San Francisco. In 1940 the family had been in El Paso in 1935. On the 1950 census for San Francisco, enumeration district 38-736, sheet 11, line 4, he is a janitor at a private club, 40 hours. Sample line 4 says both his father and mother were born in Mexico, that he finished the 8th grade, that he lived in the same house a year earlier, and that he had no U.S. military service in World War II, World War I, or other service.",
       "textCitations": [
         "MyHeritage excerpt",
         "Pacifica Tribune"
@@ -1452,12 +1457,14 @@
       "inTree": true,
       "facts": [
         "The Montemayor middle name, and the names Manuel and Socorro among the children, match an El Paso family of Manuel Solis and Socorro Montemayor. That is a naming pattern only. No record links Jesus to them.",
-        "His Social Security number was issued in Texas. That is likely, and it fits a Texas connection, but it is not a birthplace."
+        "His Social Security number was issued in Texas. That is likely, and it fits a Texas connection, but it is not a birthplace.",
+        "On the 1950 census for San Francisco, enumeration district 38-736, sheet 11, line 4, he is a janitor at a private club, 40 hours. Sample line 4 says both his father and mother were born in Mexico, that he finished the 8th grade, that he lived in the same house a year earlier, and that he had no U.S. military service in World War II, World War I, or other service."
       ],
       "sources": [
         "fs-jesus-draft",
         "fs-jesus-death",
         "fs-1950-gabina",
+        "nara-1950-solis",
         "fs-1940-jesus"
       ],
       "birth": {
@@ -1485,12 +1492,13 @@
         "place": "San Mateo County, California",
         "note": "Naturalized in San Francisco in 1973. The petition, read zoomed in, gives her lawful admission as 26 Oct 1914. No port is given."
       },
-      "story": "Socorro’s mother. She was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 naturalization petition confirms that birthplace, with no town, and her lawful admission on 26 Oct 1914. She arrived as an infant. She died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed the 1950 household. Two 1924 El Paso index cards stay a lead only. A Parral record, QGCY-9YKP, is a weak lead only.",
+      "story": "Socorro’s mother. She was born 24 Jul 1914 in Chihuahua, Mexico. Her 1973 naturalization petition confirms that birthplace, with no town, and her lawful admission on 26 Oct 1914. She arrived as an infant. She died 26 Feb 2010 in San Mateo County. Her mother, Gabina Barrios, headed the 1950 household. On that 1950 census for San Francisco, enumeration district 38-736, sheet 11, line 5, Elena is a sales clerk at a 5 & 10 cent store, 40 hours. Two 1924 El Paso index cards stay a lead only. A Parral record, QGCY-9YKP, is a weak lead only.",
       "sources": [
         "fs-elena-ssdi",
         "fs-elena-nat",
         "duggans-elena",
         "fs-1950-elena",
+        "nara-1950-solis",
         "fs-gabina-obit",
         "fs-elena-petition"
       ],
@@ -1504,6 +1512,7 @@
         "Elena Hernandez"
       ],
       "facts": [
+        "On the 1950 census for San Francisco, enumeration district 38-736, sheet 11, line 5, she is a sales clerk at a 5 & 10 cent store, 40 hours.",
         "Two 1924 El Paso index cards for an Elena Hernandez stay a lead only: there is no image, and she would have been about 9. The Parral lead QGCY-9YKP stays a lead only and is weak."
       ]
     },
@@ -3805,7 +3814,7 @@
         }
       ],
       "confidence": "confirmed",
-      "note": "Confirmed as Elsie’s parents. The 1930 census lists her as their daughter, and Bill’s naturalization papers name his wife as Augusta. Their marriage on 12 Jan 1914 in Portland, Oregon, is likely: the index spells her Auguste Biesalster and names no parents. Augusta’s birth at Metz is likely, and the death year 1953 conflicts with a family account that gives 1957.",
+      "note": "Confirmed as Elsie’s parents. The 1930 census lists her as their daughter, and Bill’s naturalization papers name his wife as Augusta. Their marriage on 12 Jan 1914 in Portland, Oregon, is likely: the index spells her Auguste Biesalster and names no parents. Augusta’s birth at Metz is likely. The 1950 census schedule lists her as a patient at Mendocino State Hospital in Ukiah Township and writes her birthplace as Denmark. The death year 1953 conflicts with a family account that gives 1957.",
       "events": [
         {
           "label": "Marriage",
@@ -4550,7 +4559,7 @@
     },
     {
       "title": "Augusta Rathjens",
-      "text": "Her birth at Metz on 30 Sep 1889 is likely, and the censuses also say Denmark or Germany. The death index says 27 Aug 1953; A family account gives 1957. Her parents are surnames only: Biesalski and Lentens, spelling uncertain."
+      "text": "Her birth at Metz on 30 Sep 1889 is likely, and the censuses also say Denmark or Germany. The 1950 census schedule itself lists Augusta Rathjens, age 60, married, as a patient at Mendocino State Hospital, Ukiah Township, Mendocino County, and writes her birthplace as Denmark. The death index says 27 Aug 1953; A family account gives 1957. Her parents are surnames only: Biesalski and Lentens, spelling uncertain."
     },
     {
       "title": "Charlie and Sharon’s marriage record",
@@ -4671,15 +4680,6 @@
       "url": "https://archive.org/details/SocialSecurityDeathIndex"
     },
     {
-      "id": "spokeo",
-      "lines": [
-        "rushing"
-      ],
-      "site": "Spokeo",
-      "title": "Tom Rushing in Stockton (people-search listing: “Tom Charlie Rushing, Age 68 (Deceased)”)",
-      "url": "https://www.spokeo.com/Tom-Rushing/California/Stockton"
-    },
-    {
       "id": "cabirth-thomas",
       "lines": [
         "rushing"
@@ -4760,6 +4760,15 @@
       "site": "Mendocino County GenWeb",
       "title": "Mendocino County 1950 census index, R (William H. and Augusta Rathjens)",
       "url": "https://www.cagenweb.org/mendocino/mci/census/1950csr.txt"
+    },
+    {
+      "id": "nara-1950-augusta",
+      "lines": [
+        "rathjens"
+      ],
+      "site": "National Archives",
+      "title": "1950 census schedule, Mendocino State Hospital, Ukiah Township: Augusta Rathjens, patient, age 60, married, born Denmark, ED 23-42, sheet 70A, line 7",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-037008%2F43290879-California-037008-0071.jpg/full/2400,/0/default.jpg"
     },
     {
       "id": "mendocino-cem",
@@ -5807,8 +5816,8 @@
         "branscomb"
       ],
       "site": "Missouri Law Enforcement Memorial",
-      "title": "Sheriff Joseph E. Branscomb, DeKalb County, end of watch 31 Jul 1865, gunfire",
-      "url": "https://missourimemorial.com/roll/dekalbco/"
+      "title": "Sheriff Joseph E. Branscomb, born 9 Oct 1816, shot 8 Jul 1865, died 31 Jul 1865",
+      "url": "https://missourimemorial.com/roll/dekalbco/1865_JosephBranscomb/"
     },
     {
       "id": "fs-alice-death",
@@ -6256,6 +6265,15 @@
       "site": "FamilySearch",
       "title": "1950 census, San Francisco: Elena Solis in her mother’s household, with her husband and children",
       "url": "https://www.familysearch.org/ark:/61903/1:1:6XGX-D3XK"
+    },
+    {
+      "id": "nara-1950-solis",
+      "lines": [
+        "solis"
+      ],
+      "site": "National Archives",
+      "title": "1950 census schedule, San Francisco, ED 38-736, sheet 11: Jesus M. Solis, line 4, janitor at a private club; Elena H. Solis, line 5, sales clerk at a 5 & 10 cent store",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-142335%2F43290879-California-142335-0012.jpg/full/2400,/0/default.jpg"
     },
     {
       "id": "fs-1940-jesus",
@@ -6828,7 +6846,7 @@
       "personId": "joseph-e-branscomb",
       "title": "Sheriff, killed in service",
       "confidence": "confirmed",
-      "text": "The 1888 History of Andrew and De Kalb Counties lists Joseph E. Branscom as sheriff of DeKalb County, Missouri, from 1862 to 1864, and says he was shot and killed in Maysville in August 1865. That term and that killing are confirmed. His link as Benjamin Franklin’s father stays likely."
+      "text": "The 1888 History of Andrew and De Kalb Counties lists Joseph E. Branscom as sheriff of DeKalb County, Missouri, from 1862 to 1864, and says he was shot and killed in Maysville in August 1865. That term and that killing are confirmed. The Missouri Law Enforcement Memorial gives his birth as 9 Oct 1816, a day marked Likely, and says he was shot on 8 Jul 1865 in M. E. Hewitt & Son’s store in Maysville and died of his wounds on 31 Jul 1865. His link as Benjamin Franklin’s father stays likely."
     },
     {
       "personId": "joel-rushing-1799",
@@ -6933,7 +6951,7 @@
           "lat": 39.88,
           "lng": -94.36,
           "when": "1860s",
-          "who": "Joseph E. Branscom was sheriff here from 1862 to 1864. He was killed in Maysville in August 1865. His link as Benjamin’s father stays likely."
+          "who": "Joseph E. Branscom was sheriff here from 1862 to 1864. The 1888 county history says he was killed in Maysville in August 1865. The Missouri memorial says he was shot on 8 Jul 1865 in M. E. Hewitt & Son’s store and died of his wounds on 31 Jul 1865. His link as Benjamin’s father stays likely."
         },
         {
           "place": "Long Valley, Mendocino County",
@@ -7012,7 +7030,7 @@
           "lat": 37.75,
           "lng": -122.45,
           "when": "1940s",
-          "who": "Jesus, Elena, and Gabina were in San Francisco by 1940. Elena later died in San Mateo County."
+          "who": "Jesus, Elena, and Gabina were in San Francisco by 1940. On the 1950 census Jesus was a janitor at a private club, and Elena was a sales clerk at a 5 & 10 cent store. Elena later died in San Mateo County."
         }
       ]
     },
@@ -7062,7 +7080,7 @@
           "lat": 49.12,
           "lng": 6.18,
           "when": "1889",
-          "who": "Augusta was born here on 30 Sep 1889. Likely. Censuses also say Denmark or Germany."
+          "who": "Augusta was born here on 30 Sep 1889. Likely. Censuses also say Denmark or Germany. The 1950 census schedule writes her birthplace as Denmark."
         }
       ],
       "paths": [
@@ -7221,20 +7239,6 @@
         "charlie-thomas-rushing"
       ],
       "sourceId": "archive-ssdi",
-      "lines": [
-        "rushing"
-      ],
-      "confidence": null
-    },
-    {
-      "id": "doc-spokeo",
-      "kind": "document",
-      "title": "Tom Rushing in Stockton (people-search listing: “Tom Charlie Rushing, Age 68 (Deceased)”)",
-      "caption": "Spokeo. Tom Rushing in Stockton (people-search listing: “Tom Charlie Rushing, Age 68 (Deceased)”)",
-      "people": [
-        "charlie-thomas-rushing"
-      ],
-      "sourceId": "spokeo",
       "lines": [
         "rushing"
       ],
@@ -10572,7 +10576,7 @@
       "when": "31 Jul 1865",
       "year": 1865,
       "title": "Death of Sheriff Joseph E. Branscomb",
-      "text": "The Missouri Law Enforcement Memorial lists Sheriff Joseph E. Branscomb of DeKalb County, killed by gunfire on 31 July 1865. The 1888 history dates the killing to August 1865 in Maysville; the two accounts disagree on details.",
+      "text": "The Missouri Law Enforcement Memorial says Sheriff Joseph E. Branscomb was shot on 8 July 1865 in M. E. Hewitt & Son’s store in Maysville and died of his wounds 23 days later, on 31 July 1865. The 1888 history dates the killing to August 1865 in Maysville; the two accounts disagree on details.",
       "peopleNames": [
         "Sheriff Joseph E. Branscomb"
       ],
@@ -12035,7 +12039,7 @@
               ]
             },
             {
-              "text": "Benjamin's father was likely Sheriff Joseph E. Branscomb of DeKalb County, Missouri. The 1888 county history names \"Joseph E. Branscom\" as sheriff in 1862–64 and says that in August 1865 the ex-sheriff was shot and killed in Maysville. The Missouri memorial roll gives his death as 31 July 1865 and his burial at Maysville Cemetery; the two sources disagree on some details. He is not the Joseph E. born in 1865, who was his grandson. His wife was Diana (Pierce) Branscomb, born in Fayette County, Ohio (possible as an ancestor link). Benjamin's brothers included John Mitchell Branscomb, who ran the Branscomb store and was postmaster, and Charles William Branscomb, a blacksmith in Laytonville and later Covelo whose work, the 1914 history says, was its own best advertisement.",
+              "text": "Benjamin's father was likely Sheriff Joseph E. Branscomb of DeKalb County, Missouri. The 1888 county history names \"Joseph E. Branscom\" as sheriff in 1862–64 and says that in August 1865 the ex-sheriff was shot and killed in Maysville. The Missouri memorial roll gives his birth as 9 October 1816, a day marked Likely because the memorial is a compilation, not a vital record. It says he was shot on 8 July 1865 in M. E. Hewitt & Son's store in Maysville and died of his wounds 23 days later, on 31 July 1865, and it gives his burial at Maysville Cemetery. The two sources disagree on some details. He is not the Joseph E. born in 1865, who was his grandson. His wife was Diana (Pierce) Branscomb, born in Fayette County, Ohio (possible as an ancestor link). His own parents are unresolved. Benjamin's brothers included John Mitchell Branscomb, who ran the Branscomb store and was postmaster, and Charles William Branscomb, a blacksmith in Laytonville and later Covelo whose work, the 1914 history says, was its own best advertisement.",
               "notes": [
                 "56",
                 "61",
@@ -12065,10 +12069,11 @@
               ]
             },
             {
-              "text": "Augusta (Biesalski) Rathjens was born on 30 September 1889 at Metz, Alsace-Lorraine, then part of Germany (likely, from Bill's naturalization papers). Some later records give her birthplace as Denmark or Germany instead. She died on 27 August 1953 in Mendocino County. Her parents' surnames, Biesalski and Lentens (spelling uncertain), are likely, surnames only. An Auguste Biesalski, 24, arrived at Philadelphia in 1913 on the Prinz Adalbert (possible). Mayo and a family account say Bill's uncles, the Rathjens brothers of San Francisco, ran a meat-packing house and held an interest in the Rancho Primero ranch (possible).",
+              "text": "Augusta (Biesalski) Rathjens was born on 30 September 1889 at Metz, Alsace-Lorraine, then part of Germany (likely, from Bill's naturalization papers). Some later records give her birthplace as Denmark or Germany instead. The 1950 census schedule itself, not only the county index, lists Augusta Rathjens, age 60, married, as a patient at Mendocino State Hospital, Ukiah Township, Mendocino County, enumeration district 23-42, sheet 70A, line 7, and writes her birthplace as Denmark. She died on 27 August 1953 in Mendocino County. Her parents' surnames, Biesalski and Lentens (spelling uncertain), are likely, surnames only. An Auguste Biesalski, 24, arrived at Philadelphia in 1913 on the Prinz Adalbert (possible). Mayo and a family account say Bill's uncles, the Rathjens brothers of San Francisco, ran a meat-packing house and held an interest in the Rancho Primero ranch (possible).",
               "notes": [
                 "63",
                 "70",
+                "109",
                 "71",
                 "71",
                 "72",
@@ -12182,7 +12187,7 @@
           "heading": "El Paso years",
           "paragraphs": [
             {
-              "text": "Jesus was also known as \"Jesus Montemayor Solis,\" born 7 December 1912. The 1940 and 1950 censuses and his World War II draft card say he was born in Mexico, while his California death index entry says Texas, so his birthplace is unresolved. His mother's maiden name, Montemayor, is likely. By the 1930s Jesus and Elena were raising children in El Paso, Texas: records for their sons Jesus (born 1933) and Luis (born 28 June 1937) give El Paso as the birthplace and name the parents as Jesus Solis and Elena Hernandez. A daughter, Maria E., born in Oakland in 1935, died in El Paso in 1937. In 1940 Jesus and Elena were already in San Francisco, and their 1935 residence had been El Paso. In 1950 Jesus was a janitor. A death index entry gives his death as 17 January 1982 in San Francisco (likely match).",
+              "text": "Jesus was also known as \"Jesus Montemayor Solis,\" born 7 December 1912. The 1940 and 1950 censuses and his World War II draft card say he was born in Mexico, while his California death index entry says Texas, so his birthplace is unresolved. His mother's maiden name, Montemayor, is likely. By the 1930s Jesus and Elena were raising children in El Paso, Texas: records for their sons Jesus (born 1933) and Luis (born 28 June 1937) give El Paso as the birthplace and name the parents as Jesus Solis and Elena Hernandez. A daughter, Maria E., born in Oakland in 1935, died in El Paso in 1937. In 1940 Jesus and Elena were already in San Francisco, and their 1935 residence had been El Paso. In 1950 Jesus was a janitor at a private club, 40 hours, on the San Francisco census, enumeration district 38-736, sheet 11, line 4. Sample line 4 says both his father and mother were born in Mexico, that he finished the 8th grade, that he lived in the same house a year earlier, and that he had no U.S. military service in World War II, World War I, or other service. A death index entry gives his death as 17 January 1982 in San Francisco (likely match).",
               "notes": [
                 "97",
                 "97",
@@ -12192,6 +12197,8 @@
                 "100",
                 "101",
                 "102",
+                "110",
+                "110",
                 "103",
                 "98"
               ]
@@ -12202,12 +12209,13 @@
           "heading": "From Chihuahua",
           "paragraphs": [
             {
-              "text": "Elena was born on 24 July 1914 in Chihuahua, Mexico, as her 1973 naturalization petition in San Francisco confirms, though it gives no town. The petition names Jesus M. Solis as a witness and gives her date of lawful admission as 26 October 1914, which would mean she came as an infant about three months old. She died on 26 February 2010, aged 95. Elena's mother was Gabina (Gavina) Barrios, born about 1899 in Mexico and widowed by 1950, when she headed the San Francisco household. Elena's father is unknown. Elena's obituary names Gabina Barrios as her parent and Jesus M. Solis as her spouse.",
+              "text": "Elena was born on 24 July 1914 in Chihuahua, Mexico, as her 1973 naturalization petition in San Francisco confirms, though it gives no town. The petition names Jesus M. Solis as a witness and gives her date of lawful admission as 26 October 1914, which would mean she came as an infant about three months old. She died on 26 February 2010, aged 95. Elena's mother was Gabina (Gavina) Barrios, born about 1899 in Mexico and widowed by 1950, when she headed the San Francisco household. On that 1950 census, enumeration district 38-736, sheet 11, line 5, Elena is a sales clerk at a 5 & 10 cent store, 40 hours. Elena's father is unknown. Elena's obituary names Gabina Barrios as her parent and Jesus M. Solis as her spouse.",
               "notes": [
                 "104",
                 "104",
                 "105",
                 "103",
+                "110",
                 "106"
               ]
             },
@@ -12763,6 +12771,16 @@
       "title": "NUMIDENT: Louis Solis, born 28 Jun 1937, El Paso, died 19 Feb 2004",
       "url": "https://www.familysearch.org/ark:/61903/1:1:6K47-SBKQ",
       "site": "FamilySearch"
+    },
+    "109": {
+      "title": "1950 census schedule, Mendocino State Hospital, Ukiah Township: Augusta Rathjens, patient, age 60, married, born Denmark, ED 23-42, sheet 70A, line 7",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-037008%2F43290879-California-037008-0071.jpg/full/2400,/0/default.jpg",
+      "site": "National Archives"
+    },
+    "110": {
+      "title": "1950 census schedule, San Francisco, ED 38-736, sheet 11: Jesus M. Solis, line 4, and Elena H. Solis, line 5",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-142335%2F43290879-California-142335-0012.jpg/full/2400,/0/default.jpg",
+      "site": "National Archives"
     }
   },
   "gallery": [
@@ -13556,7 +13574,7 @@
       "peopleText": "Joseph E. Branscomb",
       "when": "31 Jul 1865",
       "url": "https://missourimemorial.com/roll/dekalbco/1865_JosephBranscomb/",
-      "caption": "Memorial roll entry.",
+      "caption": "Gives his birth as 9 Oct 1816, a day marked Likely, and says he was shot on 8 Jul 1865 in M. E. Hewitt & Son's store in Maysville and died of his wounds on 31 Jul 1865.",
       "site": "Source"
     },
     {
@@ -13756,6 +13774,17 @@
       "url": "https://www.willitsnews.com/2018/09/13/remember-willits-bill-rathjens-service-station/",
       "caption": "Local history photo feature.",
       "site": "Source"
+    },
+    {
+      "id": "doc-b29",
+      "kind": "document",
+      "side": "branscomb",
+      "title": "1950 census schedule, Mendocino State Hospital",
+      "peopleText": "Augusta (Biesalski) Rathjens",
+      "when": "1950",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-037008%2F43290879-California-037008-0071.jpg/full/2400,/0/default.jpg",
+      "caption": "The schedule itself lists Augusta Rathjens, age 60, married, as a patient at Mendocino State Hospital, Ukiah Township, enumeration district 23-42, sheet 70A, line 7, and writes her birthplace as Denmark.",
+      "site": "National Archives"
     },
     {
       "id": "doc-m1",
@@ -14040,7 +14069,7 @@
       "peopleText": "Gavina Barios, Jesus M. Solis, 37, Elena H. Solis, 35, and children",
       "when": "1950",
       "url": "https://www.familysearch.org/ark:/61903/1:1:6XGX-D3XX",
-      "caption": "Elena's mother as head, with her daughter and son-in-law.",
+      "caption": "Elena's mother as head. Jesus, line 4, is a janitor at a private club, 40 hours. Elena, line 5, is a sales clerk at a 5 & 10 cent store, 40 hours.",
       "site": "Source"
     },
     {
@@ -14152,6 +14181,17 @@
       "url": "https://www.familysearch.org/ark:/61903/1:1:XL88-LMV",
       "caption": "Lead only.",
       "site": "Source"
+    },
+    {
+      "id": "doc-s14",
+      "kind": "document",
+      "side": "solis",
+      "title": "1950 census schedule, San Francisco, ED 38-736, sheet 11",
+      "peopleText": "Jesus M. Solis and Elena H. Solis",
+      "when": "1950",
+      "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-California%2F43290879-California-142335%2F43290879-California-142335-0012.jpg/full/2400,/0/default.jpg",
+      "caption": "Line 4 lists Jesus as a janitor at a private club, 40 hours. Sample line 4 says both parents were born in Mexico, that he finished the 8th grade, that he lived in the same house a year earlier, and that he had no U.S. military service. Line 5 lists Elena as a sales clerk at a 5 & 10 cent store, 40 hours.",
+      "site": "National Archives"
     }
   ]
 }
